@@ -4,98 +4,92 @@ description: Nintendo
 
 # Nintendo 64 Disk Drive
 
-<div align="left"><figure><picture><source srcset="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/91d85c7849cc550b0cac4e75cb8e0923d3b61b5e/art/logos/n64dd-w.svg" media="(prefers-color-scheme: dark)"><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/91d85c7849cc550b0cac4e75cb8e0923d3b61b5e/art/logos/n64dd.svg" alt=""></picture><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (9).png" alt="" width="425"><figcaption></figcaption></figure></div>
 
-Game Console - Lifespan: 1999- 2001
+## Overview
+
+The **64DD** (Disk Drive) is a magnetic disk drive that connects under the Nintendo 64. It was released in December 1999, in Japan only, with the Randnet online service, and was discontinued in 2001. It requires the Expansion Pak.
+
+About ten disks were released: the Mario Artist series (Paint Studio, Talent Studio, Communication Kit, Polygon Studio), SimCity 64, Kyojin no Doshin and its expansion, Japan Pro Golf Tour 64… Some disks expand a cartridge game, like the **F-Zero X Expansion Kit**, which adds a track editor to F-Zero X.
+
+Nintendo 64 cartridge games go in `roms\n64`.
 
 {% embed url="https://en.wikipedia.org/wiki/64DD" %}
 
-## Information
+## At a glance
 
-<table data-header-hidden><thead><tr><th width="184"></th><th></th><th data-hidden></th></tr></thead><tbody><tr><td><strong>Emulators</strong></td><td><ul><li>mupen64 (RMG)</li><li>libretro: mupen64plus next</li><li>libretro: parallel_n64 (only for full NDD games)</li><li>ares</li><li>project64</li></ul></td><td></td></tr><tr><td><strong>Games Location</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c1">📁</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> n64dd</td><td></td></tr><tr><td><strong>File extensions</strong></td><td>.v64 .z64 .n64 .zip .7z .ndd</td><td></td></tr></tbody></table>
+<table><thead><tr><th width="192.75"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\n64dd</code></td></tr><tr><td><strong>Extensions</strong></td><td>.v64 .z64 .n64 .zip .7z .ndd</td></tr><tr><td><strong>Default emulator</strong></td><td>mupen64 (RMG)</td></tr><tr><td><strong>BIOS</strong></td><td><code>IPL_JAP.n64</code> required (<code>IPL_USA.n64</code> and <code>IPL_DEV.n64</code> optional)</td></tr><tr><td><strong>Controller setup</strong></td><td>Automatic, all emulators</td></tr><tr><td><strong>Save states</strong></td><td>libretro cores, RMG; Project64 and ares with hotkeys</td></tr></tbody></table>
 
-## System Features
+## Which emulator should I choose?
 
-<table><thead><tr><th width="256">Retroachievements</th><th width="243">Netplay</th><th>Controller autoconfig</th></tr></thead><tbody><tr><td>RMG: NO<br>lr-mupen64: YES<br>lr-parallel: YES<br>Ares: NO<br>Project64: NO</td><td>RMG: NO<br>lr-mupen64: YES<br>lr-parallel: YES<br>Ares: NO<br>Project64: NO</td><td>RMG: YES<br>lr-mupen64: YES<br>lr-parallel: YES<br>Ares: YES<br>Project64: YES</td></tr></tbody></table>
+| Emulator                        | For whom?       | Strengths                                                            | Limits                                                                                                                                                                             |
+| ------------------------------- | --------------- | -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **mupen64** (RMG, default)      | Everyone        | Standalone disks and cartridge expansions, IPL chosen from the disk. | —                                                                                                                                                                                  |
+| **libretro: mupen64plus\_next** | RetroArch users | Cartridge expansions.                                                | A standalone disk needs a dummy cartridge (see [**Full games with mupen64plus\_next**](nintendo-64-disk-drive.md#full-games-with-mupen64plus_next)). IPL to choose in the options. |
+| **libretro: parallel\_n64**     | RetroArch users | Standalone disks.                                                    | No cartridge expansions.                                                                                                                                                           |
+| **ares**                        | Purists         | Very accurate emulation, standalone disks and expansions.            | Save states with hotkeys.                                                                                                                                                          |
+| **project64**                   | Project64 users | Standalone disks and expansions.                                     | Save states with hotkeys.                                                                                                                                                          |
+
+**If in doubt, keep mupen64 (RMG).**
 
 ## BIOS
 
-<table data-header-hidden><thead><tr><th width="206"></th><th width="533"></th><th data-hidden></th></tr></thead><tbody><tr><td>IPL_JAP.n64<br>Japan</td><td><strong>location:</strong> \bios\Mupen64plus<br><strong>md5:</strong> <code>8d3d9f294b6e174bc7b1d2fd1c727530</code></td><td></td></tr><tr><td>IPL_USA.n64<br>USA</td><td><strong>location:</strong> \bios\Mupen64plus<br><strong>md5:</strong> <code>37c36e4286d36892a9fc70eafe4104be</code></td><td></td></tr><tr><td>IPL_DEV.n64<br>Development Kit</td><td><strong>location:</strong> \bios\Mupen64plus<br><strong>md5:</strong> </td><td></td></tr></tbody></table>
+The 64DD boots on its own program, the IPL. All emulators need it.
+
+<table><thead><tr><th width="132.75">File</th><th width="193.25">Description</th><th width="170.5">Folder</th><th>md5</th></tr></thead><tbody><tr><td><code>IPL_JAP.n64</code></td><td>Japanese IPL: all retail disks</td><td><code>bios\Mupen64plus</code></td><td>8d3d9f294b6e174bc7b1d2fd1c727530</td></tr><tr><td><code>IPL_USA.n64</code></td><td>American IPL (never released): a few prototypes</td><td><code>bios\Mupen64plus</code></td><td>37c36e4286d36892a9fc70eafe4104be</td></tr><tr><td><code>IPL_DEV.n64</code></td><td>Development IPL: development disks</td><td><code>bios\Mupen64plus</code></td><td>aad37b1492886b892f1821f37fd3ae34</td></tr></tbody></table>
+
+`IPL_JAP.n64` is required, the other two are optional. All are checked by RetroBat.
+
+RMG, Project64 and ares receive the three files and choose the IPL from the disk. libretro cores only read one: RetroBat copies the Japanese IPL for them (`IPL.n64` for mupen64plus\_next, `bios\64DD_IPL.bin` for parallel\_n64). For an American or development disk, choose **EMULATION > BIOS > USA** or **DEVKIT** in the game options.
+
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (816).png" alt=""><figcaption></figcaption></figure></div>
+
+## Which game format?
+
+<table><thead><tr><th width="217.75">Format</th><th>Description</th></tr></thead><tbody><tr><td><strong>.ndd</strong></td><td>64DD disk image.</td></tr><tr><td><strong>.z64</strong>, <strong>.v64</strong>, <strong>.n64</strong></td><td>Nintendo 64 cartridge that goes with an expansion disk (see <a href="nintendo-64-disk-drive.md#launching-a-game"><strong>Launching a game</strong></a>).</td></tr><tr><td><strong>.zip</strong>, <strong>.7z</strong></td><td>A compressed game (one game per archive).</td></tr></tbody></table>
 
 ## Controls
 
-Same as [N64](nintendo-64.md#controls)
+Controls are those of the Nintendo 64: see the [**Nintendo 64**](nintendo-64.md#controls) page, **Controls** section. The same layouts and the N64 controller recognition apply.
 
-## Specific System Information
+Hotkeys: see the [**Nintendo 64**](nintendo-64.md#hotkeys) page, **Hotkeys** section (RMG, Project64, ares; RetroArch hotkeys for libretro cores).
 
-### Running Games with Mupen64plus\_next core
+## Folders
 
-There are two types of games on the Nintendo 64DD, full games and game expansions.&#x20;
+<table><thead><tr><th width="335.25">Content</th><th>Folder</th></tr></thead><tbody><tr><td>libretro cores: game saves</td><td><code>saves\n64dd</code></td></tr><tr><td>libretro cores: save states</td><td><code>saves\n64dd\libretro.&#x3C;core></code></td></tr><tr><td>RMG: game saves</td><td><code>saves\n64dd\sram</code></td></tr><tr><td>RMG: save states</td><td><code>saves\n64dd\mupen64</code></td></tr><tr><td>Project64: game saves and save states</td><td><p><code>saves\n64dd\project64</code></p><p><code>saves\n64dd\project64\sstates</code></p></td></tr><tr><td>ares: game saves and save states</td><td><code>saves\n64dd\ares</code></td></tr><tr><td>BIOS</td><td><code>bios\Mupen64plus</code></td></tr></tbody></table>
 
-In order to get n64dd games running successfully, it is required to have **two files per game**.&#x20;
+## Guides
 
-* a .n64 or .z64 game rom
-* a .ndd file (which contains the hard drive part of the game)
+### Launching a game
 
-Both files need to have the exact same filename and in the case of the n64dd .ndd file, it must have a double extension with the same extension than the n64 rom file, added before its own extension.
+**Standalone disk** (Mario Artist, SimCity 64…): put the `.ndd` in `roms\n64dd` and launch it with RMG, Project64, ares or parallel\_n64.
 
-#### Running a n64dd game extension
+**Expansion disk** (F-Zero X Expansion Kit…): you need the cartridge and the disk, with the same name. The disk keeps the cartridge extension, followed by `.ndd`:
 
-In the case of game expansion like the one in the example below, the n64 game is the actual ROM file for which the n64dd .ndd file is the expansion.&#x20;
+<table><thead><tr><th width="215.25">File</th><th>Example</th></tr></thead><tbody><tr><td>Cartridge</td><td><code>F-Zero X - Expansion Kit (Japan).z64</code></td></tr><tr><td>Disk</td><td><code>F-Zero X - Expansion Kit (Japan).z64.ndd</code></td></tr></tbody></table>
 
-Example filenames with the expansion "F-Zero X Expansion Kit":
+Both files show in the list: launch either one, RetroBat finds the other (RMG, Project64, ares, mupen64plus\_next). With ares, the cartridge can also stay in `roms\n64`, with the same name.
 
-* Rename n64dd .ndd file\
-  `F-Zero X - Expansion Kit (Japan).ndd`\
-  to\
-  `F-Zero X - Expansion Kit (Japan).n64.ndd`
-* Rename n64 rom file\
-  `F-Zero X (Japan).n64`\
-  &#x20;to \
-  `F-Zero X - Expansion Kit (Japan).n64`
-* Run expansion with\
-  `F-Zero X - Expansion Kit (Japan).n64`
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (817).png" alt=""><figcaption></figcaption></figure></div>
 
-Now from RetroBat:&#x20;
+### Full games with mupen64plus\_next
 
-* [Select the right BIOS](nintendo-64-disk-drive.md#bios-selection)
-* Launch the .n64 (or .z64) file, not the .ndd file:
+mupen64plus\_next only launches a disk together with a cartridge. For a standalone disk, add a dummy cartridge:
 
-<div align="left"><figure><img src="https://i.imgur.com/dlLRJ9Q.png" alt=""><figcaption></figcaption></figure></div>
+1. Rename the disk with a double extension: `SimCity 64 (Japan).ndd` becomes `SimCity 64 (Japan).z64.ndd`.
+2. Copy any Nintendo 64 cartridge next to it and rename it `SimCity 64 (Japan).z64`.
+3. Launch the game.
 
-#### Running a n64dd full game
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (818).png" alt=""><figcaption></figcaption></figure></div>
 
-For the full games, you also always need two files, so the n64dd .ndd file of the full game and another n64 rom of any title that you just need to rename (pick any game from the same region as the full ndd game).<br>
+If the game of the dummy cartridge starts, the disk is not recognized: check the IPL (see [**BIOS**](nintendo-64-disk-drive.md#bios)) or use another dump of the disk. The other emulators do not need a dummy cartridge.
 
-Example with the full game "SimCity 64":
+## Known issues
 
-* Rename `SimCity 64 (Japan).ndd` to `SimCity 64 (Japan).n64.ndd`
-* Pick any n64 roms file and rename it `SimCity 64 (Japan).n64`
-* Then run `SimCity 64 (Japan).n64` in RetroBat.
-
-Now from RetroBat:&#x20;
-
-* [Select the right BIOS](nintendo-64-disk-drive.md#bios-selection)
-* Launch the .n64 (or .z64) file, not the .ndd file:
-
-<div align="left"><figure><img src="https://i.imgur.com/PaYnyTC.png" alt=""><figcaption></figcaption></figure></div>
-
-{% hint style="warning" %}
-WARNING: the core is very picky with the .ndd dump used.
-
-If you notice that the running game is the one from the "fake .n64 or .z64 rom used", it usually means that you are not using a correct .ndd file dump.
-{% endhint %}
-
-### Running Games with parallel\_n64 core
-
-Parallel\_n64 core can run directly .ndd files, however it is only possible to run full N64DD games as of now (such as SimCity64), game extensions will not run with this core.
-
-Just place the full .ndd game in your `\roms\n64dd` folder, select the parallel\_n64 core in RetroBat and the [right BIOS](nintendo-64-disk-drive.md#bios-selection), and launch the .ndd game.
-
-### BIOS selection
-
-Althrough only commercialized in Japan, US games are available for the n64dd system, as well as prototypes using a specific "dev" BIOS.
-
-The right BIOS can be selected directly in Retrobat Games Options menu, per game.
-
-<div align="left"><figure><img src="https://i.imgur.com/htqkK3Q.png" alt=""><figcaption><p>Advanced System Options / Emulation / BIOS</p></figcaption></figure></div>
+| Issue                                                           | Solution                                                                                                             |
+| --------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| The game does not start or stays on a black screen              | Check `IPL_JAP.n64` in `bios\Mupen64plus` (see [**BIOS**](nintendo-64-disk-drive.md#bios)).                          |
+| An American or development disk does not start (libretro cores) | Choose the **USA** or **DEVKIT** IPL in **EMULATION > BIOS**.                                                        |
+| The cartridge game starts without the disk                      | Check the names of both files (see [**Launching a game**](nintendo-64-disk-drive.md#launching-a-game)).              |
+| A standalone disk does not start with mupen64plus\_next         | See [**Full games with mupen64plus\_next**](nintendo-64-disk-drive.md#full-games-with-mupen64plus_next), or use RMG. |
+| An expansion does not start with parallel\_n64                  | parallel\_n64 only reads standalone disks: use RMG.                                                                  |

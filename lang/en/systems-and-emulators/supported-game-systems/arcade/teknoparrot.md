@@ -4,7 +4,7 @@ description: TeknoGods
 
 # TeknoParrot
 
-<div align="left"><figure><img src="../../../.gitbook/assets/image.png" alt="" width="295"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (10).png" alt="" width="295"><figcaption></figcaption></figure></div>
 
 ## Overview
 
@@ -40,9 +40,9 @@ TeknoParrot is not included with RetroBat.
 2. Extract the archive to the `emulators\teknoparrot` folder and run the installer: it downloads TeknoParrot and the required components.
 3. Start `emulators\teknoparrot\TeknoParrotUi.exe` once and install all the updates it offers.
 
-<div align="left"><figure><img src="../../../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (4) (1).png" alt=""><figcaption></figcaption></figure></div>
 
-<div align="left"><figure><img src="../../../.gitbook/assets/image (3).png" alt=""><figcaption><p>TeknoParrot updates</p></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (3) (1).png" alt=""><figcaption><p>TeknoParrot updates</p></figcaption></figure></div>
 
 TeknoParrot also recommends installing **DirectX (June 2010)** and the **Visual C++ Redistributable** packages (links on its download page).
 
@@ -62,13 +62,13 @@ No BIOS required.
 
 Each game is a **folder** (copy of the cabinet hard drive). Rename the folder with the `.teknoparrot`, `.parrot` or `.game` extension and put it in `roms\teknoparrot`.
 
-<div align="left"><figure><img src="../../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure></div>
 
 RetroBat uses the folder name (without the extension) to find the game's **TeknoParrot profile**. The easiest is to use the profile name, i.e. the name of the game's `.xml` file in `emulators\teknoparrot\GameProfiles` (or of the `.json` file in `emulators\teknoparrot\Metadata`).
 
 For example, for _Mario Kart Arcade GP DX_ (profile `MKDX.xml`): `MKDX.teknoparrot`, `MKDX.parrot` or `MKDX.game`.
 
-<div align="left"><figure><img src="../../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure></div>
 
 RetroBat also recognizes:
 
