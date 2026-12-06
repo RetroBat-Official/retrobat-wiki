@@ -163,6 +163,10 @@ Pour plus de précision, placez la DolphinBar (ou la barre de capteur) **sous** 
 WiimoteGun et Wiimote4Guns ne doivent pas tourner en même temps.
 {% endhint %}
 
+{% hint style="info" %}
+Avec **U-Shoot** (jeux Lindbergh), Wiimote4Guns doit être en mode souris RawInput (UMDF2 / HIDMaestro, le mode par défaut, ou VMulti), pas en mode SendInput. Connectez les Wiimotes avant de lancer le jeu. Avec le mapping par défaut : **+** = crédit, **−** = Start, **B** = gâchette, **A** = rechargement, **1** = bouton du pistolet. Voir la section U-Shoot de la page Contrôle des pistolets.
+{% endhint %}
+
 ## Autres pistolets
 
 * [Gun4IR](https://www.gun4ir.com/)
