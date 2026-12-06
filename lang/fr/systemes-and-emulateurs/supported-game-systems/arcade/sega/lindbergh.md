@@ -18,11 +18,11 @@ RetroBat propose deux émulateurs : **Linuxloader** (par défaut), qui lance les
 
 ## En bref
 
-<table><thead><tr><th width="269"></th><th></th></tr></thead><tbody><tr><td><strong>Dossier des jeux</strong></td><td><code>roms\lindbergh</code></td></tr><tr><td><strong>Extensions</strong></td><td>.game</td></tr><tr><td><strong>Émulateur par défaut</strong></td><td>linuxloader</td></tr><tr><td><strong>BIOS</strong></td><td>Aucun</td></tr><tr><td><strong>Configuration des manettes</strong></td><td>Automatique, tous les émulateurs (mappage par type de jeu pour Linuxloader)</td></tr><tr><td><strong>Sauvegardes instantanées</strong></td><td>Non</td></tr><tr><td><strong>RetroAchievements</strong></td><td>Non</td></tr><tr><td><strong>Jeu en réseau</strong></td><td>Non</td></tr><tr><td><strong>Pistolets</strong></td><td>Linuxloader (1 pistolet, 4 avec DemulShooter), TeknoParrot</td></tr><tr><td><strong>Volants</strong></td><td>Linuxloader, TeknoParrot</td></tr><tr><td><strong>BIOS optionnels</strong></td><td>—</td></tr></tbody></table>
+<table><thead><tr><th width="269"></th><th></th></tr></thead><tbody><tr><td><strong>Dossier des jeux</strong></td><td><code>roms\lindbergh</code></td></tr><tr><td><strong>Extensions</strong></td><td>.game</td></tr><tr><td><strong>Émulateur par défaut</strong></td><td>linuxloader</td></tr><tr><td><strong>BIOS</strong></td><td>Aucun</td></tr><tr><td><strong>Configuration des manettes</strong></td><td>Automatique, tous les émulateurs (mappage par type de jeu pour Linuxloader)</td></tr><tr><td><strong>Sauvegardes instantanées</strong></td><td>Non</td></tr><tr><td><strong>RetroAchievements</strong></td><td>Non</td></tr><tr><td><strong>Jeu en réseau</strong></td><td>Non</td></tr><tr><td><strong>Pistolets</strong></td><td>Linuxloader (1 pistolet, 4 avec DemulShooter ou U-Shoot), TeknoParrot</td></tr><tr><td><strong>Volants</strong></td><td>Linuxloader, TeknoParrot</td></tr><tr><td><strong>BIOS optionnels</strong></td><td>—</td></tr></tbody></table>
 
 ## Quel émulateur choisir ?
 
-<table><thead><tr><th width="150.75">Émulateur</th><th>Points forts</th><th>Limites</th></tr></thead><tbody><tr><td><strong>linuxloader</strong> (défaut)</td><td>Lance les jeux directement, sans profil à installer. Manettes, volants et pistolets configurés automatiquement, dispositions arcade, bordure blanche pour les pistolets Sinden, corrections propres à certains jeux.</td><td>Un seul pistolet sans DemulShooter.</td></tr><tr><td><strong>teknoparrot</strong></td><td>Interface et profils de TeknoParrot, nombreux jeux d'autres cartes.</td><td>Demande un profil TeknoParrot pour chaque jeu (voir la page <a href="../teknoparrot.md"><strong>TeknoParrot</strong></a>).</td></tr></tbody></table>
+<table><thead><tr><th width="150.75">Émulateur</th><th>Points forts</th><th>Limites</th></tr></thead><tbody><tr><td><strong>linuxloader</strong> (défaut)</td><td>Lance les jeux directement, sans profil à installer. Manettes, volants et pistolets configurés automatiquement, dispositions arcade, bordure blanche pour les pistolets Sinden, corrections propres à certains jeux.</td><td>Un seul pistolet sans DemulShooter ni U-Shoot.</td></tr><tr><td><strong>teknoparrot</strong></td><td>Interface et profils de TeknoParrot, nombreux jeux d'autres cartes.</td><td>Demande un profil TeknoParrot pour chaque jeu (voir la page <a href="../teknoparrot.md"><strong>TeknoParrot</strong></a>).</td></tr></tbody></table>
 
 ## BIOS
 
@@ -36,7 +36,7 @@ Un jeu Lindbergh est un dossier, qui contient le plus souvent un dossier `disk0`
 
 <table><thead><tr><th width="450.25">Exemple</th><th>Explication</th></tr></thead><tbody><tr><td>roms\lindbergh\hotd4.game\disk0\elf\hod4M.elf</td><td>dossier .game avec disk0</td></tr><tr><td>roms\lindbergh\hummerxt.game\hummer_master.elf</td><td>dossier .game sans disk0</td></tr><tr><td>roms\lindbergh\hummerxt\hummerxt.game</td><td>fichier .game à côté du fichier elf</td></tr></tbody></table>
 
-Donnez au dossier ou au fichier `.game` le nom court du jeu : il permet à DemulShooter de reconnaître le jeu et, pour un dossier, à RetroBat de trouver le programme quand il est dans un sous-dossier (par exemple `disk0\elf`).
+Donnez au dossier ou au fichier `.game` le nom court du jeu : il permet à DemulShooter et à U-Shoot de reconnaître le jeu et, pour un dossier, à RetroBat de trouver le programme quand il est dans un sous-dossier (par exemple `disk0\elf`).
 
 <details>
 
@@ -82,7 +82,7 @@ RetroBat écrit le fichier `controls.ini` de Linuxloader à chaque lancement, po
 
 **Commandes communes**
 
-<table><thead><tr><th width="157">Borne</th><th width="242.5">Manette</th><th>Clavier</th></tr></thead><tbody><tr><td>Start</td><td>START</td><td><code>1</code> / <code>2</code></td></tr><tr><td>Crédit</td><td>SELECT</td><td><code>5</code> / <code>6</code></td></tr><tr><td>Test</td><td>R3 (avec <strong>MODE TEST</strong>)</td><td><code>0</code></td></tr><tr><td>Service</td><td>L3 (avec <strong>MODE TEST</strong>)</td><td><code>9</code></td></tr><tr><td>Quitter le jeu</td><td>START + SELECT</td><td>Échap</td></tr></tbody></table>
+<table><thead><tr><th width="157">Borne</th><th width="242.5">Manette</th><th>Clavier</th></tr></thead><tbody><tr><td>Start</td><td>START</td><td><code>1</code> / <code>2</code></td></tr><tr><td>Crédit</td><td>SELECT</td><td><code>5</code> / <code>6</code></td></tr><tr><td>Test</td><td>R3 (<strong>TEST/SERVICE SUR L3/R3</strong>)</td><td><code>0</code></td></tr><tr><td>Service</td><td>L3 (<strong>TEST/SERVICE SUR L3/R3</strong>)</td><td><code>9</code></td></tr><tr><td>Quitter le jeu</td><td>START + SELECT</td><td>Échap</td></tr></tbody></table>
 
 **Jeux à boutons** (Virtua Fighter 5, Virtua Tennis 3…)
 
@@ -128,7 +128,15 @@ Les jeux au pistolet (**The House of the Dead 4**, **Let's Go Jungle!**, **2 Spi
 
 <table><thead><tr><th width="225.25">Borne</th><th>Pistolet / souris</th></tr></thead><tbody><tr><td>Gâchette</td><td>Clic gauche</td></tr><tr><td>Recharger</td><td>Clic droit (<strong>MAPPING DU RECHARGEMENT</strong>)</td></tr><tr><td>Bouton du pistolet</td><td>Clic du milieu (<strong>MAPPING DU BOUTON DU PISTOLET</strong>)</td></tr><tr><td>Bouton d'action</td><td>Start (<strong>MAPPING DU BOUTON D'ACTION</strong>)</td></tr><tr><td>Pédales gauche / droite</td><td>Flèches gauche / droite</td></tr></tbody></table>
 
-Linuxloader ne gère qu'un pistolet. Pour jouer à plusieurs, activez **PISTOLETS > UTILISER DEMULSHOOTER** (DemulShooter s'installe depuis le menu de téléchargement de RetroBat) : le nom du dossier ou du fichier `.game` doit alors être celui de la liste (`hotd4`, `lgj`, `2spicy`…). Avec un pistolet Sinden, RetroBat active la bordure blanche de Linuxloader (**ACTIVER LA BORDURE BLANCHE**). Pour plus de détails, voir la page [**Contrôle des pistolets**](../../../../controleurs/pistolets_controles.md).
+Linuxloader ne gère qu'un pistolet. Pour jouer à plusieurs, choisissez un outil dans **PISTOLETS > OUTIL POUR GUNS** :
+
+* **AUTO** (défaut) ou **DÉSACTIVÉ** : Linuxloader seul, un pistolet ;
+* **DEMULSHOOTER** : jusqu'à 4 pistolets avec DemulShooter ;
+* **U-SHOOT** : jusqu'à 4 pistolets avec U-Shoot, le successeur de DemulShooter (DemulShooter sert à sa place si U-Shoot ne connaît pas le jeu).
+
+DemulShooter et U-Shoot s'installent depuis le store de RetroBat au premier lancement qui en a besoin. Le nom du dossier ou du fichier `.game` doit être celui de la liste (`hotd4`, `lgj`, `2spicy`…). Avec U-Shoot, le crédit et Start se font au clavier (`5` / `6` et `1` / `2`) ou avec les boutons du pistolet (avec Wiimote4Guns : **+** = crédit, **−** = Start), pas avec une manette.
+
+Avec un pistolet Sinden, RetroBat active la bordure blanche de Linuxloader (**ACTIVER LA BORDURE BLANCHE**). Pour le détail de DemulShooter et d'U-Shoot, voir la page [**Contrôle des pistolets**](../../../../controleurs/pistolets_controles.md).
 
 ### Volants
 
@@ -146,7 +154,9 @@ Avec **VOLANTS DE COURSE > ACTIVER LES VOLANTS**, le volant DirectInput est conf
 
 ### Menu de test
 
-Le menu de test de la borne permet de calibrer les pistolets, de choisir la difficulté ou de vérifier les commandes. Activez **ÉMULATION > MODE TEST** : le jeu démarre directement dans le menu de test, et R3 / L3 deviennent Test / Service (`0` / `9` au clavier).
+Le menu de test de la borne permet de calibrer les pistolets, de choisir la difficulté ou de vérifier les commandes. En jeu, **R3** (ou **0** au clavier) l'ouvre quand le jeu le permet, **L3** (ou **9**) est le bouton Service. **CONTRÔLES > TEST/SERVICE SUR L3/R3**, activé par défaut, permet de les retirer de la manette.
+
+Certains jeux ont un menu de test séparé, accessible seulement au démarrage (The House of the Dead 4, The House of the Dead EX, Rambo, Virtua Tennis 3…). Activez **ÉMULATION > DÉMARRER EN MODE TEST** : le jeu démarre directement dans son menu de test.
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/image (636).png" alt="" width="387"><figcaption></figcaption></figure></div>
 
@@ -160,4 +170,4 @@ Le menu de test de la borne permet de calibrer les pistolets, de choisir la diff
 
 ## Problèmes connus
 
-<table><thead><tr><th width="279">Problème</th><th>Solution</th></tr></thead><tbody><tr><td>Le jeu revient aussitôt à la liste des jeux</td><td>Vérifiez que le dossier ou le fichier <code>.game</code> porte le nom court du jeu. Si le programme du jeu est dans un sous-dossier inhabituel, placez un fichier <code>.game</code> à côté de lui. Voir la section <a href="lindbergh.md#quel-format-de-jeu"><strong>Quel format de jeu ?</strong></a>.</td></tr><tr><td>The House of the Dead 4 tourne trop vite</td><td>Réglez <strong>ÉMULATION > FRÉQUENCE DU PROCESSEUR</strong>.</td></tr><tr><td>DemulShooter ne reconnaît pas le jeu</td><td>Renommez le dossier ou le fichier <code>.game</code> avec le nom attendu (<code>hotd4</code>, <code>lgj</code>, <code>rambo</code>…).</td></tr><tr><td>Les joueurs 1 et 2 sont inversés</td><td>Activez <strong>CONTRÔLES > INVERSER J1 ET J2</strong>.</td></tr><tr><td>Outrun 2 SP SDX s'arrête sur une erreur de borne</td><td>Activez <strong>CORRECTIFS > OUTRUN IGNORER LA VÉRIF. DE LA BORNE</strong>.</td></tr></tbody></table>
+<table><thead><tr><th width="279">Problème</th><th>Solution</th></tr></thead><tbody><tr><td>Le jeu revient aussitôt à la liste des jeux</td><td>Vérifiez que le dossier ou le fichier <code>.game</code> porte le nom court du jeu. Si le programme du jeu est dans un sous-dossier inhabituel, placez un fichier <code>.game</code> à côté de lui. Voir la section <a href="lindbergh.md#quel-format-de-jeu"><strong>Quel format de jeu ?</strong></a> de cette page.</td></tr><tr><td>The House of the Dead 4 tourne trop vite</td><td>Réglez <strong>ÉMULATION > FRÉQUENCE DU PROCESSEUR</strong>.</td></tr><tr><td>DemulShooter ou U-Shoot ne reconnaît pas le jeu</td><td>Renommez le dossier ou le fichier <code>.game</code> avec le nom attendu (<code>hotd4</code>, <code>lgj</code>, <code>rambo</code>…).</td></tr><tr><td>Les joueurs 1 et 2 sont inversés</td><td>Activez <strong>CONTRÔLES > INVERSER J1 ET J2</strong>.</td></tr><tr><td>Outrun 2 SP SDX s'arrête sur une erreur de borne</td><td>Activez <strong>CORRECTIFS > OUTRUN IGNORER LA VÉRIF. DE LA BORNE</strong>.</td></tr><tr><td>Avec U-Shoot, impossible de mettre un crédit ou de lancer la partie</td><td>Utilisez le clavier (<code>5</code> / <code>6</code> pour le crédit, <code>1</code> / <code>2</code> pour Start) ou les boutons du pistolet (Wiimote4Guns : <strong>+</strong> = crédit, <strong>−</strong> = Start). La croix d'une Wiimote sur DolphinBar (sans Wiimote4Guns) ne sert pas avec U-Shoot. Wiimote4Guns doit être en mode souris RawInput (pas SendInput), Wiimotes connectées avant de lancer le jeu.</td></tr><tr><td>2 Spicy : la visée est décalée avec U-Shoot</td><td>Calibrez les pistolets dans le menu de test du jeu (<strong>ÉMULATION > DÉMARRER EN MODE TEST</strong>).</td></tr></tbody></table>
