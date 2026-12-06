@@ -4,33 +4,58 @@ description: Nintendo Hack
 
 # Game Boy MSU
 
-## Information
+## Overview
 
-<table data-header-hidden><thead><tr><th width="184"></th><th></th><th data-hidden></th></tr></thead><tbody><tr><td><strong>Emulators</strong></td><td><ul><li>libretro : bsnes</li><li>libretro: bsnes_hd_beta</li></ul></td><td></td></tr><tr><td><strong>Games Location</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c1">📁</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> sgb-msu1</td><td></td></tr><tr><td><strong>File extensions</strong></td><td>.gb .gbc .squashfs</td><td></td></tr></tbody></table>
+The **Game Boy MSU** system groups the Game Boy game hacks that use the **MSU-1** through the Super Game Boy. The MSU-1 is an imaginary chip created by byuu (Near), the author of bsnes, which adds CD-quality music to the Super Nintendo (see the [**Super NES MSU-1**](../../game-consoles/nintendo-game-consoles/super-nes-msu-1.md) page). Since the Super Game Boy is a Super Nintendo cartridge, a hack can modify its program to replace the music of a Game Boy game (for example The Legend of Zelda: Link's Awakening).
 
-## System Features
+These games run with bsnes, which emulates the Super Nintendo and the Super Game Boy. The buttons are those of the [**Super Game Boy**](../../game-consoles/nintendo-game-consoles/super-game-boy.md) page.
 
-<table><thead><tr><th width="256">Retroachievements</th><th width="243">Netplay</th><th>Controller autoconfig</th></tr></thead><tbody><tr><td>YES</td><td>YES</td><td>YES</td></tr></tbody></table>
+## At a glance
+
+<table><thead><tr><th width="231.5"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\sgb-msu1</code></td></tr><tr><td><strong>Extensions</strong></td><td>.gb .gbc .squashfs</td></tr><tr><td><strong>Default emulator</strong></td><td>libretro: bsnes</td></tr><tr><td><strong>BIOS</strong></td><td>Super Game Boy <code>.sfc</code> (modified by the hack) next to each game</td></tr><tr><td><strong>Controller setup</strong></td><td>Automatic</td></tr><tr><td><strong>Save states</strong></td><td>libretro cores</td></tr><tr><td><strong>RetroAchievements</strong></td><td>libretro cores (games listed on RetroAchievements)</td></tr><tr><td><strong>Netplay</strong></td><td>libretro cores</td></tr></tbody></table>
+
+## Which emulator should I choose?
+
+<table><thead><tr><th width="169">Emulator</th><th width="152.25">For whom?</th><th width="248">Strengths</th><th>Limits</th></tr></thead><tbody><tr><td><strong>libretro: bsnes</strong> (default)</td><td>Everyone</td><td>Very accurate bsnes emulation, the emulator the MSU-1 was created for.</td><td>—</td></tr><tr><td><strong>libretro: bsnes_hd_beta</strong></td><td>Curious players</td><td>bsnes with the high definition options (only useful in Mode 7, which Game Boy games do not use).</td><td>Beta version.</td></tr></tbody></table>
+
+**If in doubt, keep libretro: bsnes.**
 
 ## BIOS
 
-<table><thead><tr><th width="187">Bios file</th><th width="108">Folder</th><th>md5</th></tr></thead><tbody><tr><td>gb_bios.bin</td><td><code>\bios</code></td><td>32fbbd84168d3482956eb3c5051637f5</td></tr><tr><td>sgb_boot.bin</td><td><code>\bios</code></td><td>d574d4f9c12f305074798f54c091a8b4</td></tr><tr><td>sgb2_boot.bin</td><td><code>\bios</code></td><td>e0430bca9925fb9882148fd2dc2418c1</td></tr><tr><td>SGB1.sfc</td><td><code>\bios</code></td><td>b15ddb15721c657d82c5bab6db982ee9</td></tr><tr><td>SGB2.sfc</td><td><code>\bios</code></td><td>8ecd73eb4edf7ed7e81aef1be80031d5</td></tr></tbody></table>
+There is no BIOS to put in `bios`: each game needs the Super Game Boy program, **supplied modified by the hack** (`.sfc`). bsnes looks for it next to the game, under the same name. This modified program plays the music.
+
+Without this file, bsnes uses `SGB1.sfc` or `SGB2.sfc` from the `bios` folder (see the [**Super Game Boy**](../../game-consoles/nintendo-game-consoles/super-game-boy.md) page): the game starts without the MSU-1 music.
+
+## Which game format?
+
+A Game Boy MSU game is made of several files with the same name:
+
+<table><thead><tr><th width="251.5">File</th><th>Description</th></tr></thead><tbody><tr><td><code>game.gb</code> (or <code>.gbc</code>)</td><td>The Game Boy game, sometimes modified by the hack.</td></tr><tr><td><code>game.sfc</code></td><td>The Super Game Boy program modified by the hack, renamed like the game.</td></tr><tr><td><code>game-1.pcm</code>, <code>game-2.pcm</code>…</td><td>The music, one file per track.</td></tr><tr><td><code>game.msu</code></td><td>The MSU-1 data, for hacks that have some.</td></tr></tbody></table>
+
+Put each game in its own folder, with all its files:
+
+```
+roms\sgb-msu1\Links Awakening MSU-1\Links Awakening.gb
+roms\sgb-msu1\Links Awakening MSU-1\Links Awakening.sfc
+roms\sgb-msu1\Links Awakening MSU-1\Links Awakening.msu
+roms\sgb-msu1\Links Awakening MSU-1\Links Awakening-1.pcm
+...
+```
+
+The **.squashfs** format groups all the files of a game in a single one: RetroBat opens it before starting the game.
+
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (838).png" alt=""><figcaption></figcaption></figure></div>
 
 ## Controls
 
-[Same as Super Nes](../../game-consoles/nintendo-game-consoles/super-nintendo-entertainment-system-super-famicom.md#controls)
+RetroBat sets up the controllers automatically. The buttons (SOUTH = B, EAST = A, SELECT, START) and the **INVERT FACE BUTTONS** and **REMAP SELECT TO** options are those of the [**Game Boy**](game-boy.md#controls) page. Hotkeys are the RetroArch ones (see the [**Hotkeys**](../../../../navigation/hotkeys.md) page).
 
-## Specific system information
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (840).png" alt="" width="338"><figcaption></figcaption></figure></div>
 
-### Game format
+## Folders
 
-The following files are required to make MSU games launch succesfully:
+<table><thead><tr><th width="251.5">Content</th><th>Folder</th></tr></thead><tbody><tr><td>Game saves</td><td><code>saves\sgb-msu1</code></td></tr><tr><td>Save states</td><td><code>saves\sgb-msu1\libretro.&#x3C;core></code> (e.g. <code>saves\sgb-msu1\libretro.bsnes</code>)</td></tr></tbody></table>
 
-* GameBoy game rom
-* The "Super Game Boy 2 (Japan).sfc" rom, which must be renamed with the same name as the gameBoy rom above (with .sfc extension)
-* The .msu patch file (renamed with the same name as the game rom)
-* The .pcm audio files
+## Known issues
 
-#### Example:
-
-<div align="left"><figure><img src="../../../../.gitbook/assets/xx9L9Mn.png" alt=""><figcaption></figcaption></figure></div>
+<table><thead><tr><th width="354">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>The game starts without the MSU-1 music</td><td>The hack's <code>.sfc</code> must be next to the game and have its name (<code>game.sfc</code>). The <code>.pcm</code> files must be named <code>game-1.pcm</code>, <code>game-2.pcm</code>…</td></tr><tr><td>The game does not start</td><td>The hack's <code>.sfc</code> is missing, and <code>SGB1.sfc</code> / <code>SGB2.sfc</code> are not in <code>bios</code>.</td></tr><tr><td>A Game Boy game without MSU-1</td><td>Put it in <code>roms\sgb</code> (Super Game Boy) or <code>roms\gb</code>.</td></tr></tbody></table>

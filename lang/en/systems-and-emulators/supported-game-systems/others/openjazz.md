@@ -1,39 +1,49 @@
 # OpenJazz
 
-<div align="left"><figure><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/e1e3f326b01db8c8ad706d1dda3b77c1f26e3890/art/logos/openjazz.svg" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (825).png" alt=""><figcaption></figcaption></figure></div>
 
-Game engine to play Jazz Jackrabbit
+## Overview
+
+**Jazz Jackrabbit** (Epic MegaGames, 1994) is a fast PC platform game, with an armed rabbit against Devan Shell's turtles.
+
+RetroBat uses **OpenJazz**, a free rewrite of the engine: high resolution and controller play.
+
+The game files are not provided: use the ones from your own copy (DOS CD, [GOG](https://www.gog.com/game/jazz_jackrabbit_collection)) or the shareware version.
 
 {% embed url="https://alister.eu/jazz/oj/" %}
 
-## Information
+## At a glance
 
-<table data-header-hidden><thead><tr><th width="224"></th><th></th></tr></thead><tbody><tr><td><strong>Emulators</strong></td><td><ul><li>openjazz</li></ul></td></tr><tr><td><strong>File folder</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> openjazz</td></tr><tr><td><strong>File extension</strong></td><td>.openjazz</td></tr></tbody></table>
+<table><thead><tr><th width="265.25"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\openjazz</code></td></tr><tr><td><strong>Extensions</strong></td><td>.openjazz</td></tr><tr><td><strong>Default emulator</strong></td><td>openjazz</td></tr><tr><td><strong>BIOS</strong></td><td>None (game files to provide)</td></tr><tr><td><strong>Controller setup</strong></td><td>Automatic</td></tr><tr><td><strong>Save states</strong></td><td>No: in-game saves</td></tr><tr><td><strong>RetroAchievements</strong></td><td>No</td></tr><tr><td><strong>Netplay</strong></td><td>No</td></tr><tr><td><strong>Light guns</strong></td><td>—</td></tr><tr><td><strong>Wheels</strong></td><td>—</td></tr><tr><td><strong>Optional BIOS</strong></td><td>—</td></tr></tbody></table>
 
-## Bios Information
+## Which game format?
 
-No BIOS required.
+An empty `.openjazz` file placed in the folder of `JAZZ.EXE` starts the game of this folder.
 
 ## Controls
 
-Controls must be configured within the emulator.
+RetroBat configures the player 1 controller; controls are changed in the game options.
 
-## Specific system information
+### Hotkeys
 
-### Install game in the emulator
+<table><thead><tr><th width="282.75">Hotkey</th><th>Action</th></tr></thead><tbody><tr><td>HOTKEY + START</td><td>Quit</td></tr></tbody></table>
 
-OpenJazz requires a copy of the 1994/1995 Jazz Jackrabbit game, it can be obtained on GOG or from your old DOS CDRom drawer.
+## Folders
 
-**Step 1 : download the emulator**
+<table><thead><tr><th width="240.25">Content</th><th>Folder</th></tr></thead><tbody><tr><td>Game</td><td><code>roms\openjazz\jazz</code></td></tr></tbody></table>
 
-Copy the game files in the roms\openjazz folder of your RetroBat installation, in a "jazz" subfolder:
+## Guides
 
-<div align="left"><figure><img src="https://i.imgur.com/lPqU55R.png" alt=""><figcaption></figcaption></figure></div>
+### Install the game
 
-#### Step 2 : create the file for RetroBat
+1. Copy the game files (GOG, or DOS CD) to a `jazz` subfolder of `roms\openjazz`:
 
-Create an empty .txt file with the name of the game and change the extension of the file to ".openjazz":
+<div align="left"><figure><img src="../../../.gitbook/assets/image (827).png" alt=""><figcaption></figcaption></figure></div>
 
-<div align="left"><figure><img src="../../../.gitbook/assets/f0eqO33.png" alt=""><figcaption></figcaption></figure></div>
+2. Create an empty text file with the game name, then change its extension to `.openjazz`. It must be in the same folder as `JAZZ.EXE`:
 
-The file must be located in the same folder as the **JAZZ.EXE** file.
+<div align="left"><figure><img src="../../../.gitbook/assets/image (826).png" alt=""><figcaption></figcaption></figure></div>
+
+### Options
+
+**INTERNAL GAME RESOLUTION** up to 1920x1080; with a high resolution, **VISUAL RENDERING > GAME ZOOM** makes the picture bigger.
