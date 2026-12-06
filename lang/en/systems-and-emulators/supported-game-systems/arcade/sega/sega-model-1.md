@@ -59,7 +59,7 @@ The `.decomp` extension is for PC ports, see the [**Recompilations**](../../othe
 
 RetroBat automatically configures controllers for all emulators. The **AUTOCONFIGURE CONTROLLERS** option of Keisho and Supermodel keeps your own configuration.
 
-<table><thead><tr><th width="295.25">Cabinet</th><th>Controller</th></tr></thead><tbody><tr><td>Joystick, steering wheel</td><td>Left stick (and D-pad for the joystick)</td></tr><tr><td>Accelerator, brake</td><td>R2, L2</td></tr><tr><td>Gear up / down</td><td>R1 / L1</td></tr><tr><td>View buttons (VR1 to VR4)</td><td>Face buttons (SOUTH, EAST, WEST, NORTH)</td></tr><tr><td>Start, Coin</td><td>START, SELECT</td></tr><tr><td>Service, Test</td><td>L3, R3</td></tr></tbody></table>
+<table><thead><tr><th width="295.25">Cabinet</th><th>Controller</th></tr></thead><tbody><tr><td>Joystick, steering wheel</td><td>Left stick (and D-pad for the joystick)</td></tr><tr><td>Accelerator, brake</td><td>R2, L2</td></tr><tr><td>Gear up / down</td><td>R1 / L1</td></tr><tr><td>View buttons (VR1 to VR4)</td><td>Face buttons (SOUTH, EAST, WEST, NORTH)</td></tr><tr><td>Start, Coin</td><td>START, SELECT</td></tr><tr><td>Service, Test</td><td>L3, R3 (<strong>CONTROLS > TEST/SERVICE ON L3/R3</strong> option, on by default)</td></tr></tbody></table>
 
 **Per game:**
 
@@ -85,33 +85,22 @@ For more details on wheels, see the [**Wheels**](../../../../controllers/support
 
 **Keisho**
 
-| Hotkey             | Action                     | Keyboard  |
-| ------------------ | -------------------------- | --------- |
-| **HOTKEY + START** | Exit                       | ESC       |
-| **HOTKEY + SOUTH** | Keisho menu                | F1        |
-| **HOTKEY + WEST**  | Save state                 | F2        |
-| **HOTKEY + NORTH** | Load state                 | F4        |
-| **HOTKEY + LEFT**  | Rewind (**REWIND** option) | BACKSPACE |
-| **HOTKEY + RIGHT** | Fast forward               | L         |
-| **L3** / **R3**    | Service / Test             | 9 / 0     |
-| —                  | Screenshot                 | F8        |
-| —                  | Pause                      | P         |
-| —                  | Fullscreen                 | F         |
+<table><thead><tr><th width="180.75">Hotkey</th><th width="349.25">Action</th><th>Keyboard</th></tr></thead><tbody><tr><td><strong>HOTKEY + START</strong></td><td>Exit</td><td>ESC</td></tr><tr><td><strong>HOTKEY + SOUTH</strong></td><td>Keisho menu</td><td>F1</td></tr><tr><td><strong>HOTKEY + WEST</strong></td><td>Save state</td><td>F2</td></tr><tr><td><strong>HOTKEY + NORTH</strong></td><td>Load state</td><td>F4</td></tr><tr><td><strong>HOTKEY + LEFT</strong></td><td>Rewind (<strong>REWIND</strong> option)</td><td>BACKSPACE</td></tr><tr><td><strong>HOTKEY + RIGHT</strong></td><td>Fast forward</td><td>L</td></tr><tr><td><strong>L3</strong> / <strong>R3</strong></td><td>L3, R3 (<strong>CONTROLS > TEST/SERVICE ON L3/R3</strong> option, on by default)</td><td>9 / 0</td></tr><tr><td>—</td><td>Screenshot</td><td>F8</td></tr><tr><td>—</td><td>Pause</td><td>P</td></tr><tr><td>—</td><td>Fullscreen</td><td>F</td></tr></tbody></table>
 
 In Virtua Racing and Virtua Formula, F1 to F5 shift gears on the keyboard: the menu moves to F10, save to F6 and load to F7. The controller hotkeys follow automatically. Keyboard keys can be customized, see the [**Hotkeys**](../../../../navigation/hotkeys.md) page.
 
 **Supermodel**
 
-| Hotkey             | Action                                          | Keyboard     |
-| ------------------ | ----------------------------------------------- | ------------ |
-| **HOTKEY + START** | Exit                                            | ESC          |
-| **L3** / **R3**    | Service / Test (**ENABLE SERVICE MENU** option) | 9 / 0        |
-| —                  | Save state / change slot / load state           | F5 / F6 / F7 |
-| —                  | Pause                                           | ALT + P      |
-| —                  | Reset                                           | ALT + R      |
-| —                  | Screenshot                                      | ALT + S      |
-| —                  | Fullscreen                                      | ALT + ENTER  |
-| —                  | Clear NVRAM                                     | ALT + N      |
+| Hotkey             | Action                                                              | Keyboard     |
+| ------------------ | ------------------------------------------------------------------- | ------------ |
+| **HOTKEY + START** | Exit                                                                | ESC          |
+| **L3** / **R3**    | L3, R3 (**CONTROLS > TEST/SERVICE ON L3/R3** option, on by default) | 9 / 0        |
+| —                  | Save state / change slot / load state                               | F5 / F6 / F7 |
+| —                  | Pause                                                               | ALT + P      |
+| —                  | Reset                                                               | ALT + R      |
+| —                  | Screenshot                                                          | ALT + S      |
+| —                  | Fullscreen                                                          | ALT + ENTER  |
+| —                  | Clear NVRAM                                                         | ALT + N      |
 
 **MAME and libretro mame core**: see the [**MAME**](../mame.md) page.
 

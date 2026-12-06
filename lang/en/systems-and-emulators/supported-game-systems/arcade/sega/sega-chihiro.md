@@ -48,7 +48,7 @@ RetroBat configures the Chihiro controls automatically for the games supported b
 
 {% hint style="info" %}
 * Only the **player 1 controller** (the first controller in EmulationStation) is used for the game controls. Player 2 has **Start / Coin on the keyboard** only, except in the lightgun games with two guns.
-* **Test** (`0`) and **Service** (`9`) are always on the keyboard.
+* Test and Service: **R3** = Test, **L3** = Service on the player 1 controller (option **CONTROLS > TEST/SERVICE ON L3/R3**, on by default). In that case, keys `0` / `9` on the keyboard do not work. To use `0` (Test) and `9` (Service) on the keyboard, turn this option off. Without a controller, `0` / `9` are used.
 * To use your own mapping, set **AUTOCONFIGURE CONTROLLERS** to OFF and configure the controls in xemu-chihiro.
 {% endhint %}
 

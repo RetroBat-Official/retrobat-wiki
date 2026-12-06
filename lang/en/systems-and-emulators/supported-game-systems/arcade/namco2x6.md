@@ -4,7 +4,7 @@ description: Namco
 
 # Namco 246/256
 
-<div align="left"><figure><img src="../../../.gitbook/assets/image (441).png" alt="" width="563"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (441).png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## Overview
 
@@ -112,9 +112,9 @@ The game file must have the same name as the TeknoParrot profile (`emulators\tek
 
 For fighting games, the buttons follow the arcade layout: for example _Tekken_ left punch WEST, right punch NORTH, left kick SOUTH, right kick EAST, and _Soulcalibur_ A (horizontal) WEST, B (vertical) NORTH, G (guard) SOUTH, K (kick) EAST. Racing games use R2 to accelerate, L2 to brake and L1/R1 to shift gears.
 
-Test and Service are only active when **ENABLE SERVICE MENU** is on (EMULATION submenu).
+**CONTROLS > TEST/SERVICE ON L3/R3**, on by default, removes Test and Service from the controller (0 / 9 stay on the keyboard).
 
-<div align="left"><figure><img src="../../../.gitbook/assets/image (443).png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (845).png" alt=""><figcaption></figcaption></figure></div>
 
 The **CONTROLLER LAYOUT** option (CONTROLS submenu) moves the shoulder buttons and triggers (MODERN 8 BUTTONS, 8 BUTTONS ALTERNATIVE).
 
@@ -135,9 +135,9 @@ RetroBat detects AZERTY keyboards automatically; the **AZERTY KEYBOARD** option 
 
 RetroBat configures the Play! buttons game by game, with the `system\resources\inputmapping\play.yml` file. Fighting games have the same buttons as with pcsx2x6, and the **CONTROLLER LAYOUT** option (CONTROLS submenu) places the buttons for arcade sticks.
 
-<table><thead><tr><th width="220.25">Arcade control</th><th>Your controller</th></tr></thead><tbody><tr><td>Coin</td><td>SELECT</td></tr><tr><td>Start</td><td>START</td></tr><tr><td>Joystick</td><td>D-pad</td></tr><tr><td>Test (service menu)</td><td>R3</td></tr></tbody></table>
+<table><thead><tr><th width="220.25">Arcade control</th><th>Your controller</th></tr></thead><tbody><tr><td>Coin (Service button)</td><td>SELECT</td></tr><tr><td>Start</td><td>START</td></tr><tr><td>Joystick</td><td>D-pad</td></tr><tr><td>Test (service menu)</td><td>R3</td></tr></tbody></table>
 
-* **Service menu:** Play! opens it when L3 and R3 are pressed together, RetroBat puts both on R3. In games that use the button 5 of the cabinet, press R3 and that button: right kick (EAST) in _Tekken 4_, _Tekken 5_ and _Pride GP 2003_, jump (SOUTH) in _Super Dragon Ball Z_. With Play!, the service menu is always active (no ENABLE SERVICE MENU option) and there is no Service button.
+* **Service menu:** Play! opens it when L3 and R3 are pressed together, RetroBat puts both on R3 (**CONTROLS > TEST/SERVICE ON L3/R3** option, on by default). In games that use the button 5 of the cabinet, press R3 and that button: right kick (EAST) in _Tekken 4_, _Tekken 5_ and _Pride GP 2003_, jump (SOUTH) in _Super Dragon Ball Z_. Play! has no coin input: SELECT is the Service button of the cabinet, which adds a credit.
 * **Racing games** (_Ace Driver 3_, _Wangan Midnight_, _Battle Gear 3_, _Moto GP_, _Ridge Racer V_): steering on the left stick, gas on R2, brake on L2, gear shifting on L1 / R1 in the games that have gears. Play! does not support real wheels.
 * **Shooting games** (_Time Crisis 3_ and _4_, _Cobra The Arcade_, _Vampire Night_): you aim with the mouse. With a controller, shoot with R2 and pedal with L2 (no pedal in _Vampire Night_). With a gun, see Light guns below.
 * Games without settings in `play.yml` (_Taiko no Tatsujin_, _Bloody Roar 3_, _Zoids Infinity_…) use the PS2 layout: SOUTH = ✕, EAST = ○, WEST = □, NORTH = △, and L1 / R1 / L2 / R2.
@@ -188,9 +188,9 @@ pcsx2x6 configures the following wheels automatically when **ENABLE WHEEL** is o
 
 ### Service menu (test mode)
 
-Arcade games are configured in their service menu: free play, difficulty, number of rounds, controls test… Enable **ENABLE SERVICE MENU** (EMULATION submenu), launch the game and press R3 (or 0 on the keyboard). The settings are saved in the `sram.bin` file of the game.
+Arcade games are configured in their service menu: free play, difficulty, number of rounds, controls test… In game, press R3 (or 0 on the keyboard). With pcsx2x6, **EMULATION > START IN TEST MODE** starts the game directly in this menu. The settings are saved in the `sram.bin` file of the game.
 
-<div align="left"><figure><img src="../../../.gitbook/assets/image (444).png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (846).png" alt=""><figcaption></figcaption></figure></div>
 
 ### Soulcalibur II Conquest mode
 
@@ -202,4 +202,4 @@ Use **INTERNAL RESOLUTION** (pcsx2x6 and Play!) to render the games in high defi
 
 ## Known issues
 
-<table><thead><tr><th width="300.25">Problem</th><th>Solution</th></tr></thead><tbody><tr><td>"No BIOS found in bios/pcsx2/bios folder."</td><td>Copy r27v1602f.8g (or r27v1602f.7d) to <code>bios\pcsx2\bios</code>.</td></tr><tr><td>A System 256 game does not start</td><td>Use the System 256 BIOS: FORCE BIOS = SYSTEM 256.</td></tr><tr><td>The game stops at the dongle check</td><td>Check that the .ps2 file is in <code>saves\namco2x6\memcards</code> and named like the <code>dongle</code> entry (or <code>GAMEID.ps2</code>).</td></tr><tr><td>The game starts in the service menu</td><td>Disable ENABLE SERVICE MENU.</td></tr><tr><td>Play! does not find the game</td><td>The .zip (or .m3u) must have the exact name of the Play! arcade profile.</td></tr><tr><td><em>Soulcalibur II</em> hangs on a white screen</td><td>Format the Conquest card (see Guides).</td></tr><tr><td>The service menu does not open with Play!</td><td>Press R3. In <em>Tekken</em>, <em>Pride GP 2003</em> and <em>Super Dragon Ball Z</em>, press R3 and the button 5 (see Play! controls).</td></tr></tbody></table>
+<table><thead><tr><th width="300.25">Problem</th><th>Solution</th></tr></thead><tbody><tr><td>"No BIOS found in bios/pcsx2/bios folder."</td><td>Copy r27v1602f.8g (or r27v1602f.7d) to <code>bios\pcsx2\bios</code>.</td></tr><tr><td>A System 256 game does not start</td><td>Use the System 256 BIOS: FORCE BIOS = SYSTEM 256.</td></tr><tr><td>The game stops at the dongle check</td><td>Check that the .ps2 file is in <code>saves\namco2x6\memcards</code> and named like the <code>dongle</code> entry (or <code>GAMEID.ps2</code>).</td></tr><tr><td>The game starts in the service menu</td><td>Disable <strong>EMULATION > START IN TEST MODE</strong>.</td></tr><tr><td>Play! does not find the game</td><td>The .zip (or .m3u) must have the exact name of the Play! arcade profile.</td></tr><tr><td><em>Soulcalibur II</em> hangs on a white screen</td><td>Format the Conquest card (see Guides).</td></tr><tr><td>The service menu does not open with Play!</td><td>Press R3. In <em>Tekken</em>, <em>Pride GP 2003</em> and <em>Super Dragon Ball Z</em>, press R3 and the button 5 (see Play! controls).</td></tr></tbody></table>

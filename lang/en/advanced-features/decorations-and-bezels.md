@@ -168,5 +168,11 @@ Options in **MAIN MENU > GAME SETTINGS > TATTOO** (or in the advanced options of
 
 * A tattoo is displayed only with a bezel: no bezel, no tattoo.
 * The tattoo provided by RetroBat follows the controller and button layout used (e.g. 3 or 6 buttons on Mega Drive).
+* **Arcade games**: RetroBat draws a tattoo for each game, from the configured buttons: numbers on the controller buttons, legend of the game actions (punch, kick, view…) and d-pad actions (VR views…). With an arcade layout (**CONTROLLER LAYOUT**), it shows an arcade stick panel. Emulators: MAME, mame libretro core, mame2003\_plus, FBNeo, Flycast (Naomi, Atomiswave), m2emulator, Keisho, sm2 libretro core, Supermodel, supermodel libretro core, Odin, mednafen\_saturn libretro core (ST-V).
+
+<div align="left"><figure><img src="../.gitbook/assets/image (847).png" alt=""><figcaption></figcaption></figure></div>
+
+* No tattoo is drawn with guns or wheels enabled, nor with your own button settings (MAME button profiles or personal configuration file). No tattoo either with real Wiimotes, Wii accessories or the GameCube controller adapter.
+* A tattoo you put in `user\tattoos` takes priority over the tattoo drawn by RetroBat.
 * **Your own tattoos**: put them in `user\tattoos\games\<system>\<game>.png` (one game) or `user\tattoos\default\<system>.png` (a system). They are used first and are not overwritten by updates.
 * When **AUTOCONFIGURE CONTROLLERS** is set to **OFF**, only your own tattoos are displayed (the RetroBat tattoos would not match your configuration).

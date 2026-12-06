@@ -27,7 +27,7 @@ While the Game Control Center is open:
 
 {% hint style="info" %}
 * **Map** and **Manual** are only displayed when the game has these media (downloaded by the [scraper](scraping-and-metadata.md) or added with **EDIT THIS GAME'S METADATA**).
-* **Tattoo** is only displayed when a tattoo exists for the system or the game. You can add your own tattoos in `user\tattoos\games\<system>\` (one game) or `user\tattoos\default\` (whole system): see [RetroBat folder structure](../get-started/retrobat-folder-structure.md).
+* **Tattoo** is only displayed when a tattoo exists for the system or the game. For arcade games, RetroBat draws the tattoo of each game (see the Decorations and bezels page). You can add your own tattoos in `user\tattoos\games\<system>\` (one game) or `user\tattoos\default\` (whole system): see [RetroBat folder structure](../get-started/retrobat-folder-structure.md).
 * **Kill emulator** closes the emulator without saving: save your game first, or use **HOTKEY + START** to quit normally.
 {% endhint %}
 

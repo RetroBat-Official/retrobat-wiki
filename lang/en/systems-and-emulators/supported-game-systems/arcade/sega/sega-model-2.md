@@ -107,11 +107,17 @@ The **CONTROLS > USE SHOULDER BUTTONS FOR RACING GAMES** option puts the acceler
 
 Keisho, the sm2 libretro core and Supermodel follow the same logic: steering on the left stick, accelerator / brake on R2 / L2, gears on L1 / R1 or on the right stick for 4-speed gearboxes, Start / coin on START / SELECT, Service / Test on L3 / R3. The buttons of each game are set in `keisho.yml` and `supermodel.yml` (`system\resources\inputmapping`), which you can copy to `user\inputmapping` to edit them (the sm2 libretro core has its own layout). **CONTROLLER LAYOUT** is also available. For more details on `keisho.yml`, see the [**Keisho controller mapping**](../../../../controllers/specific_mapping/keisho-controller-mapping.md) page.
 
+**CONTROLS > TEST/SERVICE ON L3/R3** (on by default) removes Test and Service from the controller.
+
+
+
 With Keisho, gun games can also be played with a controller: left or right stick = aim, **SOUTH** or **R2** = shoot, **EAST** or **L2** = reload / missiles. In driving games, the view buttons (VR1 to VR4) always stay on the face buttons. Virtual On, Desert Tank, Sky Target, Ski Super G and Water Ski use a Keisho layout of their own, which cannot be changed.
+
+
 
 With the sm2 libretro core:
 
-* **CONTROLS > TEST/SERVICE ON L3/R3** (on by default): L3 = Service, R3 = Test.
+* In the games with an analog control (wheel, handlebar, board, flight stick…), the left stick no longer also moves the d-pad (views, selections), except with **CONTROLS > ANALOG TO DPAD MODE**.
 * **CONTROLS > 4-SPEED SHIFTER**: **H-GATE** (diagonals, like a real gate) or **DIRECTIONS** (up 1, down 2, left 3, right 4). L1 / R1 always shift down and up.
 
 ### Guns
@@ -150,7 +156,7 @@ For more details on wheels, see the [**Wheels**](../../../../controllers/support
 
 **m2emulator**
 
-<table><thead><tr><th width="173.25">Hotkey</th><th width="352">Action</th><th>Keyboard</th></tr></thead><tbody><tr><td><strong>HOTKEY + START</strong></td><td>Exit</td><td>ESC</td></tr><tr><td><strong>L3</strong> / <strong>R3</strong></td><td>Service / Test (<strong>EMULATION > ENABLE SERVICE MENU</strong> option)</td><td>9 / 0</td></tr><tr><td>—</td><td>Leave fullscreen and show the emulator menu</td><td>ALT + ENTER</td></tr></tbody></table>
+<table><thead><tr><th width="173.25">Hotkey</th><th width="352">Action</th><th>Keyboard</th></tr></thead><tbody><tr><td><strong>HOTKEY + START</strong></td><td>Exit</td><td>ESC</td></tr><tr><td><strong>L3</strong> / <strong>R3</strong></td><td>Service / Test (<strong>CONTROLS > TEST/SERVICE ON L3/R3</strong> option, on by default)</td><td>9 / 0</td></tr><tr><td>—</td><td>Leave fullscreen and show the emulator menu</td><td>ALT + ENTER</td></tr></tbody></table>
 
 **Keisho and Supermodel**: same hotkeys as for the Model 1, see the [**Sega Model 1**](sega-model-1.md) page.
 
@@ -168,15 +174,31 @@ For the MAME folders, see the [**MAME**](../mame.md) page.
 
 The test menu of each cabinet gives access to the game settings (difficulty, number of lives, gun calibration…).
 
-* **m2emulator**: on the keyboard, **9** (Service) and **0** (Test). To use the controller, enable **EMULATION > ENABLE SERVICE MENU**: **R3** (Test) opens the menu, **L3** (Service) moves from one line to the next.
-* **sm2 libretro core**: L3 / R3, on by default (**CONTROLS > TEST/SERVICE ON L3/R3**).
-* **Keisho**, **Supermodel**: see the [**Sega Model 1**](sega-model-1.md) page.
+* **m2emulator**, **Keisho**, **Supermodel**, **sm2 libretro core**, **MAME**: **R3** (Test) opens the menu, **L3** (Service) moves from one line to the next; with m2emulator, **0** and **9** on the keyboard.
+* **CONTROLS > TEST/SERVICE ON L3/R3**, on by default, removes them from the controller.
+* **mame libretro core**: **0** key on the keyboard (no Test / Service on the controller).
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/image (567).png" alt=""><figcaption></figcaption></figure></div>
 
 ### Calibrate the guns
 
 Gun games must be calibrated in the game: open the test menu, then **GUN SETTINGS**, and follow the on-screen instructions.
+
+### Custom crosshair (Keisho)
+
+Keisho can show your own crosshair images. Put PNG images (with transparency) in the `emulators\keisho\crosshairs` folder, to be created. For each player, Keisho takes the first image found, in this order:
+
+1. the game's one: `<game>-p1.png` (`-p2` for player 2), then `<game>.png` for both players (for example `vcop2-p1.png`, `hotd.png`);
+2. the parent game's one, with the same names: a `hotd.png` image also works for its clones;
+3. the one for all games: `default-p1.png` / `default-p2.png`, then `default.png`.
+
+Without an image, Keisho draws its built-in crosshair: a green circle for player 1, a light blue one for player 2.
+
+* The image is shown at its own size on a 1080p screen, and follows the height of the screen: a 64-pixel image is 64 pixels at 1080p, 128 in 4K.
+* There is no color setting: the color is the image's.
+* To hide the crosshair, turn off **GUNS > SHOW CROSSHAIR**.
+
+The same images are used for the Model 3 gun games.
 
 ### Use your own key configuration (m2emulator)
 
@@ -209,4 +231,4 @@ For the Keisho and Supermodel options, see also the [**Sega Model 1**](sega-mode
 
 ## Known issues
 
-<table><thead><tr><th width="355.25">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>"Network Board Not Present" message</td><td>Open the test menu, then <strong>Game System > Link ID</strong>, and select <strong>Single</strong><br><img src="../../../../.gitbook/assets/image (569).png" alt=""></td></tr><tr><td>A clone does not start</td><td>Put the parent game in <code>roms\model2</code>, or use a <a href="../../../arcade-guide.md#romset-types">non-merged romset</a>.</td></tr><tr><td>The controller does not respond with m2emulator</td><td>Select <strong>DRIVERS > CONTROLLER > DINPUT</strong>.</td></tr><tr><td>Player 1 and player 2 controllers are swapped</td><td>Enable <strong>CONTROLS > SWITCH JOYPAD INDEX</strong>, or force the index of each controller.</td></tr><tr><td>A game crashes or stays black with m2emulator</td><td>Enable <strong>VISUAL RENDERING > FORCE MANAGED TEXTURES</strong>, or try the <strong>singlecpu</strong> version.</td></tr><tr><td>Files disappeared from <code>emulators\m2emulator\roms</code></td><td>This folder is emptied at each launch: keep your games in <code>roms\model2</code>.</td></tr><tr><td>The sm2 libretro core does not start any game</td><td>Check that <code>bios\sm2-emu\games.xml</code> is present; update the core if needed.</td></tr></tbody></table>
+<table><thead><tr><th width="355.25">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>"Network Board Not Present" message</td><td>Open the test menu, then <strong>Game System > Link ID</strong>, and select <strong>Single</strong><br><img src="../../../../.gitbook/assets/image (569).png" alt=""></td></tr><tr><td>A clone does not start</td><td>Put the parent game in <code>roms\model2</code>, or use a <a href="../../../arcade-guide.md#romset-types">non-merged romset</a>.</td></tr><tr><td>The controller does not respond with m2emulator</td><td>Select <strong>DRIVERS > CONTROLLER > DINPUT</strong>.</td></tr><tr><td>Player 1 and player 2 controllers are swapped</td><td>Enable <strong>CONTROLS > SWITCH JOYPAD INDEX</strong>, or force the index of each controller.</td></tr><tr><td>A game crashes or stays black with m2emulator</td><td>Enable <strong>VISUAL RENDERING > FORCE MANAGED TEXTURES</strong>, or try the <strong>singlecpu</strong> version.</td></tr><tr><td>Files disappeared from <code>emulators\m2emulator\roms</code></td><td>This folder is emptied at each launch: keep your games in <code>roms\model2</code>.</td></tr><tr><td>The sm2 libretro core does not start any game</td><td>Check that <code>bios\sm2-emu\games.xml</code> is present; update the core if needed.</td></tr><tr><td>m2emulator shows an "unexpected romset" window or a list of missing files</td><td>The romset does not match the one m2emulator expects: check the romset version and the game files. <strong>HOTKEY + START</strong> closes the window.</td></tr></tbody></table>
