@@ -131,7 +131,7 @@ The **CONTROLS > CONTROLLER LAYOUT** option chooses the layout. It is useful mos
 * **8 BUTTONS ALTERNATIVE**;
 * **6 BUTTONS**.
 
-With the default layout, a 6-button fighting game plays like the core in CLASSIC: WEST / NORTH / L1 for punches, SOUTH / EAST / R1 for kicks. The cabinet Service button is on **R3**.
+With the default layout, a 6-button fighting game plays like the core in CLASSIC: WEST / NORTH / L1 for punches, SOUTH / EAST / R1 for kicks. The cabinet Test button is on **R3** and the Service button on **L3**, for every game (**CONTROLS > TEST/SERVICE ON L3/R3**, on by default).
 
 With XInput controllers (Xbox and compatible pads), FBNeo uses XInput. As soon as one controller is not XInput, it uses DirectInput for all controllers. **DRIVERS > INPUT** forces DirectInput. In DirectInput, if the controllers do not control the right players, turn on **CONTROLS > USE ALTERNATE INDEX**.
 
@@ -172,6 +172,8 @@ The keys can be changed in the `kb_hotkeys.yml` file (see the [**Hotkeys**](../.
 Many cabinets have a test menu, often called the service menu. It sets the difficulty, the number of lives, free play…
 
 With the fbneo core, **START + L1 + R1** opens this menu in game. **EMULATION > DIAGNOSTIC MENU INPUT** chooses another combination (or **NONE**). Not every cabinet has this menu.
+
+With FBNeo (standalone), **R3** opens the test menu and **L3** is the Service button used to move in it. Turn off **CONTROLS > TEST/SERVICE ON L3/R3** to remove them from the controller.
 
 <div align="left"><figure><img src="../../../.gitbook/assets/image (631).png" alt=""><figcaption></figcaption></figure></div>
 
