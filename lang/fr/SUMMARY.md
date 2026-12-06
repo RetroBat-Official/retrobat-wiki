@@ -154,6 +154,7 @@
       * [BBC Micro](systemes-and-emulateurs/supported-game-systems/micro-ordinateurs/acorn-computers/bbc-micro.md)
       * [Electron](systemes-and-emulateurs/supported-game-systems/micro-ordinateurs/acorn-computers/electron.md)
     * [Amstrad CPC](systemes-and-emulateurs/supported-game-systems/micro-ordinateurs/amstrad-cpc.md)
+    * [Amstrad PCW](systemes-and-emulateurs/supported-game-systems/micro-ordinateurs/amstrad-pcw.md)
     * [Apple](systemes-and-emulateurs/supported-game-systems/micro-ordinateurs/apple/README.md)
       * [Apple II](systemes-and-emulateurs/supported-game-systems/micro-ordinateurs/apple/apple-ii.md)
       * [Apple IIGS](systemes-and-emulateurs/supported-game-systems/micro-ordinateurs/apple/apple-iigs.md)
