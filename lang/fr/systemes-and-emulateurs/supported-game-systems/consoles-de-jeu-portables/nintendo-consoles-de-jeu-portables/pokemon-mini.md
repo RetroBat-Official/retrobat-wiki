@@ -4,28 +4,64 @@ description: Nintendo
 
 # Pokémon Mini
 
-<div align="left"><figure><img src="https://i.imgur.com/wvxbHej.png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (866).png" alt="" width="563"><figcaption></figcaption></figure></div>
 
-Console de jeu portable - Année de sortie : 2001
+## Présentation
+
+Le **Pokémon Mini** est la plus petite console à cartouches de Nintendo, sortie en 2001. Son petit écran noir et blanc s'accompagne d'un vibreur, d'un capteur de secousses (il faut parfois secouer la console), d'une horloge et d'un port infrarouge pour jouer à deux.
+
+Une dizaine de jeux sont sortis, tous sur le thème de Pokémon : Pokémon Party Mini (vendu avec la console), Pokémon Pinball Mini, Pokémon Puzzle Collection, Pokémon Zany Cards, Pokémon Race Mini, Pichu Bros. Mini, Togepi's Great Adventure, Pokémon Tetris…
 
 {% embed url="https://fr.wikipedia.org/wiki/Pok%C3%A9mon_Mini" %}
 
-## Information
+## En bref
 
-<table data-header-hidden><thead><tr><th width="224"></th><th></th></tr></thead><tbody><tr><td><strong>Émulateur</strong></td><td><ul><li>Libretro : pokemini</li></ul></td></tr><tr><td><strong>Dossier des jeux</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> pokemini</td></tr><tr><td><strong>Extensions</strong></td><td>.min .zip .7z</td></tr></tbody></table>
+<table><thead><tr><th width="309"></th><th></th></tr></thead><tbody><tr><td><strong>Dossier des jeux</strong></td><td><code>roms\pokemini</code></td></tr><tr><td><strong>Extensions</strong></td><td>.min .zip .7z</td></tr><tr><td><strong>Émulateur par défaut</strong></td><td>libretro: pokemini</td></tr><tr><td><strong>BIOS</strong></td><td><code>bios.min</code> (facultatif)</td></tr><tr><td><strong>Configuration des manettes</strong></td><td>Automatique</td></tr><tr><td><strong>Sauvegardes instantanées</strong></td><td>Oui</td></tr><tr><td><strong>RetroAchievements</strong></td><td>Oui</td></tr><tr><td><strong>Jeu en réseau</strong></td><td>Non</td></tr></tbody></table>
 
-## Fonctionnalités
+## Quel émulateur choisir ?
 
-<table><thead><tr><th width="256">Succès Rétro</th><th width="243">Parties en Réseau</th><th>Auto configuration des contrôles</th></tr></thead><tbody><tr><td>OUI</td><td>NON</td><td>OUI</td></tr></tbody></table>
+Un seul émulateur : le core **libretro: pokemini** (PokeMini). Il lit tous les jeux, reproduit le vibreur et les secousses, et gère les RetroAchievements.
 
-## Bios
+## BIOS
 
-<table><thead><tr><th width="224">Fichier BIOS</th><th width="179">Dossier</th><th>md5</th></tr></thead><tbody><tr><td>bios.min</td><td><code>\bios</code></td><td>1e4fb124a3a886865acb574f388c803d</td></tr></tbody></table>
+<table><thead><tr><th width="154.5">Fichier</th><th width="176">Dossier</th><th>Utilisé par</th></tr></thead><tbody><tr><td><code>bios.min</code></td><td><code>bios</code></td><td>libretro: pokemini (facultatif)</td></tr></tbody></table>
+
+Le core contient un BIOS libre qui suffit pour tous les jeux. Le vrai BIOS, `bios.min`, ajoute l'écran de démarrage de la console et le réglage de l'horloge.
+
+RetroBat vérifie la présence de `bios.min` et le signale comme facultatif s'il manque.
+
+## Quel format de jeu ?
+
+Les jeux sont des fichiers `.min`, qui peuvent être compressés en `.zip` ou `.7z`.
 
 ## Contrôles
 
-<table><thead><tr><th width="311">Retrobat</th><th>Pokemini</th></tr></thead><tbody><tr><td>START</td><td>START</td></tr><tr><td>SELECT</td><td>SELECT</td></tr><tr><td>D-PAD</td><td>D-PAD</td></tr><tr><td>Stick analogique gauche</td><td>D-PAD</td></tr><tr><td>Stick analogique droit</td><td></td></tr><tr><td><img src="../../../../.gitbook/assets/image (33).png" alt=""></td><td></td></tr><tr><td><img src="../../../../.gitbook/assets/image (20) (1).png" alt=""></td><td>B</td></tr><tr><td><img src="../../../../.gitbook/assets/image (7) (1) (1).png" alt=""></td><td>A</td></tr><tr><td><img src="../../../../.gitbook/assets/image (35).png" alt=""></td><td></td></tr><tr><td>L1</td><td></td></tr><tr><td>R1</td><td></td></tr></tbody></table>
+RetroBat configure automatiquement la manette.
 
-## Information spécifique au système
+<table><thead><tr><th width="307.75">Manette RetroBat</th><th>Pokémon Mini</th></tr></thead><tbody><tr><td>Croix directionnelle, stick gauche</td><td>Croix directionnelle</td></tr><tr><td>SUD</td><td>B</td></tr><tr><td>EST</td><td>A</td></tr><tr><td>NORD</td><td>A en turbo</td></tr><tr><td>R1</td><td>C</td></tr><tr><td>L1</td><td>Secouer la console</td></tr><tr><td>SELECT</td><td>Bouton Power</td></tr></tbody></table>
 
-Aucune information spécifique au système.
+Le bouton **C** ouvre le menu dans la plupart des jeux. Le bouton **Power** met en veille ou réveille la console. Quand un jeu demande de secouer la console, appuyez sur **L1**.
+
+### Vibrations
+
+**CONTRÔLES > RÉGLAGE DES VIBRATIONS** règle les vibrations de la manette et les tremblements de l'écran qui les remplacent. Par défaut, les deux sont actifs.
+
+### Raccourcis
+
+Le core utilise les raccourcis standards de RetroArch (voir la page [**Raccourcis**](../../../../navigation/hotkeys.md)).
+
+## Dossiers
+
+<table><thead><tr><th width="306.5">Contenu</th><th>Dossier</th></tr></thead><tbody><tr><td>Jeux</td><td><code>roms\pokemini</code></td></tr><tr><td>BIOS</td><td><code>bios</code></td></tr><tr><td>Sauvegardes des jeux (<code>.eep</code>)</td><td><code>saves\pokemini</code></td></tr><tr><td>Sauvegardes instantanées</td><td><code>saves\pokemini\libretro.pokemini</code></td></tr><tr><td>Captures d'écran</td><td><code>screenshots</code></td></tr></tbody></table>
+
+## Guides
+
+### Affichage
+
+L'écran du Pokémon Mini est petit (96 × 64 pixels) et rémanent : les images laissent une trace, et beaucoup de jeux s'en servent pour afficher du gris. Le core le reproduit.
+
+<table><thead><tr><th width="331.5">Option</th><th>Effet</th></tr></thead><tbody><tr><td><strong>RÉSOLUTION DE SORTIE</strong></td><td>Agrandit l'image dans le core (4X par défaut). La grille de l'écran LCD n'est dessinée qu'à partir de 2X.</td></tr><tr><td><strong>RENDU VISUEL > PALETTE DE COULEURS</strong></td><td>Couleurs de l'écran (vert, bleu, rouge, sépia…).</td></tr><tr><td><strong>RENDU VISUEL > LUMINOSITÉ LCD</strong>, <strong>CONTRASTE LCD</strong></td><td>Règlent l'écran, comme la molette de contraste de la console.</td></tr><tr><td><strong>VIDÉO > MODE 60HZ</strong></td><td>Activé par défaut. La console affiche 72 images par seconde : ce mode en saute une sur six pour éviter les déchirures sur un écran 60 Hz. Désactivez-le sur un écran 72 Hz ou plus.</td></tr><tr><td><strong>AUDIO > FILTRE AUDIO</strong></td><td>Adoucit le son aigu du haut-parleur.</td></tr></tbody></table>
+
+## Problèmes connus
+
+<table><thead><tr><th width="324">Problème</th><th>Solution</th></tr></thead><tbody><tr><td>L'image laisse des traces</td><td>C'est l'effet de l'écran d'origine, reproduit par le core.</td></tr><tr><td>Le jeu demande de secouer la console</td><td>Appuyez sur <strong>L1</strong>.</td></tr><tr><td>L'écran tremble</td><td>Le core remplace ainsi les vibrations. Réglez <strong>RÉGLAGE DES VIBRATIONS</strong>.</td></tr></tbody></table>

@@ -4,86 +4,78 @@ description: OpenLara
 
 # Tomb Raider
 
-<div align="left"><figure><img src="../../../.gitbook/assets/1526141_794a5.png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (864).png" alt=""><figcaption></figcaption></figure></div>
 
-Moteur de jeu permettant de jouer à Tomb Raider.
+## Présentation
+
+**Tomb Raider** (Core Design, 1996) est le premier jeu de la série de Lara Croft, un jeu d'action et d'aventure en 3D.
+
+RetroBat le lance avec le core libretro **OpenLara**, un moteur libre qui reprend le jeu d'origine en haute résolution.
+
+Les fichiers du jeu ne sont pas fournis : utilisez ceux de votre propre exemplaire (PC, PlayStation, Saturn, ou Steam / GOG).
 
 {% embed url="https://docs.libretro.com/library/openlara/" %}
 
-## Informations
+## En bref
 
-<table data-header-hidden><thead><tr><th width="224"></th><th></th></tr></thead><tbody><tr><td><strong>Émulateur</strong></td><td><ul><li>Libretro : openlara</li></ul></td></tr><tr><td><strong>Dossier des jeux</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> openlara</td></tr><tr><td><strong>Extensions</strong></td><td>.croft</td></tr><tr><td><strong>Group</strong></td><td>ports</td></tr></tbody></table>
+<table><thead><tr><th width="282.75"></th><th></th></tr></thead><tbody><tr><td><strong>Dossier des jeux</strong></td><td><code>roms\openlara</code></td></tr><tr><td><strong>Extensions</strong></td><td>.croft</td></tr><tr><td><strong>Émulateur par défaut</strong></td><td>libretro: openlara</td></tr><tr><td><strong>BIOS</strong></td><td>Aucun (fichiers du jeu à fournir)</td></tr><tr><td><strong>Configuration des manettes</strong></td><td>Automatique</td></tr><tr><td><strong>Sauvegardes instantanées</strong></td><td>Non : sauvegardes du jeu</td></tr><tr><td><strong>RetroAchievements</strong></td><td>Non</td></tr><tr><td><strong>Jeu en réseau</strong></td><td>Non</td></tr><tr><td><strong>Pistolets</strong></td><td>—</td></tr><tr><td><strong>Volants</strong></td><td>—</td></tr><tr><td><strong>BIOS optionnels</strong></td><td>—</td></tr></tbody></table>
 
-## Bios
+{% hint style="info" %}
+Seul Tomb Raider 1 est jouable du début à la fin avec OpenLara.
+{% endhint %}
 
-Aucun BIOS nécessaire.
+## BIOS
+
+Aucun BIOS n'est nécessaire.
+
+## Quel format de jeu ?
+
+Un fichier texte `.croft` placé dans `roms\openlara` indique le niveau à lancer. Le core accepte les niveaux `.phd` (PC), `.psx` (PlayStation), `.sat` (Saturn) et `.tr2`.
+
+Par exemple, ce fichier lance le niveau « gym » (le manoir de Lara) de Tomb Raider 1 :
+
+<div align="left"><figure><img src="../../../.gitbook/assets/image (865).png" alt=""><figcaption></figcaption></figure></div>
+
+{% hint style="info" %}
+Une fois un niveau lancé, le menu du jeu permet de démarrer une partie.
+{% endhint %}
 
 ## Contrôles
 
-| Retrobat                                              | OpenLara                  |
-| ----------------------------------------------------- | ------------------------- |
-| START                                                 | START                     |
-| SELECT                                                | Inventaire                |
-| D-PAD                                                 | D-PAD                     |
-| Left analog stick                                     |                           |
-| Right analog stick                                    |                           |
-| ![](<../../../.gitbook/assets/image (33).png>)        | Sauter                    |
-| ![](<../../../.gitbook/assets/image (20) (1).png>)    | Action : tirer / attraper |
-| ![](<../../../.gitbook/assets/image (7) (1) (1).png>) | Rouler                    |
-| ![](<../../../.gitbook/assets/image (35).png>)        | Sortir arme               |
-| L1                                                    |                           |
-| R1                                                    | Marcher (garder enfoncé)  |
-| L2                                                    | S'accroupir               |
-| R2                                                    | Sprinter                  |
+### Configuration automatique
 
-## Information spécifique au système
+<table><thead><tr><th width="217.75">Manette RetroBat</th><th>Action</th></tr></thead><tbody><tr><td>Croix</td><td>Se déplacer</td></tr><tr><td>OUEST</td><td>Sauter</td></tr><tr><td>SUD</td><td>Action (tirer, attraper)</td></tr><tr><td>EST</td><td>Roulade</td></tr><tr><td>NORD</td><td>Sortir l'arme</td></tr><tr><td>L1</td><td>Regarder (maintenu)</td></tr><tr><td>R1</td><td>Marcher (maintenu)</td></tr><tr><td>L2</td><td>S'accroupir (Tomb Raider 3 et plus)</td></tr><tr><td>R2</td><td>Sprint (Tomb Raider 3 et plus)</td></tr><tr><td>SELECT</td><td>Inventaire</td></tr><tr><td>START</td><td>Menu</td></tr></tbody></table>
 
-### Fichiers de jeux
+### Raccourcis
 
-Créer un fichier .croft dans le dossier `roms\openlara` de l'installation RetroBat.
+Raccourcis de RetroArch, sans sauvegardes instantanées. Voir la page [**Raccourcis**](../../../navigation/hotkeys.md).
 
-Dans ce fichier, renseigner le chemin vers le fichier à lancer, les fichiers suivants sont acceptés par le core OpenLara : **.phd, .psx, .phd**
+## Dossiers
 
-Par exemple le fichier ci-dessous lancera le niveau "gym" de Tomb Raider 1:
+<table><thead><tr><th width="287.75">Contenu</th><th>Dossier</th></tr></thead><tbody><tr><td>Jeux et fichiers <code>.croft</code></td><td><code>roms\openlara</code></td></tr></tbody></table>
 
-<div align="left"><figure><img src="https://i.imgur.com/yRgQBth.png" alt=""><figcaption></figcaption></figure></div>
+## Guides
 
-{% hint style="info" %}
-Une fois un niveau lancé, il est possible de revenir au menu du jeu Tomb Raider pour démarrer le jeu.
-{% endhint %}
-
-### Organisation du dossier de jeu
-
-{% hint style="info" %}
-Seul Tomb Raider 1 est supporté actuellement.
-{% endhint %}
-
-Voici un exemple d'une structure de fichier fonctionnelle:
+### Organisation des fichiers
 
 ```
-└── roms\
-    └── openlara\
-        └── *.croft
-        └── Tomb Raider\
-               └── audio\
-               │      └── 1\
-               │           └── XXX.ogg ou track_XX.ogg
-               │      └── 2\
-               │           └── track_XX.ogg et MAIN.SFX
-               │      └── 3\
-               │           └── track_XX.ogg et MAIN.SFX
-               └── level\
-               |      └── 1\
-               |           └── *.PNG et *.PHD ou *.PSX ou *.SAT
-               │      └── 2\
-               │           └── *.PNG et *.TR2 ou *.PSX
-               │      └── 3\
-               │           └── *.PNG et *.TR2 ou *.PSX
-               └── video\
-                      └── 1\
-                           └── *.RPL ou *.FMV
-                      └── 2\
-                           └── *.RPL ou *.FMV
-                      └── 3\
-                           └── *.RPL ou *.FMV
+roms\openlara\
+├── *.croft
+└── Tomb Raider\
+    ├── audio\
+    │   ├── 1\   (XXX.ogg ou track_XX.ogg)
+    │   ├── 2\   (track_XX.ogg et MAIN.SFX)
+    │   └── 3\   (track_XX.ogg et MAIN.SFX)
+    ├── level\
+    │   ├── 1\   (*.PNG et *.PHD, *.PSX ou *.SAT)
+    │   ├── 2\   (*.PNG et *.TR2 ou *.PSX)
+    │   └── 3\   (*.PNG et *.TR2 ou *.PSX)
+    └── video\
+        ├── 1\   (*.RPL ou *.FMV)
+        ├── 2\   (*.RPL ou *.FMV)
+        └── 3\   (*.RPL ou *.FMV)
 ```
+
+### Options
+
+**RÉSOLUTION INTERNE** de 320x240 à 7680x4320, **VIDÉO > FRAMERATE** de 30 à 244 images par seconde.

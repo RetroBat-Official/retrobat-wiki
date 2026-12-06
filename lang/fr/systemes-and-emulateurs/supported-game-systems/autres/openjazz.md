@@ -1,42 +1,49 @@
 # OpenJazz
 
-<div align="left"><figure><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/refs/heads/master/art/logos/openjazz.svg" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (861).png" alt=""><figcaption></figcaption></figure></div>
 
-Moteur de jeu permettant de jouer à Jazz Jackrabbit
+## Présentation
+
+**Jazz Jackrabbit** (Epic MegaGames, 1994) est un jeu de plates-formes rapide sur PC, avec un lapin armé contre les tortues de Devan Shell.
+
+RetroBat utilise **OpenJazz**, une réécriture libre du moteur : haute résolution et jeu à la manette.
+
+Les fichiers du jeu ne sont pas fournis : utilisez ceux de votre propre exemplaire (CD DOS, [GOG](https://www.gog.com/fr/game/jazz_jackrabbit_collection)) ou la version shareware.
 
 {% embed url="https://alister.eu/jazz/oj/" %}
 
-### Information <a href="#information" id="information"></a>
+## En bref
 
-| **Émulateurs**       | <ul><li>openjazz</li></ul>                                 |
-| -------------------- | ---------------------------------------------------------- |
-| **Dossier des jeux** | :open\_file\_folder:roms \ :open\_file\_folder: openjazz​  |
-| **Extensions**       | .openjazz                                                  |
+<table><thead><tr><th width="300.25"></th><th></th></tr></thead><tbody><tr><td><strong>Dossier des jeux</strong></td><td><code>roms\openjazz</code></td></tr><tr><td><strong>Extensions</strong></td><td>.openjazz</td></tr><tr><td><strong>Émulateur par défaut</strong></td><td>openjazz</td></tr><tr><td><strong>BIOS</strong></td><td>Aucun (fichiers du jeu à fournir)</td></tr><tr><td><strong>Configuration des manettes</strong></td><td>Automatique</td></tr><tr><td><strong>Sauvegardes instantanées</strong></td><td>Non : sauvegardes du jeu</td></tr><tr><td><strong>RetroAchievements</strong></td><td>Non</td></tr><tr><td><strong>Jeu en réseau</strong></td><td>Non</td></tr><tr><td><strong>Pistolets</strong></td><td>—</td></tr><tr><td><strong>Volants</strong></td><td>—</td></tr><tr><td><strong>BIOS optionnels</strong></td><td>—</td></tr></tbody></table>
 
-### BIOS <a href="#bios-information" id="bios-information"></a>
+## Quel format de jeu ?
 
-Aucun BIOS nécessaire.
+Un fichier `.openjazz` vide placé dans le dossier de `JAZZ.EXE` lance le jeu de ce dossier.
 
-### Contrôles <a href="#controles" id="controles"></a>
+## Contrôles
 
-Les contrôles sont gérés dans le jeu.
+RetroBat configure la manette du joueur 1 ; les commandes se changent dans les options du jeu.
 
-### Informations spécifiques au système <a href="#informations-specifiques-au-systeme" id="informations-specifiques-au-systeme"></a>
+### Raccourcis
 
-#### Installation du jeu dans l'émulateur <a href="#install-game-in-the-emulator" id="install-game-in-the-emulator"></a>
+<table><thead><tr><th width="254">Raccourci</th><th>Action</th></tr></thead><tbody><tr><td>HOTKEY + START</td><td>Quitter</td></tr></tbody></table>
 
-OpenJazz nécessite une copie du jeu original Jazz Jackrabbit (1994/1995), celui-ci peut être obtenu via [GOG](https://www.gog.com/fr/game/jazz_jackrabbit_collection) ou depuis le tiroir contenant vos vieux CDRom DOS.<br>
+## Dossiers
 
-**Étape 1 : Installer les fichiers nécessaire au jeu**
+<table><thead><tr><th width="195.25">Contenu</th><th>Dossier</th></tr></thead><tbody><tr><td>Jeu</td><td><code>roms\openjazz\jazz</code></td></tr></tbody></table>
 
-Copier les fichiers de jeux dans le répertoire roms\openjazz de votre installation RetroBat, dans un sous-dossier "jazz" :
+## Guides
 
-<div align="left"><figure><img src="https://i.imgur.com/lPqU55R.png" alt=""><figcaption></figcaption></figure></div>
+### Installer le jeu
 
-**Étape 2 : Créer les fichiers nécessaires à RetroBat**
+1. Copiez les fichiers du jeu (GOG, ou CD DOS) dans un sous-dossier `jazz` de `roms\openjazz` :
 
-Créer un fichier .txt vide avec le nom du jeu, puis renommer l'extension du fichier en ".openjazz":
+<div align="left"><figure><img src="../../../.gitbook/assets/image (863).png" alt=""><figcaption></figcaption></figure></div>
 
-<div align="left"><figure><img src="https://i.imgur.com/f0eqO33.png" alt=""><figcaption></figcaption></figure></div>
+2. Créez un fichier texte vide avec le nom du jeu, puis changez son extension en `.openjazz`. Il doit être dans le même dossier que `JAZZ.EXE` :
 
-Ce fichier doit se trouver dans le même dossier que le fichier **JAZZ.EXE**.
+<div align="left"><figure><img src="../../../.gitbook/assets/image (862).png" alt=""><figcaption></figcaption></figure></div>
+
+### Options
+
+**RÉSOLUTION INTERNE DU JEU** jusqu'à 1920x1080 ; avec une grande résolution, **RENDU VISUEL > ZOOM DU JEU** agrandit l'image.
