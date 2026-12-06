@@ -163,6 +163,10 @@ For better accuracy, place the DolphinBar (or the sensor bar) **under** the scre
 WiimoteGun and Wiimote4Guns must not run at the same time.
 {% endhint %}
 
+{% hint style="info" %}
+With **U-Shoot** (Lindbergh games), Wiimote4Guns must be in RawInput mouse mode (UMDF2 / HIDMaestro, the default mode, or VMulti), not in SendInput mode. Connect the Wiimotes before starting the game. With the default mapping: **+** = credit, **−** = Start, **B** = trigger, **A** = reload, **1** = gun button. See the U-Shoot section of the Gun controls page.
+{% endhint %}
+
 ## Other lightguns
 
 * [Gun4IR](https://www.gun4ir.com/)
