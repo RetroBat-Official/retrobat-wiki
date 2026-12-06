@@ -116,11 +116,11 @@ Autres émulateurs :
 * Cxbx-Reloaded : clavier seulement.
 {% endhint %}
 
-<div align="left"><figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure></div>
 
 Certains jeux n'ouvrent leur menu de test qu'au démarrage. **CONFIGURATION AVANCÉE DU SYSTÈME** > **ÉMULATION** > **DÉMARRER EN MODE TEST** (désactivé par défaut) démarre le jeu directement dans son menu opérateur, avec Linuxloader (Lindbergh) et PCSX2x6 (Namco 246/256).
 
-<div align="left"><figure><img src="../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure></div>
 
 ### Dispositions pour sticks arcade
 

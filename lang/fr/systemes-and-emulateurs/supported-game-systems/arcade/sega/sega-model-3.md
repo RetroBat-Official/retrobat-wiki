@@ -65,7 +65,13 @@ Les dispositions de Virtual On 2 et de Ski Champ sont propres à Keisho et ne se
 
 ### Core libretro supermodel
 
-Le core utilise la disposition de RetroArch, ajustée par RetroBat pour Daytona USA 2, Scud Race, Fighting Vipers 2, Spikeout et Virtua Fighter 3 (fichier `libretro_supermodel.yml`). L'option **CONTRÔLES > BOUTONS SERVICE** place Service / Test sur L3 / R3 (défaut) ou sur les gâchettes.
+Le core utilise la disposition de RetroArch, ajustée par RetroBat :
+
+* **Jeux de conduite** : volant au stick gauche, frein / accélérateur sur L2 / R2 (analogiques), rapports sur L1 / R1, vues sur la croix. Le stick gauche ne déplace plus aussi la croix, sauf avec **CONTRÔLES > ANALOGIQUE VERS DPAD**.
+* **Boîte 4 vitesses** au stick droit : **CONTRÔLES > BOÎTE 4 VITESSES** : **GRILLE EN H** (diagonales, comme une vraie grille) ou **DIRECTIONS** (haut 1, bas 2, gauche 3, droite 4).
+* **Fighting Vipers 2**, **Spikeout** et **Virtua Fighter 3** suivent les dispositions arcade (**DISPOSITION DES BOUTONS**), comme avec Supermodel (fichier `libretro_supermodel.yml`).
+* **L3** = Service, **R3** = Test (**CONTRÔLES > TEST/SERVICE SUR L3/R3**, activé par défaut).
+* **CONTRÔLES > ACTIVER LES VIBRATIONS** : vibrations de la manette.
 
 ### Pistolets
 
@@ -76,7 +82,7 @@ Activez **PISTOLETS > ACTIVER LES PISTOLETS**.
 * **Supermodel** : **MULTI-PISTOLETS (RAW INPUT)** pour deux pistolets, **INDEX DU 1ER PISTOLET** / **2E PISTOLET** si les pistolets ne sont pas reconnus dans le bon ordre, **AFFICHER CIBLE**, **UTILISER MAMEHOOKER** et **SORTIR DES DONNÉES DE JEU** pour les retours (recul, lampes).
 * **Model3-Vulkan** : **AFFICHER CIBLE**, **STYLE DE CIBLE**, **TAILLE DE LA BORDURE SINDEN**, **UN SEUL PISTOLET**, et les mêmes options MameHooker.
 * **Keisho** : sans l'option, Keisho est en mode automatique : il affiche le viseur dans les jeux au pistolet, et l'on vise à la souris ou au stick de la manette. Avec l'option, il utilise les pistolets branchés. Options **AFFICHER CIBLE**, **MASQUER LE FLASH DES TIRS**, **TAILLE DE LA BORDURE SINDEN**, **ACTIVER LE RECUL DU PISTOLET**.
-* **Core libretro** : **AFFICHER CIBLE**, **UN SEUL PISTOLET**.
+* **Core libretro** : avec **ACTIVER LES PISTOLETS**, le core ne lit que le pistolet ; sinon, on vise à la souris ou au stick gauche. **AFFICHER CIBLE** : joueur 1, joueur 2 ou les deux ; **UN SEUL PISTOLET**.
 
 Avec Supermodel, Model3-Vulkan et le core libretro, les jeux au pistolet doivent être calibrés dans leur menu de test (voir [**Calibrer les pistolets**](sega-model-3.md#calibrer-les-pistolets) plus bas). Pour plus de détails sur les pistolets, voir la page [**Pistolets**](../../../../controleurs/supported-controllers/lightguns/).
 
@@ -86,7 +92,6 @@ Supermodel, Keisho et Model3-Vulkan gèrent les volants, avec l'option **VOLANTS
 
 * Supermodel et Model3-Vulkan : **ACTIVER LE RETOUR DE FORCE**, levier de vitesses séparé ; boutons réglés par type de volant dans `model3_wheels.yml` (Model3-Vulkan lit d'abord `model3vulkan_wheels.yml` s'il existe). **FORCER L'INDEX DU VOLANT** choisit le volant s'il n'est pas reconnu. Avec Model3-Vulkan, le lissage et la sensibilité de la direction à la manette sont désactivés quand un volant est configuré par RetroBat : la direction suit le volant sans filtre.
 * Keisho : **ACTIVER LE RETOUR DE FORCE** et **FORCE DU RETOUR DE FORCE** ; boutons réglés par type de volant dans `keisho_wheels.yml`, direction et pédales détectées par Keisho.
-* Core libretro : **ACTIVER LE RETOUR DE FORCE**.
 
 Pour plus de détails sur les volants, voir la page [**Volants**](../../../../controleurs/supported-controllers/volants.md).
 
@@ -94,11 +99,11 @@ Pour plus de détails sur les volants, voir la page [**Volants**](../../../../co
 
 **Supermodel**
 
-<table><thead><tr><th width="195.75">Raccourci</th><th>Action</th><th>Clavier</th></tr></thead><tbody><tr><td><strong>HOTKEY + START</strong></td><td>Quitter</td><td>ÉCHAP</td></tr><tr><td><strong>HOTKEY + OUEST</strong></td><td>Sauvegarde instantanée</td><td>F5</td></tr><tr><td><strong>HOTKEY + NORD</strong></td><td>Chargement de la sauvegarde instantanée</td><td>F7</td></tr><tr><td><strong>HOTKEY + HAUT</strong></td><td>Changer d'emplacement de sauvegarde</td><td>F6</td></tr><tr><td><strong>L3</strong> / <strong>R3</strong></td><td>Service / Test (option <strong>ÉMULATION > ACTIVER LE MENU SERVICE</strong>)</td><td>9 / 0</td></tr><tr><td>—</td><td>Pause</td><td>ALT + P</td></tr><tr><td>—</td><td>Réinitialiser</td><td>ALT + R</td></tr><tr><td>—</td><td>Capture d'écran</td><td>ALT + S</td></tr><tr><td>—</td><td>Plein écran</td><td>ALT + ENTRÉE</td></tr><tr><td>—</td><td>Effacer la NVRAM</td><td>ALT + N</td></tr></tbody></table>
+<table><thead><tr><th width="195.75">Raccourci</th><th>Action</th><th>Clavier</th></tr></thead><tbody><tr><td><strong>HOTKEY + START</strong></td><td>Quitter</td><td>ÉCHAP</td></tr><tr><td><strong>HOTKEY + OUEST</strong></td><td>Sauvegarde instantanée</td><td>F5</td></tr><tr><td><strong>HOTKEY + NORD</strong></td><td>Chargement de la sauvegarde instantanée</td><td>F7</td></tr><tr><td><strong>HOTKEY + HAUT</strong></td><td>Changer d'emplacement de sauvegarde</td><td>F6</td></tr><tr><td><strong>L3</strong> / <strong>R3</strong></td><td>Service / Test (option <strong>CONTRÔLES > TEST/SERVICE SUR L3/R3</strong>, activée par défaut)</td><td>9 / 0</td></tr><tr><td>—</td><td>Pause</td><td>ALT + P</td></tr><tr><td>—</td><td>Réinitialiser</td><td>ALT + R</td></tr><tr><td>—</td><td>Capture d'écran</td><td>ALT + S</td></tr><tr><td>—</td><td>Plein écran</td><td>ALT + ENTRÉE</td></tr><tr><td>—</td><td>Effacer la NVRAM</td><td>ALT + N</td></tr></tbody></table>
 
 **Model3-Vulkan**
 
-<table><thead><tr><th width="193.25">Raccourci</th><th>Action</th><th>Clavier</th></tr></thead><tbody><tr><td><strong>HOTKEY + START</strong></td><td>Quitter</td><td>ÉCHAP</td></tr><tr><td><strong>HOTKEY + SUD</strong></td><td>Menu de Model3-Vulkan</td><td>F1</td></tr><tr><td><strong>HOTKEY + OUEST</strong></td><td>Sauvegarde instantanée</td><td>F2</td></tr><tr><td><strong>HOTKEY + NORD</strong></td><td>Chargement de la sauvegarde instantanée</td><td>F4</td></tr><tr><td><strong>HOTKEY + HAUT</strong></td><td>Changer d'emplacement de sauvegarde</td><td>F7</td></tr><tr><td><strong>L3</strong> / <strong>R3</strong></td><td>Service / Test (option <strong>ÉMULATION > ACTIVER LE MENU SERVICE</strong>)</td><td>9 / 0</td></tr><tr><td>—</td><td>Capture d'écran</td><td>F8</td></tr><tr><td>—</td><td>Pause</td><td>P</td></tr><tr><td>—</td><td>Plein écran</td><td>ALT + ENTRÉE</td></tr><tr><td>—</td><td>Activer / désactiver les textures HD</td><td>ALT + H</td></tr><tr><td>—</td><td>Recharger les textures HD</td><td>F3</td></tr></tbody></table>
+<table><thead><tr><th width="193.25">Raccourci</th><th>Action</th><th>Clavier</th></tr></thead><tbody><tr><td><strong>HOTKEY + START</strong></td><td>Quitter</td><td>ÉCHAP</td></tr><tr><td><strong>HOTKEY + SUD</strong></td><td>Menu de Model3-Vulkan</td><td>F1</td></tr><tr><td><strong>HOTKEY + OUEST</strong></td><td>Sauvegarde instantanée</td><td>F2</td></tr><tr><td><strong>HOTKEY + NORD</strong></td><td>Chargement de la sauvegarde instantanée</td><td>F4</td></tr><tr><td><strong>HOTKEY + HAUT</strong></td><td>Changer d'emplacement de sauvegarde</td><td>F7</td></tr><tr><td><strong>L3</strong> / <strong>R3</strong></td><td>Service / Test (option <strong>CONTRÔLES > TEST/SERVICE SUR L3/R3</strong>, activée par défaut)</td><td>9 / 0</td></tr><tr><td>—</td><td>Capture d'écran</td><td>F8</td></tr><tr><td>—</td><td>Pause</td><td>P</td></tr><tr><td>—</td><td>Plein écran</td><td>ALT + ENTRÉE</td></tr><tr><td>—</td><td>Activer / désactiver les textures HD</td><td>ALT + H</td></tr><tr><td>—</td><td>Recharger les textures HD</td><td>F3</td></tr></tbody></table>
 
 **Keisho** : mêmes raccourcis que pour le Model 1 (voir la page **Sega Model 1**). Dans les jeux de course, F1 à F5 servent aux rapports au clavier : le menu passe sur F10, la sauvegarde sur F6 et le chargement sur F7, et les raccourcis de la manette suivent automatiquement.
 
@@ -117,7 +122,7 @@ Les touches du clavier de Keisho et de Model3-Vulkan sont personnalisables, voir
 Le menu de test de chaque borne donne accès aux réglages du jeu (difficulté, calibration des pistolets, réseau…).
 
 * Au clavier : **9** (Service) et **0** (Test), avec tous les émulateurs autonomes.
-* À la manette : **L3** (Service) et **R3** (Test). Avec Supermodel et Model3-Vulkan, activez d'abord **ÉMULATION > ACTIVER LE MENU SERVICE** ; avec le core libretro, c'est le réglage par défaut de **CONTRÔLES > BOUTONS SERVICE**.
+* À la manette : **L3** (Service) et **R3** (Test), avec tous les émulateurs. **CONTRÔLES > TEST/SERVICE SUR L3/R3**, activé par défaut, permet de les retirer de la manette.
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/image (5) (1).png" alt=""><figcaption></figcaption></figure></div>
 
@@ -125,9 +130,41 @@ Le menu de test de chaque borne donne accès aux réglages du jeu (difficulté, 
 
 Avec Supermodel, Model3-Vulkan et le core libretro, ouvrez le menu de test, puis **GUN SETTINGS**, et suivez les indications à l'écran. Keisho n'en a pas besoin.
 
+### Personnaliser le viseur (Keisho)
+
+Keisho peut afficher vos propres images de viseur. Placez des images PNG (avec transparence) dans le dossier `emulators\keisho\crosshairs`, à créer. Pour chaque joueur, Keisho prend la première image trouvée, dans cet ordre :
+
+1. celle du jeu : `<jeu>-p1.png` (`-p2` pour le joueur 2), puis `<jeu>.png` pour les deux joueurs (par exemple `lostwsga-p1.png`, `oceanhun.png`) ;
+2. celle du jeu parent, avec les mêmes noms : une image `lostwsga.png` sert aussi à ses clones ;
+3. celle de tous les jeux : `default-p1.png` / `default-p2.png`, puis `default.png`.
+
+Sans image, Keisho dessine son viseur intégré : un cercle vert pour le joueur 1, bleu clair pour le joueur 2.
+
+* L'image est affichée à sa taille d'origine sur un écran 1080p, et suit la hauteur de l'écran : une image de 64 pixels fait 64 pixels en 1080p, 128 en 4K.
+* Il n'y a pas de réglage de couleur : la couleur est celle de l'image.
+* Pour masquer le viseur, désactivez **PISTOLETS > AFFICHER CIBLE**.
+
+Les mêmes images servent aux jeux au pistolet du Model 2.
+
 ### Textures HD (Model3-Vulkan)
 
 Model3-Vulkan peut remplacer les textures d'origine par des packs de textures HD. Placez le pack dans `emulators\model3-vulkan\Data\Assets\HDTextures\<jeu>` (`<jeu>` = nom du romset, par exemple `scud`) et activez **RENDU VISUEL > PACKS DE TEXTURES HD**.
+
+### Musiques personnalisées (core libretro supermodel)
+
+Avec le core libretro supermodel, les jeux qui ont une carte son MPEG (Scud Race, Daytona USA 2, Sega Rally 2…) peuvent jouer vos propres musiques à la place des pistes d'origine.
+
+1. Convertissez vos musiques en MP3 échantillonnés à **32 kHz** : à 44,1 ou 48 kHz, elles sont jouées trop lentement.
+2. Téléchargez le fichier d'exemple <a href="https://github.com/libretro/supermodel/blob/master/Config/Music.xml" target="_blank">Music.xml</a> et placez-le dans `bios\supermodel\`.
+3. Pour chaque jeu à modifier :
+   * retirez les balises `<comment>` et `</comment>` qui entourent son bloc `<game>` ;
+   * mettez le nom du romset dans `name` (par exemple `scud`, `scudplus`, `daytona2`, `dayto2pe`, `srally2`) ;
+   * dans chaque ligne `<track>`, gardez l'adresse `mpeg_rom_start_offset` (elle désigne la piste d'origine, décrite en commentaire à droite) et indiquez dans `filepath` le **chemin complet** de votre MP3, par exemple `D:\Musiques\Scud\beginner.mp3`.
+4. Relancez le jeu.
+
+> ⚠️ Le chemin du MP3 doit être complet : un chemin relatif n'est pas cherché dans `bios\supermodel`.
+
+Sans fichier `Music.xml`, ou pour un jeu qui n'y figure pas, les musiques d'origine sont gardées.
 
 ### Autres options utiles
 
@@ -146,8 +183,21 @@ Model3-Vulkan peut remplacer les textures d'origine par des packs de textures HD
 
 **Keisho** : **RÉSOLUTION INTERNE**, **RAPPORT D'ASPECT**, **RENDU VISUEL > FILTRE CRT**, **AJUSTER LA LUMINOSITÉ** (aussi en Model 3), **ÉMULATION > REMBOBINAGE**, **AUDIO > NOMBRE DE CANAUX AUDIO** (**SURROUND 4.0** : les haut-parleurs arrière des bornes à 4 haut-parleurs de Scud Race, Daytona USA 2, Sega Rally 2 et The Lost World sortent sur des enceintes arrière ; les autres jeux restent en stéréo).
 
-**Core libretro** : **RÉSOLUTION INTERNE**, **VIDÉO > HACK ÉCRAN LARGE**, **ÉMULATION > FRÉQUENCE DU PROCESSEUR POWERPC**.
+**Core libretro**
+
+* **RÉSOLUTION INTERNE** : augmente la résolution de rendu.
+* **VIDÉO > HACK ÉCRAN LARGE** : **ACTIVÉ** (16/9) ou **ACTIVÉ + FOND ÉLARGI**.
+* **VIDÉO > NOUVEAU MOTEUR 3D** : activé par défaut ; à désactiver seulement sur une ancienne carte graphique.
+* **VIDÉO > RENDU QUADRUPLE** : rendu natif des quadrilatères (OpenGL 4.5), désactivé par défaut (plus rapide).
+* **VIDÉO > FRÉQUENCE NATIVE (57,5 HZ)** : fréquence d'origine de la borne au lieu de 60 Hz ; peut saccader sur un écran 60 Hz.
+* **RENDU VISUEL > SURÉCHANTILLONNAGE** : lisse l'image, au prix des performances.
+* **RENDU VISUEL > MISE À L'ÉCHELLE DES COUCHES 2D** : filtre des éléments 2D (au plus proche, biquintique, bicubique).
+* **RENDU VISUEL > COULEURS CRT** : température de couleur du moniteur de la borne.
+* **RENDU VISUEL > DÉSACTIVER LE FLASH BLANC** : retire le flash blanc affiché quand le jeu coupe la 3D.
+* **AUDIO > ANCIEN DSP SONORE** : à essayer en cas de problème de son (Fighting Vipers 2).
+* **ÉMULATION > FRÉQUENCE DU PROCESSEUR POWERPC** : automatique par défaut ; à augmenter si un jeu ralentit.
+* **ÉMULATION > DÉSACTIVER LE MULTI-THREAD** : pour les processeurs à un seul cœur.
 
 ## Problèmes connus
 
-<table><thead><tr><th width="365.25">Problème</th><th>Solution</th></tr></thead><tbody><tr><td>Message « Network Board Not Present »</td><td>Ouvrez le menu de test, puis <strong>Game Assignments > Link ID</strong>, et choisissez <strong>Single</strong>. Keisho n'a pas ce problème.</td></tr><tr><td>Avec Supermodel, la manette du joueur 2 ne répond pas</td><td>Les deux manettes doivent utiliser le même pilote que celle du joueur 1 (deux manettes XInput, ou deux manettes non XInput). Changez le pilote dans <strong>PILOTES > MANETTES</strong>, ou essayez Model3-Vulkan ou Keisho.</td></tr><tr><td>Les manettes des joueurs 1 et 2 sont inversées (Supermodel)</td><td>Activez <strong>CONTRÔLES > INVERSER LES INDEX MANETTES</strong>, ou forcez l'index de chaque manette.</td></tr><tr><td>Un clone ne démarre pas</td><td>Placez le jeu parent dans <code>roms\model3</code>, ou utilisez un <a href="../../../arcade-guide.md#types-de-romsets">romset non-merged</a>.</td></tr><tr><td>Le viseur des jeux au pistolet ne suit pas le pistolet</td><td>Calibrez le pistolet dans le menu de test (<strong>GUN SETTINGS</strong>).</td></tr><tr><td>Model3-Vulkan ne démarre pas</td><td>Vérifiez que la carte graphique et son pilote gèrent Vulkan 1.3, sinon utilisez Supermodel ou Keisho.</td></tr><tr><td>Prototypes de Sega Rally 2 (<code>srally2p</code>, <code>srally2pa</code>) : écran noir avec Keisho</td><td>Ces romsets ne fonctionnent pas encore avec Keisho : utilisez Supermodel.</td></tr></tbody></table>
+<table><thead><tr><th width="365.25">Problème</th><th>Solution</th></tr></thead><tbody><tr><td>Message « Network Board Not Present »</td><td>Ouvrez le menu de test, puis <strong>Game Assignments > Link ID</strong>, et choisissez <strong>Single</strong>. Keisho n'a pas ce problème.</td></tr><tr><td>Avec Supermodel, la manette du joueur 2 ne répond pas</td><td>Les deux manettes doivent utiliser le même pilote que celle du joueur 1 (deux manettes XInput, ou deux manettes non XInput). Changez le pilote dans <strong>PILOTES > MANETTES</strong>, ou essayez Model3-Vulkan ou Keisho.</td></tr><tr><td>Les manettes des joueurs 1 et 2 sont inversées (Supermodel)</td><td>Activez <strong>CONTRÔLES > INVERSER LES INDEX MANETTES</strong>, ou forcez l'index de chaque manette.</td></tr><tr><td>Un clone ne démarre pas</td><td>Placez le jeu parent dans <code>roms\model3</code>, ou utilisez un <a href="../../../arcade-guide.md#types-de-romsets">romset non-merged</a>.</td></tr><tr><td>Le viseur des jeux au pistolet ne suit pas le pistolet</td><td>Calibrez le pistolet dans le menu de test (<strong>GUN SETTINGS</strong>).</td></tr><tr><td>Model3-Vulkan ne démarre pas</td><td>Vérifiez que la carte graphique et son pilote gèrent Vulkan 1.3, sinon utilisez Supermodel ou Keisho.</td></tr><tr><td>Prototypes de Sega Rally 2 (<code>srally2p</code>, <code>srally2pa</code>) : écran noir avec Keisho</td><td>Ces romsets ne fonctionnent pas encore avec Keisho : utilisez Supermodel.</td></tr><tr><td>Core libretro : une sauvegarde instantanée faite avant la 8.4.1 ne se charge pas</td><td>Le core a été mis à jour : les sauvegardes instantanées de l'ancienne version ne sont plus compatibles. Repartez de la sauvegarde de la borne (NVRAM), gardée par le jeu.</td></tr></tbody></table>

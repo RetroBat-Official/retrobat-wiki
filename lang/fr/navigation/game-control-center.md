@@ -27,7 +27,7 @@ Quand le Game Control Center est ouvert :
 
 {% hint style="info" %}
 * **Carte** et **Manuel d'utilisation** ne s'affichent que si le jeu possède ces médias (téléchargés par le [scrapeur](scraping-and-metadata.md) ou ajoutés avec **ÉDITER LES MÉTADONNÉES DU JEU**).
-* **Tatouage** ne s'affiche que s'il existe un tatouage pour le système ou le jeu. Vous pouvez ajouter vos propres tatouages dans `user\tattoos\games\<système>\` (un jeu) ou `user\tattoos\default\` (tout le système) : voir [Structure du répertoire RetroBat](../premiers-pas/structure-du-repertoire-retrobat.md).
+* **Tatouage** ne s'affiche que s'il existe un tatouage pour le système ou le jeu. Pour les jeux d'arcade, RetroBat dessine le tatouage de chaque jeu (voir la page Décorations et bezels). Vous pouvez ajouter vos propres tatouages dans `user\tattoos\games\<système>\` (un jeu) ou `user\tattoos\default\` (tout le système) : voir [Structure du répertoire RetroBat](../premiers-pas/structure-du-repertoire-retrobat.md).
 * **Terminer l'émulation** ferme l'émulateur sans sauvegarder : sauvegardez votre partie avant, ou utilisez **HOTKEY + START** pour quitter normalement.
 {% endhint %}
 

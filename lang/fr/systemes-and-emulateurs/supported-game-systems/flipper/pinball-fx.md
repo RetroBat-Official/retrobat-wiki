@@ -4,7 +4,7 @@ description: Zen Studios
 
 # Pinball FX
 
-<div align="left"><figure><img src="../../../.gitbook/assets/image (1) (1).png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (1) (1) (1).png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## Présentation
 
@@ -38,7 +38,7 @@ Chaque table est un petit fichier texte `.table` qui contient le **numéro de la
 2. Écrivez le numéro de la table sur la première ligne (75 pour Wild West Rampage).
 3. Enregistrez, puis remplacez l'extension `.txt` par `.table`.
 
-<div align="left"><figure><img src="../../../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (2) (1) (1).png" alt=""><figcaption></figcaption></figure></div>
 
 {% hint style="warning" %}
 Seules les tables que vous possédez se lancent depuis RetroBat (en plus des tables gratuites).

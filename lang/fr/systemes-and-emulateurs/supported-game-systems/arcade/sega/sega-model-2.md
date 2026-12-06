@@ -4,7 +4,7 @@ description: Sega
 
 # Sega Model 2
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/image (1) (1) (1) (1).png" alt="" width="259"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (1) (1) (1) (1) (1).png" alt="" width="259"><figcaption></figcaption></figure></div>
 
 ## Présentation
 
@@ -53,7 +53,7 @@ L'option **AUTOCONFIGURER LES MANETTES** permet de garder sa propre configuratio
 
 m2emulator utilise par défaut le pilote XInput. Si votre manette n'est pas compatible XInput, choisissez **PILOTES > CONTRÔLEUR > DINPUT** dans les options avancées du système. RetroBat passe aussi en DInput tout seul s'il ne trouve aucune manette XInput.
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/image (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure></div>
 
 ### Contrôles par jeu (m2emulator)
 
@@ -116,11 +116,17 @@ L'option **CONTRÔLES > UTILISER R1/L1 POUR LES JEUX DE COURSE** met l'accélér
 
 Keisho, le core libretro sm2 et Supermodel suivent la même logique : direction au stick gauche, accélérateur / frein sur R2 / L2, rapports sur L1 / R1 ou au stick droit pour les boîtes 4 vitesses, Start / pièce sur START / SELECT, Service / Test sur L3 / R3. Les boutons de chaque jeu sont réglés dans `keisho.yml` et `supermodel.yml` (`system\resources\inputmapping`), que vous pouvez copier dans `user\inputmapping` pour les modifier (le core libretro sm2 a sa propre disposition). **DISPOSITION DES BOUTONS** est aussi disponible. Pour plus de détails sur `keisho.yml`, voir la page [**Configuration des touches Keisho**](../../../../controleurs/configuration-des-touches-specifique-par-emulateur/configuration-des-touches-keisho.md).
 
+**CONTRÔLES > TEST/SERVICE SUR L3/R3** (activé par défaut) permet de retirer Test et Service de la manette.
+
+
+
 Avec Keisho, les jeux au pistolet se jouent aussi à la manette : stick gauche ou droit = visée, **SUD** ou **R2** = tir, **EST** ou **L2** = recharger / missiles. Dans les jeux de course, les boutons de vue (VR1 à VR4) restent toujours sur les boutons de face. Virtual On, Desert Tank, Sky Target, Ski Super G et Water Ski ont une disposition propre à Keisho, qui ne se modifie pas.
+
+
 
 Avec le core libretro sm2 :
 
-* **CONTRÔLES > TEST/SERVICE SUR L3/R3** (activé par défaut) : L3 = Service, R3 = Test.
+* Dans les jeux à commande analogique (volant, guidon, planche, manche…), le stick gauche ne déplace plus aussi la croix (vues, sélections), sauf avec **CONTRÔLES > ANALOGIQUE VERS DPAD**.
 * **CONTRÔLES > BOÎTE 4 VITESSES** : **GRILLE EN H** (diagonales, comme une vraie grille) ou **DIRECTIONS** (haut 1, bas 2, gauche 3, droite 4). L1 / R1 descendent et montent toujours les rapports.
 
 ### Pistolets
@@ -164,7 +170,7 @@ Pour plus de détails sur les volants, voir la page [**Volants**](../../../../co
 
 **m2emulator**
 
-<table><thead><tr><th width="177">Raccourci</th><th>Action</th><th>Clavier</th></tr></thead><tbody><tr><td><strong>HOTKEY + START</strong></td><td>Quitter</td><td>ÉCHAP</td></tr><tr><td><strong>L3</strong> / <strong>R3</strong></td><td>Service / Test (option <strong>ÉMULATION > ACTIVER LE MENU SERVICE</strong>)</td><td>9 / 0</td></tr><tr><td>—</td><td>Quitter le plein écran et afficher le menu de l'émulateur</td><td>ALT + ENTRÉE</td></tr></tbody></table>
+<table><thead><tr><th width="177">Raccourci</th><th>Action</th><th>Clavier</th></tr></thead><tbody><tr><td><strong>HOTKEY + START</strong></td><td>Quitter</td><td>ÉCHAP</td></tr><tr><td><strong>L3</strong> / <strong>R3</strong></td><td>Service / Test (option <strong>CONTRÔLES > TEST/SERVICE SUR L3/R3</strong>, activée par défaut)</td><td>9 / 0</td></tr><tr><td>—</td><td>Quitter le plein écran et afficher le menu de l'émulateur</td><td>ALT + ENTRÉE</td></tr></tbody></table>
 
 **Keisho et Supermodel** : mêmes raccourcis que pour le Model 1, voir la page [**Sega Model 1**](sega-model-1.md).
 
@@ -182,15 +188,31 @@ Pour les dossiers de MAME, voir la page [**MAME**](../mame.md).
 
 Le menu de test de chaque borne donne accès aux réglages du jeu (difficulté, nombre de vies, calibration des pistolets…).
 
-* **m2emulator** : au clavier, **9** (Service) et **0** (Test). Pour utiliser la manette, activez **ÉMULATION > ACTIVER LE MENU SERVICE** : **R3** (Test) ouvre le menu, **L3** (Service) passe d'une ligne à l'autre.
-* **Core libretro sm2** : L3 / R3, activé par défaut (**CONTRÔLES > TEST/SERVICE SUR L3/R3**).
-* **Keisho**, **Supermodel** : voir la page [**Sega Model 1**](sega-model-1.md).
+* **m2emulator**, **Keisho**, **Supermodel**, **core libretro sm2**, **MAME** : **R3** (Test) ouvre le menu, **L3** (Service) passe d'une ligne à l'autre ; avec m2emulator, **0** et **9** au clavier.
+* **CONTRÔLES > TEST/SERVICE SUR L3/R3**, activé par défaut, permet de les retirer de la manette.
+* **Core libretro mame** : touche **0** du clavier (pas de Test / Service sur la manette).
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/image (2) (1) (1) (1).png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (2) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure></div>
 
 ### Calibrer les pistolets
 
 Les jeux au pistolet doivent être calibrés dans le jeu : ouvrez le menu de test, puis **GUN SETTINGS**, et suivez les indications à l'écran.
+
+### Personnaliser le viseur (Keisho)
+
+Keisho peut afficher vos propres images de viseur. Placez des images PNG (avec transparence) dans le dossier `emulators\keisho\crosshairs`, à créer. Pour chaque joueur, Keisho prend la première image trouvée, dans cet ordre :
+
+1. celle du jeu : `<jeu>-p1.png` (`-p2` pour le joueur 2), puis `<jeu>.png` pour les deux joueurs (par exemple `vcop2-p1.png`, `hotd.png`) ;
+2. celle du jeu parent, avec les mêmes noms : une image `hotd.png` sert aussi à ses clones ;
+3. celle de tous les jeux : `default-p1.png` / `default-p2.png`, puis `default.png`.
+
+Sans image, Keisho dessine son viseur intégré : un cercle vert pour le joueur 1, bleu clair pour le joueur 2.
+
+* L'image est affichée à sa taille d'origine sur un écran 1080p, et suit la hauteur de l'écran : une image de 64 pixels fait 64 pixels en 1080p, 128 en 4K.
+* Il n'y a pas de réglage de couleur : la couleur est celle de l'image.
+* Pour masquer le viseur, désactivez **PISTOLETS > AFFICHER CIBLE**.
+
+Les mêmes images servent aux jeux au pistolet du Model 3.
 
 ### Utiliser sa propre configuration de touches (m2emulator)
 
@@ -223,12 +245,13 @@ Pour les options de Keisho et de Supermodel, voir aussi la page [**Sega Model 1*
 
 ## Problèmes connus
 
-| Problème                                                | Solution                                                                                                                                                                              |
-| ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Message « Network Board Not Present »                   | <p>Ouvrez le menu de test, puis <strong>Game System > Link ID</strong>, et choisissez <strong>Single</strong><br><img src="../../../../.gitbook/assets/image (3) (1).png" alt=""></p> |
-| Un clone ne démarre pas                                 | Placez le jeu parent dans `roms\model2`, ou utilisez un [romset non-merged](../../../arcade-guide.md#types-de-romsets).                                                               |
-| La manette ne répond pas avec m2emulator                | Choisissez **PILOTES > CONTRÔLEUR > DINPUT**.                                                                                                                                         |
-| Les manettes des joueurs 1 et 2 sont inversées          | Activez **CONTRÔLES > INVERSER LES INDEX MANETTES**, ou forcez l'index de chaque manette.                                                                                             |
-| Un jeu plante ou reste noir avec m2emulator             | Activez **RENDU VISUEL > FORCER LA GESTION DES TEXTURES**, ou essayez la version **singlecpu**.                                                                                       |
-| Des fichiers ont disparu de `emulators\m2emulator\roms` | Ce dossier est vidé à chaque lancement : rangez vos jeux dans `roms\model2`.                                                                                                          |
-| Le core libretro sm2 ne lance aucun jeu                 | Vérifiez que `bios\sm2-emu\games.xml` est présent ; mettez le core à jour si besoin.                                                                                                  |
+| Problème                                                                                | Solution                                                                                                                                                                              |
+| --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Message « Network Board Not Present »                                                   | <p>Ouvrez le menu de test, puis <strong>Game System > Link ID</strong>, et choisissez <strong>Single</strong><br><img src="../../../../.gitbook/assets/image (3) (1).png" alt=""></p> |
+| Un clone ne démarre pas                                                                 | Placez le jeu parent dans `roms\model2`, ou utilisez un [romset non-merged](../../../arcade-guide.md#types-de-romsets).                                                               |
+| La manette ne répond pas avec m2emulator                                                | Choisissez **PILOTES > CONTRÔLEUR > DINPUT**.                                                                                                                                         |
+| Les manettes des joueurs 1 et 2 sont inversées                                          | Activez **CONTRÔLES > INVERSER LES INDEX MANETTES**, ou forcez l'index de chaque manette.                                                                                             |
+| Un jeu plante ou reste noir avec m2emulator                                             | Activez **RENDU VISUEL > FORCER LA GESTION DES TEXTURES**, ou essayez la version **singlecpu**.                                                                                       |
+| Des fichiers ont disparu de `emulators\m2emulator\roms`                                 | Ce dossier est vidé à chaque lancement : rangez vos jeux dans `roms\model2`.                                                                                                          |
+| Le core libretro sm2 ne lance aucun jeu                                                 | Vérifiez que `bios\sm2-emu\games.xml` est présent ; mettez le core à jour si besoin.                                                                                                  |
+| m2emulator affiche une fenêtre « unexpected romset » ou une liste de fichiers manquants | Le romset ne correspond pas à celui attendu par m2emulator : vérifiez la version du romset et les fichiers du jeu. **HOTKEY + START** ferme la fenêtre.                               |

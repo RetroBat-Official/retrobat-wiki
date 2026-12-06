@@ -53,15 +53,11 @@ Le dossier `EmuMediaBoard` se trouve dans le dossier de chaque émulateur : `emu
 
 RetroBat configure automatiquement les contrôles Chihiro pour les jeux pris en charge par xemu-chihiro :
 
-| Type     | Jeux                                                             |
-| -------- | ---------------------------------------------------------------- |
-| Pistolet | The House of the Dead III, Virtua Cop 3, Ghost Squad             |
-| Conduite | Crazy Taxi High Roller, OutRun 2, Wangan Midnight Maximum Tune 2 |
-| Autres   | Ollie King, Gundam Battle Operating Simulator                    |
+<table><thead><tr><th width="179">Type</th><th>Jeux</th></tr></thead><tbody><tr><td>Pistolet</td><td>The House of the Dead III, Virtua Cop 3, Ghost Squad</td></tr><tr><td>Conduite</td><td>Crazy Taxi High Roller, OutRun 2, Wangan Midnight Maximum Tune 2</td></tr><tr><td>Autres</td><td>Ollie King, Gundam Battle Operating Simulator</td></tr></tbody></table>
 
 {% hint style="info" %}
 * Seule la **manette du joueur 1** (la première manette dans EmulationStation) est utilisée pour les contrôles du jeu. Le joueur 2 n'a que **Start / Coin au clavier**, sauf dans les jeux de tir avec deux pistolets.
-* **Test** (`0`) et **Service** (`9`) sont toujours au clavier.
+* Test et Service : **R3** = Test, **L3** = Service sur la manette du joueur 1 (option **CONTROLS > TEST/SERVICE ON L3/R3**, activée par défaut). Dans ce cas, les touches `0` / `9` du clavier ne fonctionnent pas. Pour utiliser `0` (Test) et `9` (Service) au clavier, désactivez cette option. Sans manette, `0` / `9` sont utilisées.
 * Pour utiliser votre propre configuration, réglez **AUTOCONFIGURE CONTROLLERS** sur OFF et configurez les contrôles dans xemu-chihiro.
 {% endhint %}
 
@@ -75,20 +71,11 @@ Les boutons portent les noms Xbox (A = bouton du bas). Avec une manette à dispo
 
 **Boutons système (tous les jeux)**
 
-| Manette       | Fonction                                                                                           |
-| ------------- | -------------------------------------------------------------------------------------------------- |
-| Start         | Start                                                                                              |
-| Back / Select | Coin (crédit)                                                                                      |
-| B             | Insertion de carte (jeux à carte : un appui insère la carte, Maximum Tune la rend au second appui) |
+<table><thead><tr><th width="261.5">Manette</th><th>Fonction</th></tr></thead><tbody><tr><td>Start</td><td>Start</td></tr><tr><td>Back / Select</td><td>Coin (crédit)</td></tr><tr><td>B</td><td>Insertion de carte (jeux à carte : un appui insère la carte, Maximum Tune la rend au second appui)</td></tr></tbody></table>
 
 **Jeux de conduite** (Crazy Taxi High Roller, OutRun 2, Maximum Tune 2)
 
-| Manette              | Fonction                      |
-| -------------------- | ----------------------------- |
-| Stick gauche         | Direction                     |
-| Gâchette droite (RT) | Accélérateur                  |
-| Gâchette gauche (LT) | Frein                         |
-| RB / LB              | Rapport supérieur / inférieur |
+<table><thead><tr><th width="305.25">Manette</th><th>Fonction</th></tr></thead><tbody><tr><td>Stick gauche</td><td>Direction</td></tr><tr><td>Gâchette droite (RT)</td><td>Accélérateur</td></tr><tr><td>Gâchette gauche (LT)</td><td>Frein</td></tr><tr><td>RB / LB</td><td>Rapport supérieur / inférieur</td></tr></tbody></table>
 
 | Manette | Crazy Taxi High Roller | OutRun 2          | Maximum Tune 2     |
 | ------- | ---------------------- | ----------------- | ------------------ |

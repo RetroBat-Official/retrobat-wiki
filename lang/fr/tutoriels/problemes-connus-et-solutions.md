@@ -1,10 +1,23 @@
-# Problèmes connus et solutionsChange opengl2.1
+# Problèmes connus et solutions
 
 Cette section est mise à jour fréquemment, elle contient des solutions / fix temporaires pour les problèmes particuliers en attendant une mise à jour de version RetroBat.
 
 {% hint style="danger" %}
 Attention, les solutions ci-dessous ne sont compatibles uniquement avec la dernière version de RetroBat.
 {% endhint %}
+
+## Demander de l'aide : le fichier de support
+
+Pour demander de l'aide à l'équipe RetroBat (Discord, forum), joignez un fichier de support à votre message. Il contient les journaux de RetroBat et des émulateurs, les fichiers de configuration et les informations système. Les mots de passe et les jetons sont masqués.
+
+Deux façons de le créer :
+
+* depuis RetroBat : **MENU PRINCIPAL > PARAMÈTRES SYSTÈME > OPTIONS DÉVELOPPEUR > CRÉER UN FICHIER DE SUPPORT** (menu visible avec l'interface complète) ;
+* si RetroBat ne démarre plus : double-cliquez sur `retrobat-support.exe`, dans le dossier `emulationstation` de RetroBat. L'Explorateur s'ouvre ensuite sur le fichier créé.
+
+Le fichier est créé dans le dossier `saves`, sous le nom `retrobat-support-AAAAMMJJ-HHMM.zip` (date et heure de création). Créez-le juste après le problème, pour que les journaux le contiennent.
+
+<div align="left"><figure><img src="../.gitbook/assets/image (881).png" alt=""><figcaption></figcaption></figure></div>
 
 ## Fichier es\_input "propre"
 

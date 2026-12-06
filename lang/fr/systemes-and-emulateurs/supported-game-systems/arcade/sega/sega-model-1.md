@@ -56,7 +56,7 @@ L'extension `.decomp` correspond aux portages PC, voir la page [**Recompilations
 
 RetroBat configure automatiquement les manettes pour tous les émulateurs. L'option **AUTOCONFIGURER LES MANETTES** de Keisho et de Supermodel permet de garder sa propre configuration.
 
-<table><thead><tr><th width="289">Borne</th><th>Manette</th></tr></thead><tbody><tr><td>Joystick, volant</td><td>Stick gauche (et croix directionnelle pour le joystick)</td></tr><tr><td>Accélérateur, frein</td><td>R2, L2</td></tr><tr><td>Rapport supérieur / inférieur</td><td>R1 / L1</td></tr><tr><td>Boutons de vue (VR1 à VR4)</td><td>Boutons de face (SUD, EST, OUEST, NORD)</td></tr><tr><td>Start, Coin</td><td>START, SELECT</td></tr><tr><td>Service, Test</td><td>L3, R3</td></tr></tbody></table>
+<table><thead><tr><th width="289">Borne</th><th>Manette</th></tr></thead><tbody><tr><td>Joystick, volant</td><td>Stick gauche (et croix directionnelle pour le joystick)</td></tr><tr><td>Accélérateur, frein</td><td>R2, L2</td></tr><tr><td>Rapport supérieur / inférieur</td><td>R1 / L1</td></tr><tr><td>Boutons de vue (VR1 à VR4)</td><td>Boutons de face (SUD, EST, OUEST, NORD)</td></tr><tr><td>Start, Coin</td><td>START, SELECT</td></tr><tr><td>Service, Test</td><td>L3, R3 (option <strong>CONTRÔLES > TEST/SERVICE SUR L3/R3</strong>, activée par défaut)</td></tr></tbody></table>
 
 **Par jeu :**
 
@@ -82,24 +82,24 @@ Pour plus de détails sur les volants, voir la page [**Volants**](../../../../co
 
 **Keisho**
 
-| Raccourci           | Action                                  | Clavier        |
-| ------------------- | --------------------------------------- | -------------- |
-| **HOTKEY + START**  | Quitter                                 | ÉCHAP          |
-| **HOTKEY + SUD**    | Menu de Keisho                          | F1             |
-| **HOTKEY + OUEST**  | Sauvegarde instantanée                  | F2             |
-| **HOTKEY + NORD**   | Chargement de la sauvegarde instantanée | F4             |
-| **HOTKEY + GAUCHE** | Retour arrière (option **REMBOBINAGE**) | RETOUR ARRIÈRE |
-| **HOTKEY + DROITE** | Avance rapide                           | L              |
-| **L3** / **R3**     | Service / Test                          | 9 / 0          |
-| —                   | Capture d'écran                         | F8             |
-| —                   | Pause                                   | P              |
-| —                   | Plein écran                             | F              |
+| Raccourci           | Action                                                                             | Clavier        |
+| ------------------- | ---------------------------------------------------------------------------------- | -------------- |
+| **HOTKEY + START**  | Quitter                                                                            | ÉCHAP          |
+| **HOTKEY + SUD**    | Menu de Keisho                                                                     | F1             |
+| **HOTKEY + OUEST**  | Sauvegarde instantanée                                                             | F2             |
+| **HOTKEY + NORD**   | Chargement de la sauvegarde instantanée                                            | F4             |
+| **HOTKEY + GAUCHE** | Retour arrière (option **REMBOBINAGE**)                                            | RETOUR ARRIÈRE |
+| **HOTKEY + DROITE** | Avance rapide                                                                      | L              |
+| **L3** / **R3**     | Service / Test (option **CONTRÔLES > TEST/SERVICE SUR L3/R3**, activée par défaut) | 9 / 0          |
+| —                   | Capture d'écran                                                                    | F8             |
+| —                   | Pause                                                                              | P              |
+| —                   | Plein écran                                                                        | F              |
 
 Dans Virtua Racing et Virtua Formula, F1 à F5 servent aux rapports au clavier : le menu passe sur F10, la sauvegarde sur F6 et le chargement sur F7. Les raccourcis de la manette suivent automatiquement. Les touches du clavier sont personnalisables, voir la page [**Raccourcis**](../../../../navigation/hotkeys.md).
 
 **Supermodel**
 
-<table><thead><tr><th width="185.75">Raccourci</th><th width="293.5">Action</th><th>Clavier</th></tr></thead><tbody><tr><td><strong>HOTKEY + START</strong></td><td>Quitter</td><td>ÉCHAP</td></tr><tr><td><strong>L3</strong> / <strong>R3</strong></td><td>Service / Test (option <strong>ACTIVER LE MENU SERVICE</strong>)</td><td>9 / 0</td></tr><tr><td>—</td><td>Sauvegarde instantanée / changer d'emplacement / chargement</td><td>F5 / F6 / F7</td></tr><tr><td>—</td><td>Pause</td><td>ALT + P</td></tr><tr><td>—</td><td>Réinitialiser</td><td>ALT + R</td></tr><tr><td>—</td><td>Capture d'écran</td><td>ALT + S</td></tr><tr><td>—</td><td>Plein écran</td><td>ALT + ENTRÉE</td></tr><tr><td>—</td><td>Effacer la NVRAM</td><td>ALT + N</td></tr></tbody></table>
+<table><thead><tr><th width="185.75">Raccourci</th><th width="293.5">Action</th><th>Clavier</th></tr></thead><tbody><tr><td><strong>HOTKEY + START</strong></td><td>Quitter</td><td>ÉCHAP</td></tr><tr><td><strong>L3</strong> / <strong>R3</strong></td><td>Service / Test (option <strong>CONTRÔLES > TEST/SERVICE SUR L3/R3</strong>, activée par défaut)</td><td>9 / 0</td></tr><tr><td>—</td><td>Sauvegarde instantanée / changer d'emplacement / chargement</td><td>F5 / F6 / F7</td></tr><tr><td>—</td><td>Pause</td><td>ALT + P</td></tr><tr><td>—</td><td>Réinitialiser</td><td>ALT + R</td></tr><tr><td>—</td><td>Capture d'écran</td><td>ALT + S</td></tr><tr><td>—</td><td>Plein écran</td><td>ALT + ENTRÉE</td></tr><tr><td>—</td><td>Effacer la NVRAM</td><td>ALT + N</td></tr></tbody></table>
 
 **MAME et core libretro mame** : voir la page [**MAME**](../mame.md).
 

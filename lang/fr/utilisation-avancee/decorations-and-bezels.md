@@ -168,5 +168,11 @@ Options dans **MENU PRINCIPAL > PARAMÈTRES DES JEUX > TATOUAGE** (ou dans la co
 
 * Un tatouage ne s'affiche qu'avec un bezel : pas de bezel, pas de tatouage.
 * Le tatouage fourni par RetroBat suit la manette et la disposition des boutons utilisées (ex. 3 ou 6 boutons sur Mega Drive).
+* **Jeux d'arcade** : RetroBat dessine un tatouage pour chaque jeu, d'après les boutons configurés : numéros sur les boutons de la manette, légende des actions du jeu (poing, pied, vue…) et actions de la croix (vues VR…). Avec une disposition arcade (**DISPOSITION DES BOUTONS**), il montre un panneau de stick arcade. Émulateurs : MAME, core libretro mame, mame2003\_plus, FBNeo, Flycast (Naomi, Atomiswave), m2emulator, Keisho, core libretro sm2, Supermodel, core libretro supermodel, Odin, core libretro mednafen\_saturn (ST-V).
+
+<div align="left"><figure><img src="../.gitbook/assets/image (880).png" alt=""><figcaption></figcaption></figure></div>
+
+* Pas de tatouage dessiné avec les pistolets ou les volants activés, ni avec vos propres réglages de boutons (profils de boutons ou fichier de configuration personnel de MAME). Pas de tatouage non plus avec de vraies Wiimotes, les accessoires Wii ou l'adaptateur manette GameCube.
+* Un tatouage que vous placez dans `user\tattoos` reste prioritaire sur le tatouage dessiné par RetroBat.
 * **Vos propres tatouages** : placez-les dans `user\tattoos\games\<système>\<jeu>.png` (un jeu) ou `user\tattoos\default\<système>.png` (un système). Ils sont utilisés en priorité et ne sont pas écrasés par les mises à jour.
 * Quand **AUTOCONFIGURER LES MANETTES** est sur **NON**, seuls vos propres tatouages sont affichés (ceux de RetroBat ne correspondraient pas à votre configuration).
