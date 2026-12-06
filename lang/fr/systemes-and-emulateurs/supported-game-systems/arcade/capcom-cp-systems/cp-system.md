@@ -16,35 +16,39 @@ Le **CP System** (Capcom Play System, ou **CPS-1**) est la première carte d'arc
 
 Les derniers jeux (parfois appelés « CPS-1.5 ») ajoutent la puce son QSound : **Cadillacs and Dinosaurs**, **The Punisher**, **Warriors of Fate**, **Saturday Night Slam Masters**.
 
-Dans RetroBat, ces jeux peuvent aussi être rangés dans le système FinalBurn Neo (voir la page [**FinalBurn Neo**](../final-burn-neo.md)).
+Dans RetroBat, ces jeux peuvent aussi être rangés dans les systèmes FinalBurn Neo ou MAME (voir les pages [FinalBurn Neo](../final-burn-neo.md) et [MAME](../mame.md)).
 
 {% embed url="https://fr.wikipedia.org/wiki/CP_System" %}
 
 ## En bref
 
-<table><thead><tr><th width="277.75"></th><th></th></tr></thead><tbody><tr><td><strong>Dossier des jeux</strong></td><td><code>roms\cps1</code></td></tr><tr><td><strong>Extensions</strong></td><td>.zip .7z</td></tr><tr><td><strong>Émulateur par défaut</strong></td><td>libretro: fbneo</td></tr><tr><td><strong>BIOS</strong></td><td>Aucun</td></tr><tr><td><strong>Configuration des manettes</strong></td><td>Automatique</td></tr><tr><td><strong>Sauvegardes instantanées</strong></td><td>cores libretro ; FBNeo par raccourcis</td></tr><tr><td><strong>RetroAchievements</strong></td><td>cores libretro (fbneo conseillé)</td></tr><tr><td><strong>Jeu en réseau</strong></td><td>cores libretro</td></tr></tbody></table>
+<table><thead><tr><th width="277.75"></th><th></th></tr></thead><tbody><tr><td><strong>Dossier des jeux</strong></td><td><code>roms\cps1</code></td></tr><tr><td><strong>Extensions</strong></td><td>.zip .7z</td></tr><tr><td><strong>Émulateur par défaut</strong></td><td>libretro: fbneo</td></tr><tr><td><strong>BIOS</strong></td><td>Aucun (qsound.zip pour les jeux QSound avec MAME, voir <a href="cp-system.md#bios">BIOS</a>)</td></tr><tr><td><strong>Configuration des manettes</strong></td><td>Automatique</td></tr><tr><td><strong>Sauvegardes instantanées</strong></td><td>cores libretro ; FBNeo et MAME par raccourcis</td></tr><tr><td><strong>RetroAchievements</strong></td><td>cores libretro (fbneo conseillé)</td></tr><tr><td><strong>Jeu en réseau</strong></td><td>cores libretro</td></tr></tbody></table>
 
 ## Quel émulateur choisir ?
 
-| Émulateur                       | Pour qui ?                        | Points forts                                                                                                                                                                 | Limites                                                                                |
-| ------------------------------- | --------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| **libretro: fbneo** (défaut)    | Tout le monde                     | La version actuelle de FinalBurn Neo dans RetroArch : très compatible, dispositions pour jeux à 6 boutons, dip switches, meilleurs scores, RetroAchievements, jeu en réseau. | —                                                                                      |
-| **libretro: fbalpha2012\_cps1** | PC très modestes, romsets anciens | Core FB Alpha 2012 dédié au CPS-1, très léger.                                                                                                                               | Romset de FB Alpha 0.2.97.28. Ne lit pas le `.7z`.                                     |
-| **libretro: fbalpha**           | Romsets anciens                   | FB Alpha 0.2.97.44.                                                                                                                                                          | Romset de sa version, plus mis à jour.                                                 |
-| **libretro: fbalpha2012**       | Romsets anciens                   | FB Alpha 0.2.97.29.                                                                                                                                                          | Romset de sa version.                                                                  |
-| **fbneo** (autonome)            | Bornes, sticks arcade             | Le FBNeo officiel, boutons réglés jeu par jeu par RetroBat (voir la page [**FinalBurn Neo**](../final-burn-neo.md)).                                                         | Pas de RetroAchievements ni de jeu en réseau. Sauvegardes instantanées par raccourcis. |
+| Émulateur                       | Pour qui ?                        | Points forts                                                                                                                                                                 | Limites                                                                                                    |
+| ------------------------------- | --------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| **libretro: fbneo** (défaut)    | Tout le monde                     | La version actuelle de FinalBurn Neo dans RetroArch : très compatible, dispositions pour jeux à 6 boutons, dip switches, meilleurs scores, RetroAchievements, jeu en réseau. | —                                                                                                          |
+| **libretro: fbalpha2012\_cps1** | PC très modestes, romsets anciens | Core FB Alpha 2012 dédié au CPS-1, très léger.                                                                                                                               | Romset de FB Alpha 0.2.97.28. Ne lit pas le `.7z`.                                                         |
+| **libretro: fbalpha**           | Romsets anciens                   | FB Alpha 0.2.97.44.                                                                                                                                                          | Romset de sa version, plus mis à jour.                                                                     |
+| **libretro: fbalpha2012**       | Romsets anciens                   | FB Alpha 0.2.97.29.                                                                                                                                                          | Romset de sa version.                                                                                      |
+| **libretro: mame**              | Romsets MAME                      | Le MAME actuel dans RetroArch : boutons réglés jeu par jeu, dispositions pour sticks arcade, jeu en réseau.                                                                  | Romset MAME actuel (voir Quel format de jeu ?).                                                            |
+| **fbneo** (autonome)            | Bornes, sticks arcade             | Le FBNeo officiel, boutons réglés jeu par jeu par RetroBat (voir la page [**FinalBurn Neo**](../final-burn-neo.md)).                                                         | Pas de RetroAchievements ni de jeu en réseau. Sauvegardes instantanées par raccourcis.                     |
+| **mame64** (MAME)               | Bornes, utilisateurs de MAME      | Le MAME autonome, boutons réglés jeu par jeu par RetroBat (voir la page [MAME](../mame.md)).                                                                                 | Romset MAME actuel. Pas de RetroAchievements ni de jeu en réseau. Sauvegardes instantanées par raccourcis. |
 
 **En cas de doute, gardez libretro: fbneo.**
 
 ## BIOS
 
-Aucun BIOS n'est nécessaire.
+Aucun BIOS n'est nécessaire avec les cores FBNeo et FB Alpha.
+
+Avec MAME et lr-mame, les jeux QSound (Cadillacs and Dinosaurs, The Punisher, Warriors of Fate, Saturday Night Slam Masters) demandent aussi **`qsound.zip`** (puce QSound, fichier `dl-1425.bin`). Placez-le à côté des jeux dans `roms\cps1` (marche avec les deux), ou dans `bios` (MAME autonome seulement). Il est inutile avec un romset non-merged, qui le contient déjà.
 
 ## Quel format de jeu ?
 
 Les jeux sont des romsets `.zip` ou `.7z`, à garder compressés et sous leur nom d'origine (`sf2ce.zip`…). Le romset doit correspondre à la version de l'émulateur :
 
-<table><thead><tr><th width="301.5">Émulateur</th><th>Version du romset</th></tr></thead><tbody><tr><td>libretro: fbneo, fbneo (autonome)</td><td>Dernière version de FBNeo</td></tr><tr><td>libretro: fbalpha2012_cps1</td><td>FB Alpha 0.2.97.28 (<code>.zip</code> seulement)</td></tr><tr><td>libretro: fbalpha</td><td>FB Alpha 0.2.97.44</td></tr><tr><td>libretro: fbalpha2012</td><td>FB Alpha 0.2.97.29</td></tr></tbody></table>
+<table><thead><tr><th width="301.5">Émulateur</th><th>Version du romset</th></tr></thead><tbody><tr><td>libretro: fbneo, fbneo (autonome)</td><td>Dernière version de FBNeo</td></tr><tr><td>libretro: fbalpha2012_cps1</td><td>FB Alpha 0.2.97.28 (<code>.zip</code> seulement)</td></tr><tr><td>libretro: fbalpha</td><td>FB Alpha 0.2.97.44</td></tr><tr><td>libretro: fbalpha2012</td><td>FB Alpha 0.2.97.29</td></tr><tr><td>libretro: mame, mame64</td><td>Version actuelle de MAME (proche des romsets FBNeo, mais pas toujours identique)</td></tr></tbody></table>
 
 Le core fbalpha2012\_cps1 n'est pas proposé pour un jeu en `.7z`. Pour le détail des romsets (non-merged, split, merged), voir la page [**Le Guide Arcade**](../../../arcade-guide.md).
 
@@ -72,13 +76,19 @@ Les boutons sont placés comme avec le core fbneo en CLASSIQUE. Ce core n'a pas 
 
 RetroBat règle les boutons jeu par jeu avec le fichier de mappage `fbneo.yml` : voir la page [**FinalBurn Neo**](../final-burn-neo.md).
 
+### MAME et lr-mame
+
+RetroBat règle les boutons jeu par jeu (`mame\<jeu>.xml` pour MAME, `libretro_mame.yml` pour lr-mame ; un clone utilise le fichier de son jeu parent). Sur un stick arcade, **CONTRÔLES > DISPOSITION DES BOUTONS** reproduit la disposition de la borne d'origine. Voir la page [MAME](../mame.md).
+
 ### Raccourcis
 
 Les cores libretro utilisent les raccourcis standards de RetroArch (voir la page [**Raccourcis**](../../../../navigation/hotkeys.md)). Pour FBNeo autonome, voir la page [**FinalBurn Neo**](../final-burn-neo.md).
 
+Pour MAME et lr-mame, voir la page [MAME](../mame.md).
+
 ## Dossiers
 
-<table><thead><tr><th width="337.75">Contenu</th><th>Dossier</th></tr></thead><tbody><tr><td>Jeux</td><td><code>roms\cps1</code></td></tr><tr><td>Core fbneo : NVRAM, EEPROM, meilleurs scores</td><td><code>saves\cps1\fbneo</code></td></tr><tr><td>Cores fbalpha2012_cps1, fbalpha, fbalpha2012 : sauvegardes des jeux</td><td><code>saves\cps1</code></td></tr><tr><td>Cores libretro : sauvegardes instantanées</td><td><code>saves\cps1\libretro.&#x3C;core></code></td></tr><tr><td>Fichier des meilleurs scores (<code>hiscore.dat</code>)</td><td><p><code>bios\fbneo</code> (fbneo)</p><p><code>bios\fba</code> (fbalpha), copié dans <code>bios\fbalpha2012</code> (fbalpha2012_cps1) et <code>saves\cps1</code> (fbalpha2012)</p></td></tr><tr><td>FBNeo autonome</td><td>Voir la page <a href="../final-burn-neo.md"><strong>FinalBurn Neo</strong></a></td></tr></tbody></table>
+<table><thead><tr><th width="337.75">Contenu</th><th>Dossier</th></tr></thead><tbody><tr><td>Jeux</td><td><code>roms\cps1</code></td></tr><tr><td>Core fbneo : NVRAM, EEPROM, meilleurs scores</td><td><code>saves\cps1\fbneo</code></td></tr><tr><td>Cores fbalpha2012_cps1, fbalpha, fbalpha2012 : sauvegardes des jeux</td><td><code>saves\cps1</code></td></tr><tr><td>Cores libretro : sauvegardes instantanées</td><td><code>saves\cps1\libretro.&#x3C;core></code></td></tr><tr><td>Fichier des meilleurs scores (<code>hiscore.dat</code>)</td><td><p><code>bios\fbneo</code> (fbneo)</p><p><code>bios\fba</code> (fbalpha), copié dans <code>bios\fbalpha2012</code> (fbalpha2012_cps1) et <code>saves\cps1</code> (fbalpha2012)</p></td></tr><tr><td>FBNeo autonome</td><td>Voir la page <a href="../final-burn-neo.md"><strong>FinalBurn Neo</strong></a></td></tr><tr><td>MAME, lr-mame</td><td>Voir la page <a href="../mame.md">MAME</a></td></tr></tbody></table>
 
 ## Guides
 
@@ -88,6 +98,8 @@ Le menu de service de la borne règle la difficulté, le nombre de vies, le jeu 
 
 * Core fbneo : **START + L1 + R1**, ou une autre combinaison avec **ÉMULATION > ACCÈS AU MENU DIAGNOSTIQUE**.
 * **R3** ouvre le menu de service (core fbalpha2012\_cps1).
+* FBNeo autonome et MAME : **R3** ouvre le menu de test, **L3** sert de bouton Service (**CONTRÔLES > TEST/SERVICE SUR L3/R3**, activé par défaut).
+* lr-mame : touche **0** du clavier.
 
 Les **dip switches** de la carte se règlent dans le menu de RetroArch (**HOTKEY + SUD**), **Options du cœur > Dip switches** (core fbneo). **ÉMULATION > JEU GRATUIT** (core fbneo) règle directement le jeu gratuit quand le jeu le permet.
 
@@ -113,4 +125,4 @@ Le core fbneo est le mieux suivi par RetroAchievements pour l'arcade. En mode ha
 
 ## Problèmes connus
 
-<table><thead><tr><th width="332.75">Problème</th><th>Solution</th></tr></thead><tbody><tr><td>Le jeu ne démarre pas, ou un fichier manque</td><td>Le romset ne correspond pas à la version de l'émulateur (voir <a href="cp-system.md#quel-format-de-jeu"><strong>Quel format de jeu ?</strong></a>).</td></tr><tr><td>Le core fbalpha2012_cps1 n'est pas proposé</td><td>Le jeu est en <code>.7z</code> : ce core ne lit que le <code>.zip</code>.</td></tr><tr><td>Les meilleurs scores ne sont pas gardés</td><td>Le jeu n'est pas dans <code>hiscore.dat</code>, ou <strong>ACTIVER HISCORES</strong> est désactivé. Ils ne sont pas gardés en jeu en réseau.</td></tr><tr><td>RetroAchievements passe en mode normal</td><td><strong>OVERCLOCKING CPU</strong> est sous 100 %, ou des codes de triche sont actifs.</td></tr></tbody></table>
+<table><thead><tr><th width="332.75">Problème</th><th>Solution</th></tr></thead><tbody><tr><td>Le jeu ne démarre pas, ou un fichier manque</td><td>Le romset ne correspond pas à la version de l'émulateur (voir <a href="cp-system.md#quel-format-de-jeu"><strong>Quel format de jeu ?</strong></a>).</td></tr><tr><td>Le core fbalpha2012_cps1 n'est pas proposé</td><td>Le jeu est en <code>.7z</code> : ce core ne lit que le <code>.zip</code>.</td></tr><tr><td>Les meilleurs scores ne sont pas gardés</td><td>Le jeu n'est pas dans <code>hiscore.dat</code>, ou <strong>ACTIVER HISCORES</strong> est désactivé. Ils ne sont pas gardés en jeu en réseau.</td></tr><tr><td>RetroAchievements passe en mode normal</td><td><strong>OVERCLOCKING CPU</strong> est sous 100 %, ou des codes de triche sont actifs.</td></tr><tr><td>Avec MAME ou lr-mame, un jeu QSound (Cadillacs and Dinosaurs…) ne démarre pas</td><td>Il manque qsound.zip (voir <a href="cp-system.md#bios">BIOS</a>).</td></tr></tbody></table>

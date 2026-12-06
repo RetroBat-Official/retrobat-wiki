@@ -96,7 +96,7 @@ L'option **CONTRÔLES > DISPOSITION DES BOUTONS** choisit la disposition. Elle e
 * **8 BOUTONS ALTERNATIF** ;
 * **6 BOUTONS**.
 
-Avec la disposition par défaut, un jeu de combat à 6 boutons se joue comme avec le core en CLASSIQUE : OUEST / NORD / L1 pour les poings, SUD / EST / R1 pour les pieds. Le bouton Service de la borne est sur **R3**.
+Avec la disposition par défaut, un jeu de combat à 6 boutons se joue comme avec le core en CLASSIQUE : OUEST / NORD / L1 pour les poings, SUD / EST / R1 pour les pieds. Le bouton Test de la borne est sur **R3** et le bouton Service sur **L3**, pour tous les jeux (**CONTRÔLES > TEST/SERVICE SUR L3/R3**, activé par défaut).
 
 Avec des manettes XInput (manettes Xbox et compatibles), FBNeo utilise XInput. Dès qu'une manette n'est pas XInput, il passe en DirectInput pour toutes les manettes. **PILOTES > MANETTES** permet de forcer DirectInput. En DirectInput, si les manettes ne commandent pas les bons joueurs, activez **CONTRÔLES > INDEX DE MANETTE ALTERNATIF**.
 
@@ -123,6 +123,8 @@ Les touches se changent dans le fichier `kb_hotkeys.yml` (voir la page [**Raccou
 Beaucoup de bornes ont un menu de test, souvent appelé menu de service. On y règle la difficulté, le nombre de vies, le jeu gratuit…
 
 Avec le core fbneo, la combinaison **START + L1 + R1** ouvre ce menu en jeu. **ÉMULATION > ACCÈS AU MENU DIAGNOSTIQUE** permet de choisir une autre combinaison (ou **AUCUN**). Le menu n'existe pas sur toutes les bornes.
+
+Avec FBNeo (autonome), **R3** ouvre le menu de test et **L3** sert de bouton Service pour s'y déplacer. Désactivez **CONTRÔLES > TEST/SERVICE SUR L3/R3** pour les retirer de la manette.
 
 <div align="left"><figure><img src="../../../.gitbook/assets/image (663).png" alt=""><figcaption></figcaption></figure></div>
 
