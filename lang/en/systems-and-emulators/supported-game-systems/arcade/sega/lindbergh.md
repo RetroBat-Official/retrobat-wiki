@@ -18,13 +18,13 @@ RetroBat offers two emulators: **Linuxloader** (default), which runs the games' 
 
 ## At a glance
 
-<table><thead><tr><th width="212.75"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\lindbergh</code></td></tr><tr><td><strong>Extensions</strong></td><td>.game</td></tr><tr><td><strong>Default emulator</strong></td><td>linuxloader</td></tr><tr><td><strong>BIOS</strong></td><td>None</td></tr><tr><td><strong>Controller setup</strong></td><td>Automatic, every emulator (mapping per game type for Linuxloader)</td></tr><tr><td><strong>Save states</strong></td><td>No</td></tr><tr><td><strong>RetroAchievements</strong></td><td>No</td></tr><tr><td><strong>Netplay</strong></td><td>No</td></tr><tr><td><strong>Light guns</strong></td><td>Linuxloader (1 gun, 4 with DemulShooter), TeknoParrot</td></tr><tr><td><strong>Wheels</strong></td><td>Linuxloader, TeknoParrot</td></tr><tr><td><strong>Optional BIOS</strong></td><td>—</td></tr></tbody></table>
+<table><thead><tr><th width="212.75"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\lindbergh</code></td></tr><tr><td><strong>Extensions</strong></td><td>.game</td></tr><tr><td><strong>Default emulator</strong></td><td>linuxloader</td></tr><tr><td><strong>BIOS</strong></td><td>None</td></tr><tr><td><strong>Controller setup</strong></td><td>Automatic, every emulator (mapping per game type for Linuxloader)</td></tr><tr><td><strong>Save states</strong></td><td>No</td></tr><tr><td><strong>RetroAchievements</strong></td><td>No</td></tr><tr><td><strong>Netplay</strong></td><td>No</td></tr><tr><td><strong>Light guns</strong></td><td>Linuxloader (1 gun, 4 with DemulShooter or U-Shoot), TeknoParrot</td></tr><tr><td><strong>Wheels</strong></td><td>Linuxloader, TeknoParrot</td></tr><tr><td><strong>Optional BIOS</strong></td><td>—</td></tr></tbody></table>
 
 ## Which emulator should I use?
 
 | Emulator                  | Strengths                                                                                                                                                                         | Limitations                                                                                    |
 | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
-| **linuxloader** (default) | Runs the games directly, no profile to install. Controllers, wheels and light guns set up automatically, arcade layouts, white border for Sinden light guns, game-specific fixes. | Only one light gun without DemulShooter.                                                       |
+| **linuxloader** (default) | Runs the games directly, no profile to install. Controllers, wheels and light guns set up automatically, arcade layouts, white border for Sinden light guns, game-specific fixes. | Only one light gun without DemulShooter or U-Shoot.                                            |
 | **teknoparrot**           | TeknoParrot interface and profiles, many games from other boards.                                                                                                                 | Needs a TeknoParrot profile for each game (see the [**TeknoParrot**](../teknoparrot.md) page). |
 
 ## BIOS
@@ -39,7 +39,7 @@ A Lindbergh game is a folder, which usually holds a `disk0` folder. RetroBat rec
 
 <table><thead><tr><th width="450.25">Example</th><th>Explanation</th></tr></thead><tbody><tr><td>roms\lindbergh\hotd4.game\disk0\elf\hod4M.elf</td><td>.game folder with disk0</td></tr><tr><td>roms\lindbergh\hummerxt.game\hummer_master.elf</td><td>.game folder without disk0</td></tr><tr><td>roms\lindbergh\hummerxt\hummerxt.game</td><td>.game file next to the elf file</td></tr></tbody></table>
 
-Give the `.game` folder or file the short name of the game: it lets DemulShooter recognize the game and, for a folder, lets RetroBat find the program when it is in a subfolder (for example `disk0\elf`).
+Give the `.game` folder or file the short name of the game: it lets DemulShooter and U-Shoot recognize the game and, for a folder, lets RetroBat find the program when it is in a subfolder (for example `disk0\elf`).
 
 <details>
 
@@ -85,13 +85,7 @@ RetroBat writes the Linuxloader `controls.ini` file at each launch, for 2 player
 
 **Common controls**
 
-| Cabinet       | Controller              | Keyboard  |
-| ------------- | ----------------------- | --------- |
-| Start         | START                   | `1` / `2` |
-| Coin          | SELECT                  | `5` / `6` |
-| Test          | R3 (with **TEST MODE**) | `0`       |
-| Service       | L3 (with **TEST MODE**) | `9`       |
-| Exit the game | START + SELECT          | Esc       |
+<table><thead><tr><th width="159.5">Cabinet</th><th>Controller</th><th>Keyboard</th></tr></thead><tbody><tr><td>Start</td><td>START</td><td><code>1</code> / <code>2</code></td></tr><tr><td>Coin</td><td>SELECT</td><td><code>5</code> / <code>6</code></td></tr><tr><td>Test</td><td>R3 (<strong>TEST/SERVICE ON L3/R3</strong>)</td><td><code>0</code></td></tr><tr><td>Service</td><td>L3 (<strong>TEST/SERVICE ON L3/R3</strong>)</td><td><code>9</code></td></tr><tr><td>Exit the game</td><td>START + SELECT</td><td>Esc</td></tr></tbody></table>
 
 **Button games** (Virtua Fighter 5, Virtua Tennis 3…)
 
@@ -137,7 +131,15 @@ Light gun games (**The House of the Dead 4**, **Let's Go Jungle!**, **2 Spicy**,
 
 <table><thead><tr><th width="231.5">Cabinet</th><th>Light gun / mouse</th></tr></thead><tbody><tr><td>Trigger</td><td>Left click</td></tr><tr><td>Reload</td><td>Right click (<strong>RELOAD MAPPING</strong>)</td></tr><tr><td>Gun button</td><td>Middle click (<strong>GUN BUTTON MAPPING</strong>)</td></tr><tr><td>Action button</td><td>Start (<strong>ACTION BUTTON MAPPING</strong>)</td></tr><tr><td>Left / right pedals</td><td>Left / right arrows</td></tr></tbody></table>
 
-Linuxloader supports only one light gun. To play with several, enable **GUNS > USE DEMULSHOOTER** (DemulShooter is installed from the RetroBat download menu): the `.game` folder or file name must then be the one in the list (`hotd4`, `lgj`, `2spicy`…). With a Sinden light gun, RetroBat enables the Linuxloader white border (**ENABLE WHITE BORDER**). For more details, see the [**Light gun controls**](../../../../controllers/gun_controls.md) page.
+Linuxloader supports only one light gun. To play with several, choose a tool in **GUNS > GUN TOOL**:
+
+* **AUTO** (default) or **OFF**: Linuxloader alone, one gun;
+* **DEMULSHOOTER**: up to 4 guns with DemulShooter;
+* **U-SHOOT**: up to 4 guns with U-Shoot, the successor of DemulShooter (DemulShooter is used instead if U-Shoot does not know the game).
+
+DemulShooter and U-Shoot are installed from the RetroBat store the first time a game needs them. The `.game` folder or file name must be the one in the list (`hotd4`, `lgj`, `2spicy`…). With U-Shoot, credit and Start are on the keyboard (`5` / `6` and `1` / `2`) or the gun buttons (with Wiimote4Guns: **+** = credit, **−** = Start), not on a controller.
+
+With a Sinden light gun, RetroBat enables the Linuxloader white border (**ENABLE WHITE BORDER**). For the details of DemulShooter and U-Shoot, see the [**Light gun controls**](../../../../controllers/gun_controls.md) page.
 
 ### Wheels
 
@@ -155,7 +157,9 @@ With **WHEELS > ENABLE WHEEL**, the DirectInput wheel is set up from `linuxloade
 
 ### Test menu
 
-The cabinet test menu lets you calibrate light guns, pick the difficulty or check the controls. Enable **EMULATION > TEST MODE**: the game starts directly in the test menu, and R3 / L3 become Test / Service (`0` / `9` on the keyboard).
+The cabinet test menu lets you calibrate light guns, pick the difficulty or check the controls. In game, **R3** (or **0** on the keyboard) opens it when the game allows it, **L3** (or **9**) is the Service button. **CONTROLS > TEST/SERVICE ON L3/R3**, on by default, removes them from the controller.
+
+Some games have a separate test menu, only reachable at startup (The House of the Dead 4, The House of the Dead EX, Rambo, Virtua Tennis 3…). Enable **EMULATION > START IN TEST MODE**: the game starts directly in its test menu.
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/image (604).png" alt="" width="387"><figcaption></figcaption></figure></div>
 
@@ -175,4 +179,4 @@ The cabinet test menu lets you calibrate light guns, pick the difficulty or chec
 
 ## Known issues
 
-<table><thead><tr><th width="285.25">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>The game goes straight back to the game list</td><td>Check that the <code>.game</code> folder or file has the short name of the game. If the game program is in an unusual subfolder, put a <code>.game</code> file next to it. See the <a href="lindbergh.md#which-game-format"><strong>Which game format?</strong></a> section.</td></tr><tr><td>The House of the Dead 4 runs too fast</td><td>Set <strong>EMULATION > CPU FREQUENCY</strong>.</td></tr><tr><td>DemulShooter does not recognize the game</td><td>Rename the <code>.game</code> folder or file with the expected name (<code>hotd4</code>, <code>lgj</code>, <code>rambo</code>…).</td></tr><tr><td>Players 1 and 2 are swapped</td><td>Enable <strong>CONTROLS > INVERT P1 AND P2</strong>.</td></tr><tr><td>Outrun 2 SP SDX stops on a cabinet error</td><td>Enable <strong>GAME FIXES > OUTRUN SKIP CABINET CHECK</strong>.</td></tr></tbody></table>
+<table><thead><tr><th width="285.25">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>The game goes straight back to the game list</td><td>Check that the <code>.game</code> folder or file has the short name of the game. If the game program is in an unusual subfolder, put a <code>.game</code> file next to it. See the <a href="lindbergh.md#which-game-format"><strong>Which game format?</strong></a> section of this page.</td></tr><tr><td>The House of the Dead 4 runs too fast</td><td>Set <strong>EMULATION > CPU FREQUENCY</strong>.</td></tr><tr><td>DemulShooter or U-Shoot does not recognize the game</td><td>Rename the <code>.game</code> folder or file with the expected name (<code>hotd4</code>, <code>lgj</code>, <code>rambo</code>…).</td></tr><tr><td>With U-Shoot, no way to insert a credit or start the game</td><td>Use the keyboard (<code>5</code> / <code>6</code> for credit, <code>1</code> / <code>2</code> for Start) or the gun buttons (Wiimote4Guns: <strong>+</strong> = credit, <strong>−</strong> = Start). The D-pad of a Wiimote on a DolphinBar (without Wiimote4Guns) does not work with U-Shoot. Wiimote4Guns must be in RawInput mouse mode (not SendInput), with the Wiimotes connected before starting the game.</td></tr><tr><td>Players 1 and 2 are swapped</td><td>Enable <strong>CONTROLS > INVERT P1 AND P2</strong>.</td></tr><tr><td>Outrun 2 SP SDX stops on a cabinet error</td><td>Enable <strong>GAME FIXES > OUTRUN SKIP CABINET CHECK</strong>.</td></tr><tr><td>2 Spicy: the aim is off with U-Shoot</td><td>Calibrate the guns in the game test menu (<strong>EMULATION > START IN TEST MODE</strong>).</td></tr></tbody></table>

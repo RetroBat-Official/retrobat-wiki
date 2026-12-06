@@ -22,7 +22,7 @@ RetroBat offers two emulators: **Odin** (default), an emulator dedicated to the 
 
 ## Which emulator to choose?
 
-<table><thead><tr><th width="167">Emulator</th><th>Strengths</th><th>Limits</th></tr></thead><tbody><tr><td><strong>odin</strong> (default)</td><td>Low-level emulator dedicated to the Hikaru: all six games, higher resolution, CRT filter, save states, light guns (Brave Firefighters), force feedback wheel (NASCAR Arcade), controller rumble.</td><td>Recent emulator (version 0.1).</td></tr><tr><td><strong>demul</strong></td><td>Long-standing emulator, also used for the Naomi and the Atomiswave.</td><td>Lower compatibility. Save states not managed by RetroBat.</td></tr></tbody></table>
+<table><thead><tr><th width="167">Emulator</th><th>Strengths</th><th>Limits</th></tr></thead><tbody><tr><td><strong>odin</strong> (default)</td><td>Low-level emulator dedicated to the Hikaru: all six games, higher resolution, CRT filter, save states, light guns (Brave Firefighters), force feedback wheel (NASCAR Arcade), controller rumble.</td><td>Recent emulator (version 0.1.2).</td></tr><tr><td><strong>demul</strong></td><td>Long-standing emulator, also used for the Naomi and the Atomiswave.</td><td>Lower compatibility. Save states not managed by RetroBat.</td></tr></tbody></table>
 
 ## BIOS
 
@@ -64,6 +64,7 @@ Options of the **CONTROLS** menu:
 * **INVERT Y AXIS**: in Planet Harriers, the cabinet climbs when you pull the stick back; the option makes it climb when you push the stick up.
 * **ENABLE RUMBLE**: the controller shakes like the cabinet (on by default).
 * **EXTERNAL OUTPUTS**: sends the lamps, the nozzle vibration and the drive board to external tools (Hook Of The Reaper, QMamehook...).
+* **TEST/SERVICE ON L3/R3**: on by default. Turned off, Test and Service are only on the keyboard (0 / 9).
 
 ### Demul
 
@@ -72,6 +73,8 @@ Demul uses the same layout for every game:
 <table><thead><tr><th width="266.5">Cabinet button</th><th>Controller</th></tr></thead><tbody><tr><td>Buttons 1 to 4</td><td>SOUTH, EAST, WEST, NORTH</td></tr><tr><td>Buttons 5 to 8</td><td>L1, R1, L2, R2</td></tr><tr><td>Analog controls</td><td>Left stick and right stick</td></tr><tr><td>Directions</td><td>D-pad</td></tr></tbody></table>
 
 The **CONTROLS > ANALOG DEADZONE** option sets the deadzone of the sticks.
+
+**CONTROLS > TEST/SERVICE ON L3/R3** removes Test and Service from the controller.
 
 ### Light guns
 
@@ -90,6 +93,8 @@ NASCAR Arcade is played with a wheel in Odin, with force feedback. Enable **WHEE
 
 * **WHEEL ROTATION**: degrees of rotation to reach full lock (270° by default, like the cabinet).
 * **FORCE FEEDBACK STRENGTH**: from 50 to 200 %, or off.
+* **H shifter**: NASCAR Arcade supports a gear stick plugged into the wheel (for example the Driving Force Shifter of the Logitech G29 / G920). The gear (1 to 4) stays engaged while the stick is in it, and the game goes back to neutral once the stick is released; the paddles stay active. A gear stick seen as a separate device is not read: Odin reads a single device per player.
+* **DISABLE GEAR STICK**: paddles only.
 * Buttons are set per wheel type in `model3_wheels.yml` (the same file as Supermodel). Odin reads `odin_wheels.yml` first if it exists.
 
 For more details on wheels, see the [**Wheels**](../../../../controllers/supported-controllers/wheels.md) page.
@@ -120,6 +125,8 @@ Demul save states stay in Demul: they do not show up in the save state manager.
 
 The test menu of each cabinet gives access to the game settings (difficulty, credits, calibration...). **R3** (or **0** on the keyboard) opens the test menu, **L3** (or **9**) moves in it.
 
+**CONTROLS > TEST/SERVICE ON L3/R3**, on by default, removes them from the controller.
+
 ### Save states (Odin)
 
 Odin keeps a single save state per game, replaced at each **HOTKEY + WEST**. RetroBat copies each new state to a new slot: you find them all in the save state manager and can start the game from any of them. Odin does not save a screenshot: the manager shows the RetroBat save state icon.
@@ -130,7 +137,7 @@ By default, Odin shows the RetroBat decorations. The **USE EMULATOR BEZELS** opt
 
 ### Other useful options (Odin)
 
-<table><thead><tr><th width="335.25">Option</th><th>Effect</th></tr></thead><tbody><tr><td><strong>INTERNAL RESOLUTION</strong></td><td>Raises the rendering resolution (up to 6x).</td></tr><tr><td><strong>VERTICAL SYNC</strong></td><td>Off by default; <strong>ADAPTIVE</strong> does not wait for the display when a frame is late.</td></tr><tr><td><strong>VISUAL RENDERING > CRT FILTER</strong></td><td>Look of a Sega monitor (29 inch) or a Sega projector (50 inch).</td></tr><tr><td><strong>VISUAL RENDERING > ANISOTROPIC FILTERING</strong></td><td>Sharper textures seen at an angle.</td></tr><tr><td><strong>VISUAL RENDERING > 2D LAYER UPSCALING</strong></td><td>Filter of the 2D layers (HUD, backgrounds) at higher resolutions.</td></tr><tr><td><strong>AUDIO > SOUND BOARDS</strong></td><td>Planet Harriers, NASCAR Arcade, Star Wars Racer Arcade: main board only, mix or 4 channels.</td></tr><tr><td><strong>DRIVERS > VIDEO</strong></td><td>OpenGL (default) or Vulkan.</td></tr></tbody></table>
+<table><thead><tr><th width="335.25">Option</th><th>Effect</th></tr></thead><tbody><tr><td><strong>INTERNAL RESOLUTION</strong></td><td>Raises the rendering resolution (up to 6x).</td></tr><tr><td><strong>WIDESCREEN HACK</strong></td><td><strong>16:9</strong> or <strong>SCREEN</strong> (shape of your display): widens the main view of the game without stretching the picture, the 2D stays in the middle. No bezel nor CRT filter then. 4:3 (the cabinet) by default. All the games, except the original versions <code>airtrixo</code> and <code>sgnascaro</code>.</td></tr><tr><td><strong>VERTICAL SYNC</strong></td><td>Off by default; <strong>ADAPTIVE</strong> does not wait for the display when a frame is late.</td></tr><tr><td><strong>VISUAL RENDERING > CRT FILTER</strong></td><td>Look of a Sega monitor (29 inch) or a Sega projector (50 inch).</td></tr><tr><td><strong>VISUAL RENDERING > ANISOTROPIC FILTERING</strong></td><td>Sharper textures seen at an angle.</td></tr><tr><td><strong>VISUAL RENDERING > 2D LAYER UPSCALING</strong></td><td>Filter of the 2D layers (HUD, backgrounds) at higher resolutions.</td></tr><tr><td><strong>AUDIO > SOUND BOARDS</strong></td><td>Planet Harriers, NASCAR Arcade, Star Wars Racer Arcade: main board only, mix or 4 channels.</td></tr><tr><td><strong>DRIVERS > VIDEO</strong></td><td>OpenGL (default) or Vulkan.</td></tr></tbody></table>
 
 #### **Demul**
 
