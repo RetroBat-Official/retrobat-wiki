@@ -83,6 +83,7 @@
     * [Philips CD-i](systems-and-emulators/supported-game-systems/game-consoles/philips-cd-i.md)
     * [Pioneer LaserActive](systems-and-emulators/supported-game-systems/game-consoles/laseractive.md)
     * [PV-1000](systems-and-emulators/supported-game-systems/game-consoles/pv-1000.md)
+    * [RCA Studio II](systems-and-emulators/supported-game-systems/game-consoles/studio2.md)
     * [Sega (game consoles)](systems-and-emulators/supported-game-systems/game-consoles/sega/README.md)
       * [SG-1000](systems-and-emulators/supported-game-systems/game-consoles/sega/sg-1000.md)
       * [Master System - Mark III](systems-and-emulators/supported-game-systems/game-consoles/sega/master-system-mark-iii.md)
