@@ -24,7 +24,7 @@ Le moteur a beaucoup évolué, et chaque jeu a été écrit pour une version pr�
 
 | Émulateur                     | Points forts                                                                                                                                            | Limites                                                                                             |
 | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| **libretro: anybor** (défaut) | Contient une trentaine de versions du moteur et choisit automatiquement celle du jeu. Sauvegardes instantanées, macros des coups spéciaux, vibrations.  | —                                                                                                   |
+| **libretro: anybor** (défaut) | Contient plus de 350 versions du moteur et choisit automatiquement celle du jeu. Sauvegardes instantanées, macros des coups spéciaux, vibrations        | —                                                                                                   |
 | **openbor**                   | Le moteur OpenBOR officiel, version récente fournie par RetroBat.                                                                                       | Les jeux écrits pour une ancienne version peuvent mal fonctionner. Pas de sauvegardes instantanées. |
 | **openbor-specific-version**  | Lance le jeu avec une version d'OpenBOR que vous avez installée vous-même (voir [Guides](open-beats-of-rage.md#utiliser-une-version-precise-dopenbor)). | Manettes et réglages à configurer dans OpenBOR.                                                     |
 
@@ -92,8 +92,8 @@ Certains jeux sont distribués avec leur propre `OpenBOR.exe`. Copiez tout le do
 
 anybor détecte la version du moteur d'après les données du jeu. Si la détection se trompe :
 
-* Indiquez la version entre crochets à la fin du nom du fichier, par exemple `Mon jeu [4086].pak`. C'est la même indication que pour openbor-specific-version.
-* Ou choisissez la version dans **ÉMULATION > VERSION DU MOTEUR**.
+* Indiquez la version entre crochets à la fin du nom du fichier, par exemple `Mon jeu [4086].pak`. C'est la même indication que pour openbor-specific-version. Toutes les versions du core sont reconnues.
+* Ou choisissez la version dans **ÉMULATION > VERSION DU MOTEUR**, qui propose les versions les plus courantes.
 
 La documentation du jeu, ou la page où vous l'avez téléchargé, indique en général la version d'OpenBOR utilisée.
 
@@ -107,19 +107,20 @@ RetroBat copie le jeu dans le dossier `Paks` de cette version avant de la lancer
 
 ### Autres options utiles
 
-| Option                                       | Effet                                                                                                                                      |
-| -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| **ÉMULATION > VERSION DU MOTEUR** (anybor)   | Force la version d'OpenBOR utilisée pour le jeu.                                                                                           |
-| **VIDÉO > ADAPTER POUR TV CRT 4:3** (anybor) | Place les jeux en haute résolution ou en écran large dans une image 640x480 avec des bandes noires. Utile seulement sur une TV cathodique. |
-| **SHADERS** (openbor)                        | Filtres d'image d'OpenBOR : Bilinear, HQ2X, Scanlines…                                                                                     |
-| **RAPPORT D'ASPECT** (openbor)               | **STRETCH** étire l'image sur tout l'écran.                                                                                                |
-| **DÉCORATIONS** (openbor)                    | Affiche un habillage autour de l'image.                                                                                                    |
+| Option                                       | Effet                                                                                                                          |
+| -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| **ÉMULATION > VERSION DU MOTEUR** (anybor)   | Force la version d'OpenBOR utilisée pour le jeu.                                                                               |
+| **VIDÉO > ADAPTER POUR TV CRT 4:3** (anybor) | Place les jeux dans un cadre adapté à une TV cathodique. Activé automatiquement quand **FRÉQUENCE DE L'ÉCRAN CRT** est réglée. |
+| **SHADERS** (openbor)                        | Filtres d'image d'OpenBOR : Bilinear, HQ2X, Scanlines…                                                                         |
+| **RAPPORT D'ASPECT** (openbor)               | **STRETCH** étire l'image sur tout l'écran.                                                                                    |
+| **DÉCORATIONS** (openbor)                    | Affiche un habillage autour de l'image.                                                                                        |
 
 ## Problèmes connus
 
-| Problème                                                | Solution                                                                                                              |
-| ------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| Le jeu plante, s'affiche mal ou ne démarre pas          | Il demande une autre version du moteur : indiquez-la dans le nom du fichier (`[4086]`) ou dans **VERSION DU MOTEUR**. |
-| Un jeu `.exe` ne se lance pas avec anybor               | Le dossier du jeu doit contenir `data\models.txt` ou un dossier `Paks` avec un fichier `.pak`.                        |
-| Les boutons ne correspondent pas à ceux d'openbor       | Réglez **DISPOSITION DES BOUTONS** sur **OPENBOR STANDALONE**.                                                        |
-| Avec openbor-specific-version, la manette ne répond pas | RetroBat ne configure pas les versions spécifiques : réglez les touches dans le menu d'OpenBOR.                       |
+| Problème                                                             | Solution                                                                                                                                                                     |
+| -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Le jeu plante, s'affiche mal ou ne démarre pas                       | Il demande une autre version du moteur : indiquez-la dans le nom du fichier (`[4086]`) ou dans **VERSION DU MOTEUR**.                                                        |
+| La version indiquée dans le nom du fichier n'est pas prise en compte | Le numéro ne correspond à aucune version du core : anybor repasse en détection automatique. Vérifiez le numéro, ou choisissez une version proche dans **VERSION DU MOTEUR**. |
+| Un jeu `.exe` ne se lance pas avec anybor                            | Le dossier du jeu doit contenir `data\models.txt` ou un dossier `Paks` avec un fichier `.pak`.                                                                               |
+| Les boutons ne correspondent pas à ceux d'openbor                    | Réglez **DISPOSITION DES BOUTONS** sur **OPENBOR STANDALONE**.                                                                                                               |
+| Avec openbor-specific-version, la manette ne répond pas              | RetroBat ne configure pas les versions spécifiques : réglez les touches dans le menu d'OpenBOR.                                                                              |

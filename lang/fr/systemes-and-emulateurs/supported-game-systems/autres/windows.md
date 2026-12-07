@@ -4,7 +4,7 @@ description: Microsoft
 
 # Windows
 
-<div align="left"><figure><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/5149a33eed46b2af638b06119397d4023b75131f/art/logos/windows.svg" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/5149a33eed46b2af638b06119397d4023b75131f/art/logos/windows.svg" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## Présentation
 
@@ -88,6 +88,8 @@ Autre méthode : créez un fichier texte `Mon jeu.game` dans `roms\windows`, con
 | **DÉTECTION DES EXÉCUTABLES DANS LES FICHIERS BAT** | Cherche l'exécutable lancé par un fichier `.bat` ou `.cmd` (activé par défaut).                                |
 
 Pour qu'un jeu ne soit plus ajouté par le scan, écrivez son identifiant dans `roms\<store>\<store>_ignore.txt` (un par ligne, par exemple `roms\steam\steam_ignore.txt`).
+
+Pour Epic, RetroBat trouve les jeux de l'Epic Games Launcher comme de sa nouvelle version (Epic Games Launcher Preview).
 
 <div align="left"><figure><img src="../../../.gitbook/assets/image (784).png" alt=""><figcaption></figcaption></figure></div>
 

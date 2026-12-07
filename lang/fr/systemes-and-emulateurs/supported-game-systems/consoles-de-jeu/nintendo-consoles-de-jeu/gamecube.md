@@ -67,15 +67,7 @@ Dolphin change de disque tout seul quand le jeu le demande. Vous pouvez aussi le
 
 RetroBat configure vos manettes automatiquement, pour Dolphin comme pour lr-dolphin, jusqu'à 4 joueurs. Sont pris en charge : les manettes XInput (Xbox…), DualShock 4, DualSense, Switch Pro, la plupart des manettes SDL, ainsi que les **vraies manettes GameCube** branchées sur un adaptateur ([voir plus bas](gamecube.md#utiliser-une-vraie-manette-gamecube-adaptateur)).
 
-| Manette RetroBat     | Manette GameCube                                                                                     |
-| -------------------- | ---------------------------------------------------------------------------------------------------- |
-| Boutons de façade    | A / B / X / Y (selon la disposition choisie, [voir ci-dessous](gamecube.md#disposition-des-boutons)) |
-| R1                   | Z                                                                                                    |
-| L2 / R2              | Gâchettes L / R                                                                                      |
-| Stick gauche         | Stick principal                                                                                      |
-| Stick droit          | Stick C                                                                                              |
-| Croix directionnelle | Croix directionnelle                                                                                 |
-| START                | START                                                                                                |
+<table><thead><tr><th width="225.25">Manette RetroBat</th><th>Manette GameCube</th></tr></thead><tbody><tr><td>Boutons de façade</td><td>A / B / X / Y (selon la disposition choisie, <a href="gamecube.md#disposition-des-boutons">voir ci-dessous</a>)</td></tr><tr><td>R1</td><td>Z</td></tr><tr><td>L3 / R3</td><td>Stick principal / stick C à mi-course tant que le bouton est maintenu (Dolphin seulement), par exemple pour marcher</td></tr><tr><td>L2 / R2</td><td>Gâchettes L / R</td></tr><tr><td>Stick gauche</td><td>Stick principal</td></tr><tr><td>Stick droit</td><td>Stick C</td></tr><tr><td>Croix directionnelle</td><td>Croix directionnelle</td></tr><tr><td>START</td><td>START</td></tr></tbody></table>
 
 ### Disposition des boutons
 

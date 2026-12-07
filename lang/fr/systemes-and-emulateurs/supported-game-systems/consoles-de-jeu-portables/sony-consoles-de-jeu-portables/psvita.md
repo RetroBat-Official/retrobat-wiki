@@ -4,7 +4,7 @@ description: Sony
 
 # PlayStation Vita
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/image (590).png" alt="" width="563"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (590).png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## Présentation
 
@@ -169,7 +169,7 @@ Vita3K peut enregistrer des réglages propres à chaque jeu. Par défaut, RetroB
 
 ### Autres options utiles
 
-<table><thead><tr><th width="324">Option</th><th>Effet</th></tr></thead><tbody><tr><td><strong>RÉSOLUTION INTERNE</strong></td><td>Augmente la résolution de rendu (jusqu'à 8X). La résolution native est 960x544.</td></tr><tr><td><strong>ÉMULATION > LANGUE</strong></td><td>Langue de la console émulée. Par défaut, c'est celle de RetroBat.</td></tr><tr><td><strong>ÉMULATION > HACK FPS</strong></td><td>Fait tourner certains jeux à 30 images par seconde à 60.</td></tr><tr><td><strong>VIDÉO > MAPPAGE MÉMOIRE</strong></td><td>Vulkan uniquement. Améliore les performances et corrige de nombreux bugs graphiques, mais peut être instable sur certaines cartes graphiques.</td></tr><tr><td><strong>VIDÉO > PRÉCISION DE RENDU</strong></td><td><strong>HAUTE</strong> (par défaut) ou <strong>STANDARD</strong>, plus rapide mais moins précise.</td></tr><tr><td><strong>PILOTES > VIDÉO</strong></td><td>Vulkan (par défaut) ou OpenGL.</td></tr><tr><td><strong>AUDIO > SUPPORT AUDIO NGS</strong></td><td>Bibliothèque audio utilisée par de nombreux jeux. À désactiver seulement si un jeu plante ou a des problèmes de son.</td></tr><tr><td><strong>MODULES > MÉTHODE DE GESTION DES MODULES</strong></td><td><strong>AUTOMATIQUE</strong> laisse Vita3K choisir les modules du firmware à charger (recommandé). <strong>RÉGLAGES DE L'ÉMULATEUR</strong> garde les modules choisis dans Vita3K.</td></tr></tbody></table>
+<table><thead><tr><th width="324">Option</th><th>Effet</th></tr></thead><tbody><tr><td><strong>RÉSOLUTION INTERNE</strong></td><td>Augmente la résolution de rendu (jusqu'à 8X). La résolution native est 960x544.</td></tr><tr><td><strong>ÉMULATION > LANGUE</strong></td><td>Langue de la console émulée. Par défaut, c'est celle de RetroBat.</td></tr><tr><td><strong>ÉMULATION > FRÉQUENCE VBLANK</strong></td><td>Accélère le rythme de l'affichage émulé (120 à 240 Hz, ou <strong>FRÉQUENCE DE L'ÉCRAN</strong>). À réserver aux jeux qui tournent à 60 images par seconde (patch 60 FPS) : les autres vont trop vite.</td></tr><tr><td><strong>VIDÉO > MAPPAGE MÉMOIRE</strong></td><td>Vulkan uniquement. Améliore les performances et corrige de nombreux bugs graphiques, mais peut être instable sur certaines cartes graphiques.</td></tr><tr><td><strong>VIDÉO > PRÉCISION DE RENDU</strong></td><td><strong>HAUTE</strong> (par défaut) ou <strong>STANDARD</strong>, plus rapide mais moins précise.</td></tr><tr><td><strong>PILOTES > VIDÉO</strong></td><td>Vulkan (par défaut) ou OpenGL.</td></tr><tr><td><strong>AUDIO > SUPPORT AUDIO NGS</strong></td><td>Bibliothèque audio utilisée par de nombreux jeux. À désactiver seulement si un jeu plante ou a des problèmes de son.</td></tr><tr><td><strong>MODULES > MÉTHODE DE GESTION DES MODULES</strong></td><td><strong>AUTOMATIQUE</strong> laisse Vita3K choisir les modules du firmware à charger (recommandé). <strong>RÉGLAGES DE L'ÉMULATEUR</strong> garde les modules choisis dans Vita3K.</td></tr></tbody></table>
 
 ## Problèmes connus
 
