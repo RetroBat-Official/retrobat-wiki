@@ -81,7 +81,7 @@ Avec le core geargrafx, **ÉMULATION > BIOS CD-ROM** choisit la System Card util
 
 **PAC LD-ROM² (ares NecLD, core geargrafx)** : manette PC Engine.
 
-<table><thead><tr><th width="231.5">Manette RetroBat</th><th>PC Engine</th></tr></thead><tbody><tr><td>EST / SUD</td><td>I / II</td></tr><tr><td>START</td><td>RUN</td></tr><tr><td>SELECT</td><td>SELECT</td></tr><tr><td>Croix directionnelle</td><td>Croix directionnelle</td></tr></tbody></table>
+<table><thead><tr><th width="231.5">Manette RetroBat</th><th>PC Engine</th></tr></thead><tbody><tr><td>EST / SUD</td><td>I / II</td></tr><tr><td>START</td><td>RUN</td></tr><tr><td>SELECT</td><td>SELECT</td></tr><tr><td>Croix directionnelle</td><td>Croix directionnelle</td></tr><tr><td>L2</td><td>Turbo II marche / arrêt (core geargrafx)</td></tr><tr><td>R2</td><td>Turbo I marche / arrêt (core geargrafx)</td></tr></tbody></table>
 
 Avec le core geargrafx, **CONTRÔLES > TYPE DE CONTRÔLEUR** choisit la manette : MANETTE PC ENGINE (par défaut), AVENUE PAD 3 ou AVENUE PAD 6. **CONTRÔLES > UTILISER LE TURBO-TAP** branche le multitap.
 

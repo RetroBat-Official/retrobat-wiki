@@ -32,9 +32,9 @@ Aucun BIOS n'est nécessaire. Il faut les fichiers de votre jeu, par exemple dan
 
 Un jeu se lance avec un fichier texte `.eduke32` placé dans `roms\eduke32`. Il indique, une ligne par paramètre, les fichiers à charger. Un chemin qui commence par `/` ou `\` part du dossier du fichier `.eduke32`.
 
-<table><thead><tr><th width="104.5">Paramètre</th><th>Rôle</th><th>Équivalent</th></tr></thead><tbody><tr><td><code>FILE</code></td><td>Fichier principal du jeu (<code>.grp</code>, <code>.zip</code>)</td><td><code>-gamegrp</code></td></tr><tr><td><code>FILE+</code></td><td>Fichier ajouté (extension, mod)</td><td><code>-g</code></td></tr><tr><td><code>CON</code></td><td>Script principal</td><td><code>-x</code></td></tr><tr><td><code>CON+</code></td><td>Script ajouté</td><td><code>-mx</code></td></tr><tr><td><code>DEF</code></td><td>Fichier de définitions principal</td><td><code>-h</code></td></tr><tr><td><code>DEF+</code></td><td>Fichier de définitions ajouté</td><td><code>-mh</code></td></tr><tr><td><code>DIR</code></td><td>Dossier de recherche</td><td><code>-j</code></td></tr><tr><td><code>MAP</code></td><td>Carte à lancer</td><td><code>-map</code></td></tr></tbody></table>
+<table><thead><tr><th width="104.5">Paramètre</th><th width="429.75">Rôle</th><th>Équivalent</th></tr></thead><tbody><tr><td><code>FILE</code></td><td>Fichier principal du jeu (<code>.grp</code>, <code>.zip</code>)</td><td><code>-gamegrp</code></td></tr><tr><td><code>FILE+</code></td><td>Fichier ajouté (extension, mod)</td><td><code>-g</code></td></tr><tr><td><code>CON</code></td><td>Script principal</td><td><code>-x</code></td></tr><tr><td><code>CON+</code></td><td>Script ajouté</td><td><code>-mx</code></td></tr><tr><td><code>DEF</code></td><td>Fichier de définitions principal</td><td><code>-h</code></td></tr><tr><td><code>DEF+</code></td><td>Fichier de définitions ajouté</td><td><code>-mh</code></td></tr><tr><td><code>DIR</code></td><td>Dossier de recherche</td><td><code>-j</code></td></tr><tr><td><code>MAP</code></td><td>Carte à lancer</td><td><code>-map</code></td></tr><tr><td><code>ADDON</code></td><td>Extension officielle à lancer : 1 = Duke It Out in D.C., 2 = Duke: Nuclear Winter, 3 = Duke Caribbean: Life's a Beach</td><td><code>-addon</code></td></tr></tbody></table>
 
-`FILE`, `CON`, `DEF` et `MAP` ne sont lus qu'une fois ; `FILE+`, `CON+`, `DEF+` et `DIR` peuvent être répétés.
+`FILE`, `CON`, `DEF`, `MAP` et `ADDON` ne sont lus qu'une fois ; `FILE+`, `CON+`, `DEF+` et `DIR` peuvent être répétés.
 
 ## Contrôles
 
@@ -76,20 +76,23 @@ roms\eduke32\
 └── Duke It Out in D.C..eduke32
 ```
 
-**Duke Nukem 3D**
+##### **Duke Nukem 3D**
 
 ```
 FILE = /duke/DUKE3D.GRP
 ```
 
-**Duke It Out in D.C.** (de même avec `VACATION.GRP` ou `NWINTER.GRP`)
+##### **Duke It Out in D.C.** (de même avec `NWINTER.GRP` et `ADDON = 2`, ou `VACATION.GRP` et `ADDON = 3`)
 
 ```
 FILE = /duke/DUKE3D.GRP
 FILE+ = /duke/DUKEDC.GRP
+ADDON = 1
 ```
 
-**Duke Nukem's Penthouse Paradise**
+Les extensions officielles demandent le `DUKE3D.GRP` de l'**Atomic Edition** (version 1.5).
+
+##### **Duke Nukem's Penthouse Paradise**
 
 ```
 FILE = /duke/DUKE3D.GRP
@@ -115,4 +118,4 @@ Les textures HD et les modèles 3D demandent un rendu OpenGL : **VIDÉO > MOTEUR
 
 ## Problèmes connus
 
-<table><thead><tr><th width="319">Problème</th><th>Solution</th></tr></thead><tbody><tr><td>Le jeu ne démarre pas ou ouvre l'écran de choix du jeu</td><td>Vérifiez les chemins du fichier <code>.eduke32</code> (ils partent du dossier du fichier).</td></tr><tr><td>Les packs HD ne s'affichent pas</td><td>Activez <strong>CHARGEMENT AUTO DU CONTENU</strong> et passez le rendu en POLYMOST ou POLYMER.</td></tr><tr><td>Le cadre décoratif n'apparaît pas</td><td>Il ne s'affiche qu'en plein écran fenêtré, sans résolution forcée.</td></tr></tbody></table>
+<table><thead><tr><th width="319">Problème</th><th>Solution</th></tr></thead><tbody><tr><td>Le jeu ne démarre pas ou ouvre l'écran de choix du jeu</td><td>Vérifiez les chemins du fichier <code>.eduke32</code> (ils partent du dossier du fichier).</td></tr><tr><td>Les packs HD ne s'affichent pas</td><td>Activez <strong>CHARGEMENT AUTO DU CONTENU</strong> et passez le rendu en POLYMOST ou POLYMER.</td></tr><tr><td>Le cadre décoratif n'apparaît pas</td><td>Il ne s'affiche qu'en plein écran fenêtré, sans résolution forcée.</td></tr><tr><td>Une extension officielle démarre sur la campagne de Duke Nukem 3D</td><td>Ajoutez la ligne <code>ADDON</code> dans le fichier <code>.eduke32</code>, et vérifiez que <code>DUKE3D.GRP</code> vient de l'Atomic Edition (1.5).</td></tr></tbody></table>

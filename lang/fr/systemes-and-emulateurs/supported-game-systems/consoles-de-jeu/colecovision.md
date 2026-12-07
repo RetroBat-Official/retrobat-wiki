@@ -49,23 +49,27 @@ C'est le même fichier sous trois noms. blueMSX utilise le BIOS de ses machines 
 
 RetroBat configure automatiquement les manettes pour tous les émulateurs, pour deux joueurs. Les touches du pavé numérique sont réparties sur la manette.
 
-| Manette RetroBat                     | gearcoleco            | jollycv                                           |
-| ------------------------------------ | --------------------- | ------------------------------------------------- |
-| Croix directionnelle                 | Joystick              | Joystick                                          |
-| SUD                                  | Bouton gauche (jaune) | Bouton gauche (jaune) ; avec L2 : 1 ; avec R2 : 5 |
-| EST                                  | Bouton droit (rouge)  | Bouton droit (orange) ; avec L2 : 2 ; avec R2 : 6 |
-| OUEST                                | 1                     | Violet ; avec L2 : 3 ; avec R2 : 7                |
-| NORD                                 | 2                     | Bleu ; avec L2 : 4 ; avec R2 : 8                  |
-| L1                                   | 3                     | Spinner -                                         |
-| R1                                   | 4                     | Spinner +                                         |
-| L2                                   | 5                     | Touche de combinaison 1                           |
-| R2                                   | 6                     | Touche de combinaison 2                           |
-| L3                                   | 7                     | —                                                 |
-| R3                                   | 8                     | —                                                 |
-| Stick gauche (horizontal / vertical) | 0 / 9                 | —                                                 |
-| Stick droit (horizontal / vertical)  | Bleu / Violet         | —                                                 |
-| START                                | \*                    | #                                                 |
-| SELECT                               | #                     | \* ; avec L2 : 9 ; avec R2 : 0                    |
+| Manette RetroBat                     | gearcoleco            | jollycv                                           | ares, BizHawk, Mesen |
+| ------------------------------------ | --------------------- | ------------------------------------------------- | -------------------- |
+| Croix directionnelle                 | Joystick              | Joystick                                          | Joystick             |
+| SUD                                  | Bouton gauche (jaune) | Bouton gauche (jaune) ; avec L2 : 1 ; avec R2 : 5 | Bouton gauche        |
+| EST                                  | Bouton droit (rouge)  | Bouton droit (orange) ; avec L2 : 2 ; avec R2 : 6 | Bouton droit         |
+| OUEST                                | 1                     | Violet ; avec L2 : 3 ; avec R2 : 7                | 1                    |
+| NORD                                 | 2                     | Bleu ; avec L2 : 4 ; avec R2 : 8                  | 2                    |
+| L1                                   | 3                     | Spinner -                                         | 3                    |
+| R1                                   | 4                     | Spinner +                                         | 5                    |
+| L2                                   | 5                     | Touche de combinaison 1                           | 4                    |
+| R2                                   | 6                     | Touche de combinaison 2                           | 6                    |
+| L3                                   | 7                     | —                                                 | 7                    |
+| R3                                   | 8                     | —                                                 | 8                    |
+| Stick gauche (horizontal / vertical) | 0 / 9                 | —                                                 | —                    |
+| Stick droit (horizontal / vertical)  | Bleu / Violet         | —                                                 | 0 / 9                |
+| START                                | \*                    | #                                                 | #                    |
+| SELECT                               | #                     | \* ; avec L2 : 9 ; avec R2 : 0                    | \*                   |
+
+Avec gearcoleco, le stick gauche ne sert pas de joystick : activez **ANALOGIQUE VERS DPAD** pour jouer au stick.
+
+Avec BizHawk, 9 et 0 ne sont au stick droit qu'avec une manette XInput : avec les autres manettes, utilisez le clavier.
 
 Les boutons violet et bleu servent au Super Action Controller (Super Action Baseball, Football…).
 

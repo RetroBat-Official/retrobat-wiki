@@ -67,14 +67,14 @@ RetroBat configure automatiquement les manettes pour les quatre émulateurs, jus
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/image (607).png" alt="" width="225"><figcaption></figcaption></figure></div>
 
-* **Flycast** : **CONTRÔLES > TYPE DE CONTRÔLEUR JOUEUR 1** (à 4) choisit le périphérique (manette, pistolet, clavier, souris, arcade stick, maracas de Samba de Amigo, canne à pêche, manette de course…), et **EXTENSION MANETTE 1** (à 4) ce qui est branché dans la manette (VMU, Puru Puru, microphone).
+* **Flycast** : **CONTRÔLES > TYPE DE CONTRÔLEUR JOUEUR 1** (à 4) choisit le périphérique (manette, pistolet, clavier, souris, arcade stick, maracas de Samba de Amigo, canne à pêche, manette de course…), et **EXTENSION MANETTE 1** (à 4) ce qui est branché dans la manette (VMU, Puru Puru, microphone). Les boutons C, Z et D (arcade stick, manettes spéciales) sont placés sur R1, L1 et R3 (C et Z sur R2 et L2 avec **UTILISER R1 ET L1**), et la deuxième croix sur le stick droit.
 * **Core flycast** : **CONTRÔLES > TYPE DE CONTRÔLEUR** choisit le périphérique pour tous les joueurs. Chaque manette a un VMU et un Puru Puru Pack.
 * **Demul** : **EXTENSION MANETTE 1** (à 4) ajoute un Puru Puru Pack ou un microphone.
 * **Redream** : **CONTRÔLES > UTILISER LA CONFIGURATION AUTOMATIQUE DE L'ÉMULATEUR** laisse Redream configurer les manettes lui-même.
 
 ### Pistolets
 
-Les jeux au pistolet (The House of the Dead 2, Confidential Mission…) fonctionnent avec le core flycast (jusqu'à 4 pistolets), Flycast (2 pistolets, 4 avec DemulShooter) et Demul (1 pistolet, 2 avec DemulShooter). Pour les options et les boutons, voir la page [**Contrôle des pistolets**](../../../../controleurs/pistolets_controles.md).
+Les jeux au pistolet (The House of the Dead 2, Confidential Mission…) fonctionnent avec le core flycast (jusqu'à 4 pistolets), Flycast (2 pistolets, gérés par Flycast lui-même) et Demul (1 pistolet). Pour les options et les boutons, voir la page [**Contrôle des pistolets**](../../../../controleurs/pistolets_controles.md).
 
 ### Volants
 

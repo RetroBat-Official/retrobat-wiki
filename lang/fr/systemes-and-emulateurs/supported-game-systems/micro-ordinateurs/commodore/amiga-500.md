@@ -63,14 +63,16 @@ Par défaut, RetroBat émule un **Amiga 500 avec le Kickstart 1.3**, qui fait to
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/image (487).png" alt=""><figcaption></figcaption></figure></div>
 
-| Émulateur   | Option       | Modèles                                                      |
-| ----------- | ------------ | ------------------------------------------------------------ |
-| lr-puae     | MODÈLE       | A500, A500+, A600…                                           |
-| lr-amiberry | MODÈLE       | A500, A500+, A600…                                           |
-| Amiberry    | MODÈLE       | A500 (KS 1.3), A500 (KS 1.2), A500+ (KS 2.04), A600 (KS 3.1) |
-| WinUAE      | MODÈLE ÉMULÉ | Amiga 500, Amiga 500+                                        |
+<table><thead><tr><th width="140.75">Émulateur</th><th width="185.5">Option</th><th>Modèles</th></tr></thead><tbody><tr><td>lr-puae</td><td>MODÈLE</td><td>A500, A500+, A600…</td></tr><tr><td>lr-amiberry</td><td>MODÈLE</td><td>A500, A500+, A600…</td></tr><tr><td>Amiberry</td><td>MODÈLE</td><td>A500 (KS 1.3), A500 (KS 1.2), A500+ (KS 2.04), A600 (KS 3.1)</td></tr><tr><td>WinUAE</td><td>MODÈLE ÉMULÉ</td><td>Amiga 500, Amiga 500+</td></tr></tbody></table>
 
 Chaque modèle a besoin de son propre Kickstart (voir le tableau ci-dessus).
+
+Avec lr-puae, quand **MODÈLE** est en automatique, le modèle dépend du type de jeu :
+
+* **ÉMULATION > MODÈLE AUTOMATIQUE (DISQUETTE)** : jeux sur disquette, A500 par défaut.
+* **ÉMULATION > MODÈLE AUTOMATIQUE (DISQUE DUR)** : jeux WHDLoad (.lha) et .hdf, A1200 par défaut. Il demande le Kickstart 3.1 de l'A1200 (`kick40068.A1200`).
+
+Les réglages de modèle faits dans le menu RetroArch sont remplacés à chaque lancement : utilisez ces options.
 
 ## Quel format pour les jeux ?
 

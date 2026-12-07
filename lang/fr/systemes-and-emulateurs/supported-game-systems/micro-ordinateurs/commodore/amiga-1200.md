@@ -53,12 +53,14 @@ Par défaut, RetroBat émule un **Amiga 1200 avec le Kickstart 3.1**. Les option
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/image (486).png" alt=""><figcaption></figcaption></figure></div>
 
-| Émulateur   | Option                                      | Choix                                                             |
-| ----------- | ------------------------------------------- | ----------------------------------------------------------------- |
-| lr-puae     | MODÈLE                                      | A1200 (2M Chip), A1200 (2M Chip + 8M Fast)                        |
-| lr-amiberry | MODÈLE                                      | A1200 d'origine (2M Chip), A1200 (2M Chip + 8M Fast)              |
-| Amiberry    | MODÈLE / CPU / FAST RAM / Z3 FAST RAM       | A1200 avec ou sans Fast RAM, 68020 à 68040, Fast RAM jusqu'à 8 Mo |
-| WinUAE      | FAST RAM / ACTIVER LE JIT / UTILISER LE FPU | Fast RAM (activée par défaut), JIT et FPU pour les jeux 3D        |
+<table><thead><tr><th width="154.5">Émulateur</th><th width="284.75">Option</th><th>Choix</th></tr></thead><tbody><tr><td>lr-puae</td><td>MODÈLE</td><td>A1200 (2M Chip), A1200 (2M Chip + 8M Fast)</td></tr><tr><td>lr-amiberry</td><td>MODÈLE</td><td>A1200 d'origine (2M Chip), A1200 (2M Chip + 8M Fast)</td></tr><tr><td>Amiberry</td><td>MODÈLE / CPU / FAST RAM / Z3 FAST RAM</td><td>A1200 avec ou sans Fast RAM, 68020 à 68040, Fast RAM jusqu'à 8 Mo</td></tr><tr><td>WinUAE</td><td>FAST RAM / ACTIVER LE JIT / UTILISER LE FPU</td><td>Fast RAM (activée par défaut), JIT et FPU pour les jeux 3D</td></tr></tbody></table>
+
+Avec lr-puae, quand **MODÈLE** est en automatique, le modèle dépend du type de jeu :
+
+* **ÉMULATION > MODÈLE AUTOMATIQUE (DISQUETTE)** : jeux sur disquette, A1200 sans Fast RAM par défaut.
+* **ÉMULATION > MODÈLE AUTOMATIQUE (DISQUE DUR)** : jeux WHDLoad (.lha) et .hdf, A1200 avec 8 Mo de Fast RAM par défaut.
+
+Les réglages de modèle faits dans le menu RetroArch sont remplacés à chaque lancement : utilisez ces options.
 
 ## Quel format pour les jeux ?
 

@@ -4,7 +4,7 @@ description: Nintendo
 
 # Wii
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/image (514).png" alt="" width="425"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (514).png" alt="" width="284"><figcaption></figcaption></figure></div>
 
 ## Présentation
 
@@ -111,7 +111,7 @@ Mode **CLASSIC CONTROLLER** :
 
 Au lieu de régler l'option jeu par jeu, vous pouvez ajouter un code dans le nom du fichier du jeu, juste avant l'extension. Par exemple, `Super Mario Galaxy.ni.rvz` lance le jeu en mode WIIMOTE : NUNCHUK/CURSEUR.
 
-<table><thead><tr><th width="301.5">Code</th><th>Mode</th></tr></thead><tbody><tr><td><code>.side.</code></td><td>Wiimote horizontale</td></tr><tr><td><code>.cc.</code></td><td>Manette classique</td></tr><tr><td><code>.is.</code> <code>.it.</code> <code>.in.</code></td><td>Curseur sur le stick gauche, puis balancement, inclinaison ou Nunchuk sur le stick droit</td></tr><tr><td><code>.si.</code> <code>.ti.</code> <code>.ni.</code></td><td>Balancement, inclinaison ou Nunchuk sur le stick gauche, curseur sur le stick droit</td></tr><tr><td><code>.st.</code> <code>.ts.</code> <code>.sn.</code> <code>.ns.</code> <code>.tn.</code> <code>.nt.</code></td><td>Autres combinaisons (s = balancement, t = inclinaison, n = Nunchuk)</td></tr><tr><td><code>.guitar.</code> <code>.drumsrb.</code> <code>.drumsgh.</code> <code>.tatacon.</code> <code>.udraw.</code> <code>.ds.</code> <code>.tt.</code></td><td>Guitare, batterie Rock Band, batterie Guitar Hero, tambour Taiko, uDraw, tablette Drawsome, platine DJ</td></tr></tbody></table>
+<table><thead><tr><th width="301.5">Code</th><th>Mode</th></tr></thead><tbody><tr><td><code>.side.</code></td><td>Wiimote horizontale</td></tr><tr><td><code>.cc.</code> <code>.ccp.</code></td><td>Manette classique</td></tr><tr><td><code>.is.</code> <code>.it.</code> <code>.in.</code></td><td>Curseur sur le stick gauche, puis balancement, inclinaison ou Nunchuk sur le stick droit</td></tr><tr><td><code>.si.</code> <code>.ti.</code> <code>.ni.</code></td><td>Balancement, inclinaison ou Nunchuk sur le stick gauche, curseur sur le stick droit</td></tr><tr><td><code>.st.</code> <code>.ts.</code> <code>.sn.</code> <code>.ns.</code> <code>.tn.</code> <code>.nt.</code></td><td>Autres combinaisons (s = balancement, t = inclinaison, n = Nunchuk)</td></tr><tr><td><code>.guitar.</code> <code>.drumsrb.</code> <code>.drumsgh.</code> <code>.tatacon.</code> <code>.udraw.</code> <code>.ds.</code> <code>.tt.</code></td><td>Guitare, batterie Rock Band, batterie Guitar Hero, tambour Taiko, uDraw, tablette Drawsome, platine DJ</td></tr></tbody></table>
 
 ### Autres réglages de la Wiimote émulée
 

@@ -50,20 +50,20 @@ RetroBat configure automatiquement les manettes. La console a deux croix, **X** 
 
 Jeux à l'horizontale (la plupart des jeux) :
 
-| Manette RetroBat     | cores libretro                    | mednafen            | ares     | bizhawk  |
-| -------------------- | --------------------------------- | ------------------- | -------- | -------- |
-| Croix directionnelle | Croix X                           | Croix X             | Croix X  | Croix X  |
-| Stick gauche         | —                                 | Croix Y             | —        | —        |
-| EST                  | A                                 | A                   | A        | A        |
-| SUD                  | B                                 | B                   | B        | B        |
-| NORD                 | —                                 | A (tir automatique) | —        | —        |
-| OUEST                | —                                 | B (tir automatique) | —        | —        |
-| START                | Start                             | Start               | Start    | Start    |
-| SELECT               | Rotation de l'écran (mode manuel) | —                   | —        | —        |
-| L1                   | Y gauche                          | —                   | Y haut   | Y gauche |
-| R1                   | Y droite                          | —                   | Y bas    | Y droite |
-| L2                   | Y bas                             | —                   | Y droite | Y bas    |
-| R2                   | Y haut                            | —                   | Y gauche | Y haut   |
+| Manette RetroBat     | cores libretro                    | mednafen            | ares, bizhawk |
+| -------------------- | --------------------------------- | ------------------- | ------------- |
+| Croix directionnelle | Croix X                           | Croix X             | Croix X       |
+| Stick gauche         | —                                 | Croix Y             | —             |
+| EST                  | A                                 | A                   | A             |
+| SUD                  | B                                 | B                   | B             |
+| NORD                 | —                                 | A (tir automatique) | —             |
+| OUEST                | —                                 | B (tir automatique) | —             |
+| START                | Start                             | Start               | Start         |
+| SELECT               | Rotation de l'écran (mode manuel) | —                   | —             |
+| L1                   | Y gauche                          | —                   | Y gauche      |
+| R1                   | Y droite                          | —                   | Y droite      |
+| L2                   | Y bas                             | —                   | Y bas         |
+| R2                   | Y haut                            | —                   | Y haut        |
 
 Jeux à la verticale (console tournée d'un quart de tour) : la croix Y sert de croix, la croix X de boutons.
 

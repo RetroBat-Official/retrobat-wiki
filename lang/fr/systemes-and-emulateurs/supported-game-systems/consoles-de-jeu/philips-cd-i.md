@@ -64,8 +64,8 @@ La manette CD-i a une croix (ou un pavé) qui déplace un curseur et deux bouton
 | Manette RetroBat    | same\_cdi | zcdi          | OpenCDi  |
 | ------------------- | --------- | ------------- | -------- |
 | Croix, stick gauche | Curseur   | Curseur       | Curseur  |
-| SUD                 | Bouton 1  | Bouton 1      | Bouton 1 |
-| EST                 | Bouton 2  | Bouton 2      | Bouton 2 |
+| SUD                 | Bouton 2  | Bouton 2      | Bouton 2 |
+| EST                 | Bouton 1  | Bouton 1      | Bouton 1 |
 | NORD                | —         | Bouton 1      | —        |
 | OUEST               | —         | Boutons 1 + 2 | Bouton 2 |
 | START               | —         | —             | Bouton 1 |

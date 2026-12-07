@@ -4,95 +4,66 @@ description: Magnavox / Philips
 
 # Videopac (Odyssey²)
 
-<div align="left"><figure><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/52ff37c9e265587d006945a2ba695b5a962b3a3d/art/logos/odyssey2.svg" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (885).png" alt="" width="425"><figcaption></figcaption></figure></div>
 
-Console de jeu - Durée de vie: 1978 - 1984
+## Présentation
+
+L'**Odyssey²** (Magnavox, 1978), vendue en Europe sous le nom de **Videopac G7000** (Philips), est l'une des premières consoles à cartouches. Elle se distingue par son **clavier intégré**, utilisé par les jeux éducatifs et pour choisir le mode de jeu. Elle est suivie en 1983 du **Videopac+ G7400**, aux graphismes améliorés.
+
+Parmi ses jeux marquants : K.C. Munchkin!, Quest for the Rings, Pick Axe Pete!, Killer Bees! ou Attack of the Timelord!
 
 {% embed url="https://fr.wikipedia.org/wiki/Videopac" %}
 
-## Information
+## En bref
 
-<table data-header-hidden><thead><tr><th width="224"></th><th></th></tr></thead><tbody><tr><td><strong>Émulateurs</strong></td><td><ul><li>Libretro: o2em</li><li>Libretro: mame</li><li>Mame64</li><li>bizhawk</li></ul></td></tr><tr><td><strong>Dossier des jeux</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> odyssey2</td></tr><tr><td><strong>Extensions</strong></td><td>.bin .zip .7z</td></tr><tr><td><strong>Modèles émulés</strong></td><td>videopac, videopacp, videopacf, odyssey2, odyssey3, jopac</td></tr><tr><td><strong>Softlists disponibles</strong></td><td>videopac</td></tr><tr><td><strong>Types de média</strong></td><td>Cartouche</td></tr></tbody></table>
+<table><thead><tr><th width="272.75"></th><th></th></tr></thead><tbody><tr><td><strong>Dossier des jeux</strong></td><td><code>roms\odyssey2</code></td></tr><tr><td><strong>Extensions</strong></td><td>.bin .zip .7z</td></tr><tr><td><strong>Émulateur par défaut</strong></td><td>libretro: o2em</td></tr><tr><td><strong>BIOS</strong></td><td><code>o2rom.bin</code> (o2em), romsets MAME (MAME)</td></tr><tr><td><strong>Configuration des manettes</strong></td><td>Automatique (o2em, BizHawk)</td></tr><tr><td><strong>Sauvegardes instantanées</strong></td><td>libretro: o2em, libretro: mame, BizHawk ; MAME par raccourcis</td></tr><tr><td><strong>RetroAchievements</strong></td><td>libretro: o2em, BizHawk</td></tr><tr><td><strong>Jeu en réseau</strong></td><td>libretro: mame</td></tr></tbody></table>
 
-## Fonctionnalités
+## Quel émulateur choisir ?
 
-<table><thead><tr><th width="256">Succès Rétro</th><th width="243">Parties en Réseau</th><th>Auto configuration des contrôles</th></tr></thead><tbody><tr><td><p>lr-o2em : OUI</p><p>lr-mame: NON<br>MAME64: NON<br>BizHawk : OUI</p></td><td>lr-o2em : NON<br>lr-mame: NON<br>MAME64: NON<br>BizHawk : NON</td><td>lr-o2em : OUI<br>lr-mame: NON<br>MAME64: NON<br>BizHawk : OUI</td></tr></tbody></table>
+<table><thead><tr><th width="170.25">Émulateur</th><th>Pour qui ?</th><th>Points forts</th><th>Limites</th></tr></thead><tbody><tr><td><strong>libretro: o2em</strong> (défaut)</td><td>Tout le monde</td><td>Simple, clavier virtuel, touches 0 à 6 sur la manette, RetroAchievements.</td><td>—</td></tr><tr><td><strong>libretro: mame</strong></td><td>Utilisateurs de MAME</td><td>Tous les modèles (Videopac+, Jopac, Odyssey 3), cartouche vocale, jeu en réseau.</td><td>BIOS MAME. Touches de la console au clavier.</td></tr><tr><td><strong>mame64</strong> (MAME)</td><td>Utilisateurs de MAME</td><td>Mêmes modèles que le core mame, avec MAME autonome.</td><td>Sauvegardes instantanées par raccourcis.</td></tr><tr><td><strong>bizhawk: O2Hawk</strong></td><td>Utilisateurs de BizHawk</td><td>RetroAchievements, sauvegardes instantanées dans le menu de RetroBat, mode G7400.</td><td>—</td></tr></tbody></table>
 
-## Bios
+**En cas de doute, gardez libretro: o2em.**
 
-<table><thead><tr><th width="224">Fichier BIOS</th><th width="169">Dossier</th><th>md5</th></tr></thead><tbody><tr><td>o2rom.bin</td><td><code>\bios</code></td><td>562d5ebf9e030a40d6fabfc2f33139fd</td></tr><tr><td>c52.bin</td><td><code>\bios</code></td><td>f1071cdb0b6b10dde94d3bc8a6146387</td></tr><tr><td>g7400.bin</td><td><code>\bios</code></td><td>c500ff71236068e0dc0d0603d265ae76</td></tr><tr><td>jopac.bin</td><td><code>\bios</code></td><td>279008e4a0db2dc5f1c048853b033828</td></tr><tr><td>ef9340_1.zip</td><td><code>\bios</code></td><td>Pour MAME</td></tr><tr><td>i8244.zip</td><td><code>\bios</code></td><td>Pour MAME</td></tr><tr><td>i8245.zip</td><td><code>\bios</code></td><td>Pour MAME</td></tr><tr><td>jopac.zip</td><td><code>\bios</code></td><td>Pour MAME</td></tr><tr><td>odyssey2.zip</td><td><code>\bios</code></td><td>Pour MAME</td></tr><tr><td>odyssey3.zip</td><td><code>\bios</code></td><td>Pour MAME</td></tr><tr><td>videopac.zip</td><td><code>\bios</code></td><td>Pour MAME</td></tr><tr><td>videopacf.zip</td><td><code>\bios</code></td><td>Pour MAME</td></tr><tr><td>videopacp.zip</td><td><code>\bios</code></td><td>Pour MAME</td></tr><tr><td>voice.zip</td><td><code>\bios</code></td><td>Pour MAME</td></tr></tbody></table>
+## BIOS
 
-```
-```
+<table><thead><tr><th width="117.75">Fichier</th><th width="79.25">Dossier</th><th width="335">MD5</th><th>Utilisé par</th></tr></thead><tbody><tr><td><code>o2rom.bin</code></td><td><code>bios</code></td><td>562d5ebf9e030a40d6fabfc2f33139fd</td><td>o2em, BizHawk : Odyssey² / Videopac G7000 (obligatoire)</td></tr><tr><td><code>c52.bin</code></td><td><code>bios</code></td><td>f1071cdb0b6b10dde94d3bc8a6146387</td><td>o2em : Videopac C52 (France)</td></tr><tr><td><code>g7400.bin</code></td><td><code>bios</code></td><td>c500ff71236068e0dc0d0603d265ae76</td><td>o2em, BizHawk : Videopac+ G7400</td></tr><tr><td><code>jopac.bin</code></td><td><code>bios</code></td><td>279008e4a0db2dc5f1c048853b033828</td><td>o2em : Jopac JO7400 (France)</td></tr></tbody></table>
 
-<details>
+Avec MAME, placez dans `bios` le romset du modèle émulé (`videopac.zip` par défaut, `videopacp.zip`, `videopacf.zip`, `odyssey2.zip`, `odyssey3.zip`, `jopac.zip`) et ses dépendances (`i8244.zip`, `i8245.zip`, `ef9340_1.zip`), ainsi que `voice.zip` pour la cartouche vocale.
 
-<summary>Contenu du fichier bios zippé</summary>
+## Quel format de jeu ?
 
-```
-ef9340_1.zip
-- charset_ef9340_1.rom
-
-i8244.zip
-- charset_i8244.bin
-
-i8245.zip
-- charset_i8244.bin
-
-jopac.zip
-- charset_ef9340_1.rom
-- charset_i8244.bin
-- jopac.bin
-
-odyssey2.zip
-- charset_i8244.bin
-- o2bios.rom
-
-odyssey3.zip
-- charset_ef9340_1.rom
-- charset_i8244.bin
-- odyssey3.bin
-
-videopac.zip
-- charset_i8244.bin
-- o2bios.rom
-
-videopacf.zip
-- charset_i8244.bin
-- c52.rom
-
-videopacp.zip
-- charset_i8244.bin
-- charset_ef9340_1.rom
-- g7400.bin
-
-voice.zip
-- sp0256b-019.bin
-- spr128-003.bin
-```
-
-</details>
+<table><thead><tr><th width="176.5">Format</th><th>Description</th></tr></thead><tbody><tr><td><strong>.bin</strong></td><td>Image de la cartouche.</td></tr><tr><td><strong>.zip</strong>, <strong>.7z</strong></td><td>Cartouche compressée, ou romset MAME (liste logicielle <code>videopac</code>).</td></tr></tbody></table>
 
 ## Contrôles
 
-Le clavier est mappé avec le clavier, voici la correspondance pour les manettes:
+RetroBat configure automatiquement les manettes pour o2em et BizHawk. Beaucoup de jeux demandent une touche du clavier au démarrage (choix du jeu ou du nombre de joueurs) : avec o2em, les touches 0 à 6 sont sur la manette, les autres sur le clavier virtuel.
 
-| Retrobat                                              | Videopac |
-| ----------------------------------------------------- | -------- |
-| START                                                 |          |
-| SELECT                                                |          |
-| D-PAD                                                 | D-PAD    |
-| Stick analogique gauche                               |          |
-| Stick analogique droit                                |          |
-| ![](<../../../.gitbook/assets/image (33).png>)        |          |
-| ![](<../../../.gitbook/assets/image (20) (1).png>)    | Button   |
-| ![](<../../../.gitbook/assets/image (7) (1) (1).png>) |          |
-| ![](<../../../.gitbook/assets/image (35).png>)        |          |
-| L1                                                    |          |
-| R1                                                    |          |
+| Manette RetroBat     | libretro: o2em  | BizHawk  |
+| -------------------- | --------------- | -------- |
+| Croix directionnelle | Joystick        | Joystick |
+| SUD                  | Action          | Action   |
+| NORD                 | 0               | —        |
+| L1 / R1              | 1 / 2           | —        |
+| L2 / R2              | 3 / 4           | —        |
+| L3 / R3              | 5 / 6           | —        |
+| SELECT               | Clavier virtuel | —        |
 
-<div align="left"><figure><img src="../../../.gitbook/assets/1eW9xUn.png" alt=""><figcaption></figcaption></figure></div>
+Le clavier du PC sert de clavier de la console avec tous les émulateurs. Avec BizHawk et MAME, les touches de la console ne sont pas sur la manette : utilisez le clavier ou un profil [**PadToKey**](../../../controleurs/pad2key.md).
 
-## Information spécifique au système
+### Raccourcis
 
-Aucune information spécifique.
+Les cores libretro utilisent les raccourcis standards de RetroArch. MAME et BizHawk utilisent les raccourcis communs de RetroBat. Voir la page [**Raccourcis**](../../../navigation/hotkeys.md).
+
+## Dossiers
+
+<table><thead><tr><th width="339">Contenu</th><th>Dossier</th></tr></thead><tbody><tr><td>Jeux</td><td><code>roms\odyssey2</code></td></tr><tr><td>BIOS</td><td><code>bios</code></td></tr><tr><td>Cores libretro : sauvegardes instantanées</td><td><code>saves\odyssey2\libretro.&#x3C;core></code> (ex. <code>saves\odyssey2\libretro.o2em</code>)</td></tr><tr><td>BizHawk : sauvegardes instantanées</td><td><code>saves\odyssey2\bizhawk\sstates\O2Hawk</code></td></tr><tr><td>MAME : sauvegardes instantanées</td><td><code>saves\mame\states</code></td></tr></tbody></table>
+
+## Guides
+
+### Autres options utiles
+
+<table><thead><tr><th width="109.5">Émulateur</th><th>Option</th><th>Effet</th></tr></thead><tbody><tr><td>o2em</td><td><strong>ÉMULATION > FORCER LE TYPE DE CONSOLE</strong></td><td>Odyssey² (par défaut), Videopac C52, Videopac+ G7400 ou Jopac. Demande le BIOS correspondant.</td></tr><tr><td>o2em</td><td><strong>CONTRÔLES > INVERSER LES MANETTES DE JEU</strong></td><td>Pour les jeux qui lisent la manette du port 2.</td></tr><tr><td>o2em</td><td><strong>RENDU VISUEL > EFFET DE RÉMANENCE CRT</strong></td><td>Nécessaire à certains effets visuels (clignotements).</td></tr><tr><td>BizHawk</td><td><strong>ÉMULATION > ÉMULER LA G7400</strong></td><td>Lance la console en Videopac+ G7400.</td></tr><tr><td>MAME</td><td><strong>ÉMULATION > MODÈLE DE MACHINE ÉMULÉE</strong></td><td>Choix du modèle (Videopac G7000 par défaut).</td></tr><tr><td>MAME</td><td><strong>ÉMULATION > UTILISER LA CARTOUCHE VOCALE</strong></td><td>Cartouche The Voice, pour les jeux parlants (demande <code>voice.zip</code>).</td></tr></tbody></table>
+
+## Problèmes connus
+
+<table><thead><tr><th width="306.5">Problème</th><th>Solution</th></tr></thead><tbody><tr><td>Le jeu ne démarre pas, écran noir</td><td><code>o2rom.bin</code> manque dans <code>bios</code> (o2em, BizHawk), ou le romset MAME du modèle manque (MAME).</td></tr><tr><td>Le jeu reste sur un écran « SELECT GAME »</td><td>Appuyez sur une touche du clavier (1, 2…) : L1 / R1 avec o2em, ou le clavier.</td></tr><tr><td>Le joystick ne répond pas</td><td>Le jeu lit la manette du port 2 : activez <strong>INVERSER LES MANETTES DE JEU</strong> (o2em).</td></tr><tr><td>Un jeu Videopac+ s'affiche mal</td><td>Choisissez Videopac+ G7400 (<strong>FORCER LE TYPE DE CONSOLE</strong>, <strong>ÉMULER LA G7400</strong> ou <strong>MODÈLE DE MACHINE ÉMULÉE</strong>).</td></tr></tbody></table>

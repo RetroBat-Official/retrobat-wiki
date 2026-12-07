@@ -59,7 +59,11 @@ Par défaut, RetroBat émule un **Amiga 4000/040 avec le Kickstart 3.1**, 2 Mo d
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/image (485).png" alt=""><figcaption></figcaption></figure></div>
 
-<table><thead><tr><th width="180.75">Émulateur</th><th width="284.25">Option</th><th>Choix</th></tr></thead><tbody><tr><td>lr-puae</td><td>MODÈLE</td><td>A4000/030, A4000/040</td></tr><tr><td>lr-amiberry</td><td>MODÈLE</td><td>A4000/030, A4000/040</td></tr><tr><td>Amiberry</td><td>MODÈLE / CPU / FAST RAM Z3</td><td>A4000/040 ou /030, 68030 à 68060, mémoire Zorro III jusqu'à 64 Mo</td></tr><tr><td>WinUAE</td><td>CPU / ACTIVER LE JIT / UTILISER LE FPU</td><td>68040 ou 68030, JIT et FPU</td></tr></tbody></table>
+<table><thead><tr><th width="130.75">Émulateur</th><th width="284.25">Option</th><th>Choix</th></tr></thead><tbody><tr><td>lr-puae</td><td>MODÈLE</td><td>A4000/030, A4000/040</td></tr><tr><td>lr-amiberry</td><td>MODÈLE</td><td>A4000/030, A4000/040</td></tr><tr><td>Amiberry</td><td>MODÈLE / CPU / FAST RAM Z3</td><td>A4000/040 ou /030, 68030 à 68060, mémoire Zorro III jusqu'à 64 Mo</td></tr><tr><td>WinUAE</td><td>CPU / ACTIVER LE JIT / UTILISER LE FPU</td><td>68040 ou 68030, JIT et FPU</td></tr></tbody></table>
+
+Avec lr-puae, quand **MODÈLE** est en automatique, **ÉMULATION > MODÈLE AUTOMATIQUE (DISQUETTE)** et **ÉMULATION > MODÈLE AUTOMATIQUE (DISQUE DUR)** choisissent le modèle des jeux sur disquette et des jeux WHDLoad (.lha) / .hdf. Le défaut est A4000/040 ; choisissez A4000/030 pour les jeux plus anciens.
+
+Les réglages de modèle faits dans le menu RetroArch sont remplacés à chaque lancement : utilisez ces options.
 
 ## Quel format pour les jeux ?
 

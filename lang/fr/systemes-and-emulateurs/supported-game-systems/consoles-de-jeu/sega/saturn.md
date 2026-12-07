@@ -4,7 +4,7 @@ description: Sega
 
 # Saturn
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (465).png" alt="" width="563"><figcaption></figcaption></figure></div>
 
 ## Présentation
 
@@ -114,14 +114,13 @@ L'option **DISPOSITION DES BOUTONS** (sous-menu CONTRÔLES) déplace les 6 bouto
 
 <table><thead><tr><th>Option</th><th width="95.5">A</th><th width="76.75">B</th><th width="73">C</th><th width="96.75">X</th><th width="99.25">Y</th><th>Z</th></tr></thead><tbody><tr><td>L/R pour Z/C (défaut)</td><td>SUD</td><td>EST</td><td>R1</td><td>OUEST</td><td>NORD</td><td>L1</td></tr><tr><td>L/R pour Y/Z</td><td>OUEST</td><td>SUD</td><td>EST</td><td>NORD</td><td>L1</td><td>R1</td></tr><tr><td>L/R pour X/Z</td><td>OUEST</td><td>SUD</td><td>EST</td><td>L1</td><td>NORD</td><td>R1</td></tr></tbody></table>
 
-L'option **INVERSER GÂCHETTES ET ÉPAULES** utilise LB/RB pour les boutons L et R de la Saturn à la place des gâchettes.
+L'option **INVERSER GÂCHETTES ET ÉPAULES** utilise LB/RB pour les boutons L et R de la Saturn à la place des gâchettes, avec toutes les dispositions, y compris celle par défaut.
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/image (469).png" alt=""><figcaption></figcaption></figure></div>
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/image (470).png" alt="" width="225"><figcaption></figcaption></figure></div>
-
 | Option                 | Schéma de contrôle                                                                                                                                        |
 | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| L/R pour Z/C (inversé) | ![](<../../../../.gitbook/assets/image (886).png>)                                                                                                        |
 | L/R pour Y/Z           | <img src="https://github.com/RetroBat-Official/retrobat-tattoos/blob/main/default/saturn_lr_yz.png?raw=true" alt="" data-size="original">                 |
 | L/R pour Y/Z (inversé) | <img src="https://github.com/RetroBat-Official/retrobat-tattoos/blob/main/default/saturn_lr_yz_invert_triggers.png?raw=true" alt="" data-size="original"> |
 | L/R pour X/Z           | <img src="https://github.com/RetroBat-Official/retrobat-tattoos/blob/main/default/saturn_lr_xz.png?raw=true" alt="" data-size="original">                 |
