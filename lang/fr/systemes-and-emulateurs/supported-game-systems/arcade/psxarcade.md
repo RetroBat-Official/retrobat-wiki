@@ -8,7 +8,7 @@ Le système **PSX Arcade** regroupe les cartes d'arcade construites autour du ma
 
 Les principales cartes :
 
-<table><thead><tr><th width="210.5">Carte</th><th width="202">Éditeur</th><th>Exemples de jeux</th></tr></thead><tbody><tr><td><strong>ZN-1</strong>, <strong>ZN-2</strong></td><td>Capcom</td><td>Street Fighter EX, Star Gladiator, Rival Schools, Strider 2, Tech Romancer</td></tr><tr><td>ZN-1 (autres éditeurs)</td><td>Taito (FX-1), Tecmo, Atlus, Raizing, Video System, Acclaim, Atari</td><td>Ray Storm, G-Darius, Dead or Alive, Fighting Layer, Brave Blade, Beastorizer</td></tr><tr><td><strong>System 11</strong>, <strong>System 12</strong></td><td>Namco</td><td>Tekken, Tekken 2, Tekken 3, Soul Edge, Soul Calibur, Point Blank 2, Ehrgeiz</td></tr><tr><td><strong>G-Net</strong></td><td>Taito</td><td>Psychic Force 2012, Chaos Heat, Zoku Otenamihaiken</td></tr><tr><td><strong>GV</strong>, <strong>GQ</strong>, <strong>System 573</strong>, <strong>Twinkle</strong></td><td>Konami</td><td>Dance Dance Revolution, beatmania IIDX, Simpsons Bowling</td></tr></tbody></table>
+<table><thead><tr><th width="210.5">Carte</th><th width="202">Éditeur</th><th>Exemples de jeux</th></tr></thead><tbody><tr><td><strong>ZN-1</strong>, <strong>ZN-2</strong></td><td>Capcom</td><td>Street Fighter EX, Star Gladiator, Rival Schools, Strider 2, Tech Romancer</td></tr><tr><td><strong>ZN-1 (autres éditeurs)</strong></td><td>Taito (FX-1), Tecmo, Atlus, Raizing, Video System, Acclaim, Atari</td><td>Ray Storm, G-Darius, Dead or Alive, Fighting Layer, Brave Blade, Beastorizer</td></tr><tr><td><strong>System 11</strong>, <strong>System 12</strong></td><td>Namco</td><td>Tekken, Tekken 2, Tekken 3, Soul Edge, Soul Calibur, Point Blank 2, Ehrgeiz</td></tr><tr><td><strong>G-Net</strong></td><td>Taito</td><td>Psychic Force 2012, Chaos Heat, Zoku Otenamihaiken</td></tr><tr><td><strong>GV</strong>, <strong>GQ</strong>, <strong>System 573</strong>, <strong>Twinkle</strong></td><td>Konami</td><td>Dance Dance Revolution, beatmania IIDX, Simpsons Bowling</td></tr></tbody></table>
 
 ## En bref
 
@@ -49,19 +49,15 @@ Un jeu qui fonctionne avec un émulateur ne fonctionne donc pas forcément avec 
 
 RetroBat configure les manettes pour tous les émulateurs. Disposition par défaut des boutons (ArcadeDuck, core mame, MAME) :
 
-| Borne         | Manette                            |
-| ------------- | ---------------------------------- |
-| Joystick      | Croix directionnelle, stick gauche |
-| Boutons 1 à 4 | OUEST, SUD, EST, NORD              |
-| Boutons 5, 6  | L1, R1                             |
-| Start         | START                              |
-| Crédit        | SELECT                             |
-| Test          | R3                                 |
-| Service       | L3                                 |
+<table><thead><tr><th width="249">Borne</th><th>Manette</th></tr></thead><tbody><tr><td>Joystick</td><td>Croix directionnelle, stick gauche</td></tr><tr><td>Boutons 1 à 4</td><td>OUEST, SUD, EST, NORD</td></tr><tr><td>Boutons 5, 6</td><td>L1, R1</td></tr><tr><td>Start</td><td>START</td></tr><tr><td>Crédit</td><td>SELECT</td></tr><tr><td>Test</td><td>R3 (core mame : touche <code>0</code> du clavier)</td></tr><tr><td>Service</td><td>L3 (core mame : touche <code>9</code> du clavier)</td></tr></tbody></table>
+
+**CONTRÔLES > TEST/SERVICE SUR L3/R3** (activé par défaut) permet de retirer Test et Service de la manette.
+
+
 
 * **ArcadeDuck** : jusqu'à 4 joueurs. Les commandes de chaque jeu viennent de la base d'ArcadeDuck (joysticks, pistolets, trackballs, boutons de menu de borne). La position des boutons se règle dans `arcadeduck.yml` (par exemple Tekken 3 : poings sur OUEST et NORD, pieds sur SUD et EST, Tag sur R1), et **CONTRÔLES > DISPOSITION DES BOUTONS** choisit la disposition (manette, 6 ou 8 boutons). Voir la page [**Guide Arcade**](../../arcade-guide.md#controles-arcade).
-* **PSXMame** : boutons 1 à 4 sur SUD, EST, OUEST, NORD, boutons 5 et 6 sur L1 et R1. **L3 + R3** : service. **SELECT + EST** : pause. **CONTRÔLES > PROFIL DE CONFIGURATION DES MANETTES > PAR JEU** utilise le fichier du jeu dans `emulators\psxmame\ctrlr` (`<jeu>.cfg`) quand il existe. **STICK ANALOGIQUE VERS D-PAD** utilise le stick gauche comme une croix.
-* **Zinc** : 2 joueurs. **CONTRÔLES > MÉTHODE DE CONFIGURATION DES MANETTES** : profil dynamique (par défaut), fichiers prédéfinis du dossier `emulators\zinc\cfg`, ou aucune configuration. **CONTRÔLES > SCHÉMA DE CONTRÔLES** choisit le profil dynamique : standard, Street Fighter, Soul Edge ou Tekken. Zinc utilise le stick gauche pour les déplacements : **CONTRÔLES > UTILISER PAD DIRECTIONNEL** passe sur la croix.
+* **PSXMame** : boutons 1 à 4 sur SUD, EST, OUEST, NORD, boutons 5 et 6 sur L1 et R1. **R3** : Test, **L3** : Service (ou `0` / `9` au clavier). **SELECT + EST** : pause. **CONTRÔLES > PROFIL DE CONFIGURATION DES MANETTES > PAR JEU** utilise le fichier du jeu dans `emulators\psxmame\ctrlr` (`<jeu>.cfg`) quand il existe. **STICK ANALOGIQUE VERS D-PAD** utilise le stick gauche comme une croix.
+* **Zinc** : 2 joueurs. **R3** : Test, **L3** : Service (joueur 1). **CONTRÔLES > MÉTHODE DE CONFIGURATION DES MANETTES** : profil dynamique (par défaut), fichiers prédéfinis du dossier `emulators\zinc\cfg`, ou aucune configuration. **CONTRÔLES > SCHÉMA DE CONTRÔLES** choisit le profil dynamique : standard, Street Fighter, Soul Edge ou Tekken. Zinc utilise le stick gauche pour les déplacements : **CONTRÔLES > UTILISER PAD DIRECTIONNEL** passe sur la croix.
 * **Core mame**, **MAME** : configuration par jeu de MAME, voir la page [**Configuration des touches MAME**](../../../controleurs/configuration-des-touches-specifique-par-emulateur/configuration-des-touches-mame64.md).
 
 ### Pistolets
@@ -98,7 +94,7 @@ Si le `.chd` apparaît dans la liste des jeux, le lancer démarre le jeu auquel 
 
 ### Menu de test
 
-En jeu, **R3** (Test) ouvre le menu de test de la borne (crédits, difficulté, contrôles) et **L3** (Service) ajoute un crédit de service, avec ArcadeDuck, le core mame et MAME. Au clavier : `0` (Test) et `9` (Service) avec ArcadeDuck.
+En jeu, **R3** (Test) ouvre le menu de test de la borne (crédits, difficulté, contrôles) et **L3** (Service) ajoute un crédit de service, avec ArcadeDuck, PSXMame, Zinc et MAME. Au clavier : `0` (Test) et `9` (Service) avec ArcadeDuck, PSXMame et le core mame. Le core mame n'a pas Test / Service sur la manette. **CONTRÔLES > TEST/SERVICE SUR L3/R3**, activé par défaut, permet de les retirer de la manette.
 
 ### Jeux compatibles avec Zinc
 

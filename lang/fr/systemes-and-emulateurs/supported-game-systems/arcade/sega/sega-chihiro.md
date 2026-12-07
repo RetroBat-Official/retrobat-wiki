@@ -57,7 +57,7 @@ RetroBat configure automatiquement les contrôles Chihiro pour les jeux pris en 
 
 {% hint style="info" %}
 * Seule la **manette du joueur 1** (la première manette dans EmulationStation) est utilisée pour les contrôles du jeu. Le joueur 2 n'a que **Start / Coin au clavier**, sauf dans les jeux de tir avec deux pistolets.
-* Test et Service : **R3** = Test, **L3** = Service sur la manette du joueur 1 (option **CONTROLS > TEST/SERVICE ON L3/R3**, activée par défaut). Dans ce cas, les touches `0` / `9` du clavier ne fonctionnent pas. Pour utiliser `0` (Test) et `9` (Service) au clavier, désactivez cette option. Sans manette, `0` / `9` sont utilisées.
+* Test et Service : **R3** = Test, **L3** = Service sur la manette du joueur 1 (option **CONTRÔLES > TEST/SERVICE SUR L3/R3**, activée par défaut). Dans ce cas, les touches `0` / `9` du clavier ne fonctionnent pas. Pour utiliser `0` (Test) et `9` (Service) au clavier, désactivez cette option. Sans manette, `0` / `9` sont utilisées.
 * Pour utiliser votre propre configuration, réglez **AUTOCONFIGURE CONTROLLERS** sur OFF et configurez les contrôles dans xemu-chihiro.
 {% endhint %}
 
@@ -106,14 +106,7 @@ Les boutons portent les noms Xbox (A = bouton du bas). Avec une manette à dispo
 
 Sans manette, le clavier est utilisé :
 
-| Touche  | Fonction                                      |
-| ------- | --------------------------------------------- |
-| 1 / 5   | Start / Coin joueur 1                         |
-| 2 / 6   | Start / Coin joueur 2                         |
-| 0 / 9   | Test / Service                                |
-| Flèches | Direction, accélérateur (Haut) et frein (Bas) |
-| Z / X   | Rapport supérieur / inférieur                 |
-| C       | Insertion de carte                            |
+<table><thead><tr><th width="242.75">Touche</th><th>Fonction</th></tr></thead><tbody><tr><td>1 / 5</td><td>Start / Coin joueur 1</td></tr><tr><td>2 / 6</td><td>Start / Coin joueur 2</td></tr><tr><td>0 / 9</td><td>Test / Service (sans manette, ou avec <strong>TEST/SERVICE SUR L3/R3</strong> désactivé)</td></tr><tr><td>Flèches</td><td>Direction, accélérateur (Haut) et frein (Bas)</td></tr><tr><td>Z / X</td><td>Rapport supérieur / inférieur</td></tr><tr><td>C</td><td>Insertion de carte</td></tr></tbody></table>
 
 Les touches propres à chaque jeu sont celles par défaut de xemu-chihiro (par exemple Espace pour la pédale de Virtua Cop 3 et le changement d'arme de Ghost Squad, W A S D + flèches pour Gundam). Elles se modifient dans le menu des contrôles de xemu-chihiro.
 
@@ -159,6 +152,8 @@ Un volant utilisé comme manette du joueur 1 se pilote avec les mêmes commandes
 
 Les contrôles doivent être paramétrés directement dans l'émulateur CXBX-Reloaded, l'exécutable de l'émulateur se trouve dans le dossier `\emulators\cxbx-reloaded`.
 
+Test et Service sont sur **F1** et **F2** au clavier seulement. Ces touches sont fixées dans CXBX-Reloaded, sans réglage possible. **F1** ouvre aussi le menu de CXBX et **F2** change le rendu des pixel shaders. Pour jouer à la manette, préférez xemu-chihiro.
+
 <div align="left"><figure><img src="https://i.imgur.com/W2oGLGE.png" alt=""><figcaption></figcaption></figure></div>
 
 Pour Teknoparrot, les contrôles sont gérés par Teknoparrot: [détails ici](../teknoparrot.md#controles)
@@ -187,8 +182,8 @@ En règle générale, les fichiers .xbe terminant par \_t (par exemple `vc3_t.xb
 
 Le menu TEST permet d'accéder à diverses options de paramétrages propres au jeu, telles que la calibration du lightGun ou encore le niveau de difficulté.
 
-* **Pour xemu-chihiro**: accéder au menu test à l'aide des touches 0 et 9 du clavier
-* **Pour CXBX**: démarrer le fichier .xbe terminant par "\_t" pour accéder au menu TEST.
+* **Xemu-chihiro** : **R3** (Test) et **L3** (Service) à la manette, ou `0` et `9` au clavier (sans manette, ou avec **CONTRÔLES > TEST/SERVICE SUR L3/R3** désactivé).
+* **CXBX** : **F1** (Test) et **F2** (Service) au clavier, ou lancez le fichier `.xbe` qui se termine par « \_t » pour démarrer directement dans le menu TEST.
 
 <div align="left"><figure><img src="https://i.imgur.com/V1mJQyY.png" alt=""><figcaption></figcaption></figure></div>
 

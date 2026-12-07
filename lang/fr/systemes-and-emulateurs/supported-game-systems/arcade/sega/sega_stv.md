@@ -4,7 +4,7 @@ description: Sega
 
 # Sega Titan-Video
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/image (639).png" alt="" width="376"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (639).png" alt="" width="251"><figcaption></figcaption></figure></div>
 
 ## Présentation
 
@@ -66,9 +66,9 @@ Le core kronos, le core mednafen\_saturn, Mednafen, le core mame et MAME utilise
 
 <table><thead><tr><th width="242.75">Borne</th><th>Manette</th></tr></thead><tbody><tr><td>Joystick</td><td>Croix directionnelle, stick gauche</td></tr><tr><td>Start</td><td>START</td></tr><tr><td>Crédit</td><td>SELECT</td></tr><tr><td>Test / Service</td><td>R3 / L3 (cores mame : clavier, voir plus bas)</td></tr></tbody></table>
 
-* **Cores mednafen\_saturn**, **mame** et **mame2003\_plus** : la position des boutons est définie jeu par jeu, pour retrouver la disposition de la borne (par défaut : boutons 1 à 4 sur OUEST, SUD, EST, NORD, boutons 5 et 6 sur L1 et R1). **CONTRÔLES > DISPOSITION DES BOUTONS** choisit la disposition pour un stick arcade (6 ou 8 boutons). Fichiers utilisés : `libretro_mednafen_saturn_segastv.yml` (core mednafen\_saturn), `libretro_mame.yml` (cores mame et mame2003\_plus), voir la page [**Configuration des touches MAME**](../../../../controleurs/configuration-des-touches-specifique-par-emulateur/configuration-des-touches-mame64.md).
-* **Core kronos** : boutons 1 à 4 sur SUD, EST, OUEST, NORD ; jeux à 6 boutons : OUEST, NORD, L1, SUD, EST, R1. Test et Service sont actifs par défaut ; **ÉMULATION > ACTIVER LE MENU SERVICE** les désactive.
-* **Mednafen** : boutons de la borne sur ceux de la manette Saturn, réglables avec **CONTRÔLES > DISPOSITION DES BOUTONS** et **CONTRÔLES > INVERSER GÂCHETTES ET ÉPAULES**. Test et Service aussi sur `0` et `9` au clavier.
+* **Cores mednafen\_saturn**, **mame** et **mame2003\_plus** : la position des boutons est définie jeu par jeu, pour retrouver la disposition de la borne (par défaut : boutons 1 à 4 sur OUEST, SUD, EST, NORD, boutons 5 et 6 sur L1 et R1). **CONTRÔLES > DISPOSITION DES BOUTONS** choisit la disposition pour un stick arcade (6 ou 8 boutons). Fichiers utilisés : `libretro_mednafen_saturn_segastv.yml` (core mednafen\_saturn), `libretro_mame.yml` (cores mame et mame2003\_plus), voir la page [**Configuration des touches MAME**](../../../../controleurs/configuration-des-touches-specifique-par-emulateur/configuration-des-touches-mame64.md). Avec le core mednafen\_saturn, **CONTRÔLES > TEST/SERVICE SUR L3/R3** retire Test et Service de la manette.
+* **Core kronos** : boutons 1 à 4 sur SUD, EST, OUEST, NORD ; jeux à 6 boutons : OUEST, NORD, L1, SUD, EST, R1. Test et Service sont actifs par défaut ; Test et Service sont actifs par défaut ; **CONTRÔLES > TEST/SERVICE SUR L3/R3** les retire de la manette.
+* **Mednafen** : boutons de la borne sur ceux de la manette Saturn, réglables avec **CONTRÔLES > DISPOSITION DES BOUTONS** et **CONTRÔLES > INVERSER GÂCHETTES ET ÉPAULES**. Test et Service aussi sur `0` et `9` au clavier ; **CONTRÔLES > TEST/SERVICE SUR L3/R3** les retire de la manette (le clavier reste actif).
 * **MAME** : boutons de la borne dans l'ordre de la manette. Test et Service aussi sur `0` et `9` au clavier ; **CONTRÔLES > TEST/SERVICE SUR L3/R3** les retire de la manette.
 * **Cores mame2016**, **mame2014**, **mame2010**, **mame2003** : configuration par défaut du core, sans placement jeu par jeu.
 * **Cores mame** (toutes versions) : Test et Service ne sont pas sur la manette ; avec le core mame, utilisez `0` (Test) et `9` (Service) au clavier.
@@ -86,6 +86,8 @@ Tous les émulateurs utilisent les raccourcis par défaut de RetroBat (sauvegard
 ### Menu de test
 
 Le menu de test de la borne permet de régler les crédits, la difficulté ou de vérifier les commandes. En jeu, appuyez sur **R3** (Test) ; **L3** (Service) ajoute un crédit de service. Avec les cores mame, utilisez le clavier (voir [**Contrôles**](sega_stv.md#controles)).
+
+Avec les autres émulateurs, **CONTRÔLES > TEST/SERVICE SUR L3/R3**, activé par défaut, permet de retirer Test et Service de la manette.
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/image (640).png" alt=""><figcaption></figcaption></figure></div>
 
@@ -108,4 +110,4 @@ La région change la langue et parfois le contenu des jeux (textes, censure).
 
 ## Problèmes connus
 
-<table><thead><tr><th width="362.75">Problème</th><th>Solution</th></tr></thead><tbody><tr><td>Le core kronos ne démarre pas le jeu</td><td>Vérifiez <code>stvbios.zip</code> dans <code>bios</code> (ou <code>bios\kronos</code>), et la compatibilité OpenGL 4.3 de la carte graphique.</td></tr><tr><td>Mednafen ne démarre pas le jeu</td><td>Copiez <code>epr-20091.ic8</code>, <code>epr-17952a.ic8</code> et <code>epr-17954a.ic8</code> (dans <code>stvbios.zip</code>) à la racine de <code>bios</code>.</td></tr><tr><td>Le core mednafen_saturn, le core mame ou MAME ne démarre pas le jeu</td><td>Placez <code>stvbios.zip</code> dans <code>bios</code> : <code>bios\kronos</code> ne sert qu'au core kronos.</td></tr><tr><td>Astra Superstars, Decathlete, Final Fight Revenge, Steep Slope Sliders, Tecmo World Cup '98 ou Touryuu Densetsu Elan Doree ne fonctionnent pas avec Mednafen</td><td>Ces jeux ne sont pas pris en charge par Mednafen : utilisez le core kronos ou le core mame.</td></tr><tr><td>Un jeu ne démarre pas avec un ancien core mame</td><td>Utilisez le romset de la version de MAME du core, ou le core mame.</td></tr><tr><td>Test et Service ne répondent pas avec le core kronos</td><td>Vérifiez que <strong>ÉMULATION > ACTIVER LE MENU SERVICE</strong> n'est pas désactivé.</td></tr></tbody></table>
+<table><thead><tr><th width="362.75">Problème</th><th>Solution</th></tr></thead><tbody><tr><td>Le core kronos ne démarre pas le jeu</td><td>Vérifiez <code>stvbios.zip</code> dans <code>bios</code> (ou <code>bios\kronos</code>), et la compatibilité OpenGL 4.3 de la carte graphique.</td></tr><tr><td>Mednafen ne démarre pas le jeu</td><td>Copiez <code>epr-20091.ic8</code>, <code>epr-17952a.ic8</code> et <code>epr-17954a.ic8</code> (dans <code>stvbios.zip</code>) à la racine de <code>bios</code>.</td></tr><tr><td>Le core mednafen_saturn, le core mame ou MAME ne démarre pas le jeu</td><td>Placez <code>stvbios.zip</code> dans <code>bios</code> : <code>bios\kronos</code> ne sert qu'au core kronos.</td></tr><tr><td>Astra Superstars, Decathlete, Final Fight Revenge, Steep Slope Sliders, Tecmo World Cup '98 ou Touryuu Densetsu Elan Doree ne fonctionnent pas avec Mednafen</td><td>Ces jeux ne sont pas pris en charge par Mednafen : utilisez le core kronos ou le core mame.</td></tr><tr><td>Un jeu ne démarre pas avec un ancien core mame</td><td>Utilisez le romset de la version de MAME du core, ou le core mame.</td></tr><tr><td>Test et Service ne répondent pas avec le core kronos</td><td>Vérifiez que <strong>CONTRÔLES > TEST/SERVICE SUR L3/R3</strong> n'est pas désactivé.</td></tr></tbody></table>

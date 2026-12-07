@@ -1,6 +1,6 @@
 # LaserDisc
 
-<div align="left"><figure><img src="../../../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (6) (1).png" alt="" width="425"><figcaption></figcaption></figure></div>
 
 ## Présentation
 
@@ -63,6 +63,8 @@ Avec **Hypseus**, RetroBat configure automatiquement la manette du joueur 1. Le 
 Dans la plupart des jeux, seuls les directions et le bouton 1 servent (l'épée dans Dragon's Lair, le tir dans Space Ace). Les boutons Skill choisissent le niveau de difficulté dans les jeux qui le proposent.
 
 Pour les jeux de vol, l'option **CONTRÔLES > INVERSER AXE VERTICAL** inverse le haut et le bas.
+
+Avec Hypseus, **CONTRÔLES > TEST/SERVICE SUR L3/R3** (activé par défaut) permet de retirer Test et Service de la manette ; les touches `0` et `9` du clavier restent actives.
 
 Avec **daphne**, RetroBat ne configure pas la manette : le jeu se joue au clavier.
 

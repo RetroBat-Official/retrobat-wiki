@@ -91,7 +91,7 @@ La Neo Geo a 4 boutons, **A**, **B**, **C** et **D**, alignés de gauche à droi
 
 **Core geolith** : **CONTRÔLES > MODE 4-JOUEURS** active le multitap NEO-FTC1B pour les quelques jeux à 4 joueurs. Il ne fonctionne qu'avec le type de système **MVS (ARCADE)** et la région **JAPON** ou **ASIE**.
 
-**Raine** : **CONTRÔLES > UTILISER LE PAD DIRECTIONNEL** déplace aussi le joueur avec la croix (activé par défaut).
+**Raine** : **CONTRÔLES > UTILISER LE PAD DIRECTIONNEL** déplace aussi le joueur avec la croix (activé par défaut). **CONTRÔLES > TEST/SERVICE SUR L3/R3** (activé par défaut) permet de retirer Test et Service de la manette.
 
 **FBNeo (autonome)** et **MAME** : voir les pages [**FinalBurn Neo**](../../arcade/final-burn-neo.md) et [**MAME**](../../arcade/mame.md).
 
