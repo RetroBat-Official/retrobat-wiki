@@ -40,7 +40,7 @@ Ces archives sont au format MAME. Le core flycast et Flycast autonome les cherch
 
 RetroBat configure les manettes pour les trois émulateurs. Les commandes communes à tous les jeux :
 
-<table><thead><tr><th width="152.75">Borne</th><th>Manette</th></tr></thead><tbody><tr><td>Joystick</td><td>Croix directionnelle, stick gauche</td></tr><tr><td>Start</td><td>START</td></tr><tr><td>Crédit</td><td>SELECT</td></tr><tr><td>Test</td><td>R3 (avec le menu service activé, voir <a href="sega-naomi.md#menu-service-et-menu-de-test"><strong>Guides</strong></a>)</td></tr><tr><td>Service</td><td>L3 (avec le menu service activé, voir <a href="sega-naomi.md#menu-service-et-menu-de-test"><strong>Guides</strong></a>)</td></tr></tbody></table>
+<table><thead><tr><th width="152.75">Borne</th><th>Manette</th></tr></thead><tbody><tr><td>Joystick</td><td>Croix directionnelle, stick gauche</td></tr><tr><td>Start</td><td>START</td></tr><tr><td>Crédit</td><td>SELECT</td></tr><tr><td>Test</td><td>R3 (option <strong>CONTRÔLES > TEST/SERVICE SUR L3/R3</strong>, activée par défaut)</td></tr><tr><td>Service</td><td>L3 (option <strong>CONTRÔLES > TEST/SERVICE SUR L3/R3</strong>, activée par défaut)</td></tr></tbody></table>
 
 * **Core flycast** et **Flycast** : la position des boutons d'action est définie jeu par jeu, pour retrouver la disposition de la borne. Les fichiers utilisés sont `libretro_flycast_naomi.yml` (core) et `flycast_Arcade.yml` (Flycast), voir la page [**Configuration des touches par émulateur**](../../../../controleurs/controller-configuration.md#adapter-les-controles-sans-desactiver-lautoconfiguration). **CONTRÔLES > DISPOSITION DES BOUTONS** choisit une autre disposition quand le fichier en propose une (par exemple pour Dead or Alive 2).
 * **Flycast** : **CONTRÔLES > UTILISER PAD DIRECTIONNEL** déplace les commandes analogiques sur la croix.
@@ -48,7 +48,7 @@ RetroBat configure les manettes pour les trois émulateurs. Les commandes commun
 
 ### Pistolets
 
-Les jeux au pistolet (**The House of the Dead 2**, **Confidential Mission**, **Death Crimson OX**, **Ninja Assault**, **Lupin the Third: The Shooting**) fonctionnent avec le core flycast (jusqu'à 4 pistolets), Flycast (2 pistolets, 4 avec DemulShooter) et Demul (1 pistolet, 2 avec DemulShooter). Pour les options et les boutons, voir la page [**Contrôle des pistolets**](../../../../controleurs/pistolets_controles.md).
+Les jeux au pistolet (**The House of the Dead 2**, **Confidential Mission**, **Death Crimson OX**, **Ninja Assault**, **Lupin the Third: The Shooting**, **The Maze of the Kings**) fonctionnent avec le core flycast (jusqu'à 4 pistolets), Flycast (2 pistolets, 4 avec DemulShooter) et Demul (1 pistolet, 2 avec DemulShooter). Pour les options et les boutons, voir la page [**Contrôle des pistolets**](../../../../controleurs/pistolets_controles.md).
 
 ### Volants
 
@@ -112,8 +112,7 @@ Seul le `.zip` apparaît dans la liste des jeux.
 
 Le menu de test de la borne permet de régler le nombre de crédits, la difficulté, le nombre de rounds, et de vérifier les commandes.
 
-1. Activez **ÉMULATION > MODE SERVICE** (core flycast) ou **ÉMULATION > ACTIVER LE MENU SERVICE** (Flycast). Avec Demul, les boutons sont toujours actifs.
-2. En jeu, appuyez sur **R3** (Test) pour ouvrir le menu, puis naviguez avec les boutons de la borne. **L3** (Service) ajoute un crédit de service.
+En jeu, appuyez sur **R3** (Test) pour ouvrir le menu. Dans le menu, **L3** (Service) choisit la ligne et **R3** valide. En dehors du menu, **L3** ajoute un crédit de service. Ces boutons sont actifs avec tous les émulateurs ; **CONTRÔLES > TEST/SERVICE SUR L3/R3**, activé par défaut, permet de les retirer de la manette.
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/image (632).png" alt="" width="563"><figcaption></figcaption></figure></div>
 
