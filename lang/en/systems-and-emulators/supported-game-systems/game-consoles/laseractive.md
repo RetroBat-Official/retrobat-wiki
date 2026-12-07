@@ -71,7 +71,7 @@ With the geargrafx core, **EMULATION > CDROM BIOS** selects the System Card used
 
 **Mega-LD PAC (ares MegaLD)**: 6-button Mega Drive controller.
 
-<table><thead><tr><th width="249">RetroBat controller</th><th>Mega Drive</th></tr></thead><tbody><tr><td>WEST / SOUTH / EAST</td><td>A / B / C</td></tr><tr><td>L1 / NORTH / R1</td><td>X / Y / Z</td></tr><tr><td>START</td><td>START</td></tr><tr><td>SELECT</td><td>MODE</td></tr><tr><td>D-pad</td><td>D-pad</td></tr></tbody></table>
+<table><thead><tr><th width="249">RetroBat controller</th><th>Mega Drive</th></tr></thead><tbody><tr><td>WEST / SOUTH / EAST</td><td>A / B / C</td></tr><tr><td>L1 / NORTH / R1</td><td>X / Y / Z</td></tr><tr><td>START</td><td>START</td></tr><tr><td>SELECT</td><td>MODE</td></tr><tr><td>D-pad</td><td>D-pad</td></tr><tr><td>L2</td><td>Turbo II on / off (geargrafx core)</td></tr><tr><td>R2</td><td>Turbo I on / off (geargrafx core)</td></tr></tbody></table>
 
 <div align="left"><figure><img src="../../../.gitbook/assets/image (597).png" alt="" width="225"><figcaption></figcaption></figure></div>
 

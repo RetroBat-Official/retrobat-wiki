@@ -59,7 +59,11 @@ By default, RetroBat emulates an **Amiga 4000/040 with Kickstart 3.1**, 2 MB of 
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/image (453).png" alt=""><figcaption></figcaption></figure></div>
 
-<table><thead><tr><th width="169.5">Emulator</th><th>Option</th><th>Choices</th></tr></thead><tbody><tr><td>lr-puae</td><td>MODEL</td><td>A4000/030, A4000/040</td></tr><tr><td>lr-amiberry</td><td>MODEL</td><td>A4000/030, A4000/040</td></tr><tr><td>Amiberry</td><td>MODEL / CPU / Z3 FAST RAM</td><td>A4000/040 or /030, 68030 to 68060, Zorro III RAM up to 64 MB</td></tr><tr><td>WinUAE</td><td>CPU / ENABLE JIT / USE FPU</td><td>68040 or 68030, JIT and FPU</td></tr></tbody></table>
+<table><thead><tr><th width="134.5">Emulator</th><th width="272.25">Option</th><th>Choices</th></tr></thead><tbody><tr><td>lr-puae</td><td>MODEL</td><td>A4000/030, A4000/040</td></tr><tr><td>lr-amiberry</td><td>MODEL</td><td>A4000/030, A4000/040</td></tr><tr><td>Amiberry</td><td>MODEL / CPU / Z3 FAST RAM</td><td>A4000/040 or /030, 68030 to 68060, Zorro III RAM up to 64 MB</td></tr><tr><td>WinUAE</td><td>CPU / ENABLE JIT / USE FPU</td><td>68040 or 68030, JIT and FPU</td></tr></tbody></table>
+
+With lr-puae, when **MODEL** is automatic, **EMULATION > AUTOMATIC MODEL (FLOPPY)** and **EMULATION > AUTOMATIC MODEL (HARD DRIVE)** pick the model for floppy games and for WHDLoad (.lha) / .hdf games. The default is A4000/040; choose A4000/030 for older games.
+
+Model settings made in the RetroArch menu are replaced at each start: use these options.
 
 ## Game formats
 

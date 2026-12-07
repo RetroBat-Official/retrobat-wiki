@@ -47,7 +47,7 @@ Put the other PC Engine games in `roms\pcengine`: the SuperGrafx plays them, but
 
 RetroBat automatically configures controllers for all emulators. The SuperGrafx uses the PC Engine pad: a D-pad, two buttons **I** and **II**, **SELECT** and **RUN**.
 
-<table><thead><tr><th width="212.75">RetroBat controller</th><th>SuperGrafx</th></tr></thead><tbody><tr><td>D-pad</td><td>D-pad</td></tr><tr><td>EAST</td><td>I</td></tr><tr><td>SOUTH</td><td>II</td></tr><tr><td>WEST</td><td>III (6-button pad)</td></tr><tr><td>NORTH</td><td>IV (6-button pad)</td></tr><tr><td>L1</td><td>V (6-button pad)</td></tr><tr><td>R1</td><td>VI (6-button pad)</td></tr><tr><td>SELECT</td><td>SELECT</td></tr><tr><td>START</td><td>RUN</td></tr><tr><td>L2</td><td>2 / 6-button switch (mednafen_supergrafx core, Mednafen); 2-button pad (BizHawk)</td></tr><tr><td>R2</td><td>6-button pad (BizHawk)</td></tr></tbody></table>
+<table><thead><tr><th width="212.75">RetroBat controller</th><th>SuperGrafx</th></tr></thead><tbody><tr><td>D-pad</td><td>D-pad</td></tr><tr><td>EAST</td><td>I</td></tr><tr><td>SOUTH</td><td>II</td></tr><tr><td>WEST</td><td>III (6-button pad)</td></tr><tr><td>NORTH</td><td>IV (6-button pad)</td></tr><tr><td>L1</td><td>V (6-button pad)</td></tr><tr><td>R1</td><td>VI (6-button pad)</td></tr><tr><td>SELECT</td><td>SELECT</td></tr><tr><td>START</td><td>RUN</td></tr><tr><td>L2</td><td>2 / 6-button switch (mednafen_supergrafx core, Mednafen); 2-button pad (BizHawk); turbo II on / off (geargrafx core)</td></tr><tr><td>R2</td><td>6-button pad (BizHawk); turbo I on / off (geargrafx core)</td></tr></tbody></table>
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/image (1).png" alt="" width="338"><figcaption></figcaption></figure></div>
 

@@ -42,9 +42,9 @@ No BIOS is needed. You need the files of your game, for example in `roms\eduke32
 
 A game is launched with a `.eduke32` text file placed in `roms\eduke32`. It lists the files to load, one parameter per line. A path starting with `/` or `\` starts from the folder of the `.eduke32` file.
 
-<table><thead><tr><th width="135.75">Parameter</th><th>Role</th><th>Equivalent</th></tr></thead><tbody><tr><td><code>FILE</code></td><td>Main game file (<code>.grp</code>, <code>.zip</code>)</td><td><code>-gamegrp</code></td></tr><tr><td><code>FILE+</code></td><td>Added file (add-on, mod)</td><td><code>-g</code></td></tr><tr><td><code>CON</code></td><td>Main script</td><td><code>-x</code></td></tr><tr><td><code>CON+</code></td><td>Added script</td><td><code>-mx</code></td></tr><tr><td><code>DEF</code></td><td>Main definitions file</td><td><code>-h</code></td></tr><tr><td><code>DEF+</code></td><td>Added definitions file</td><td><code>-mh</code></td></tr><tr><td><code>DIR</code></td><td>Search folder</td><td><code>-j</code></td></tr><tr><td><code>MAP</code></td><td>Map to start</td><td><code>-map</code></td></tr></tbody></table>
+<table><thead><tr><th width="117">Parameter</th><th width="455">Role</th><th>Equivalent</th></tr></thead><tbody><tr><td><code>FILE</code></td><td>Main game file (<code>.grp</code>, <code>.zip</code>)</td><td><code>-gamegrp</code></td></tr><tr><td><code>FILE+</code></td><td>Added file (add-on, mod)</td><td><code>-g</code></td></tr><tr><td><code>CON</code></td><td>Main script</td><td><code>-x</code></td></tr><tr><td><code>CON+</code></td><td>Added script</td><td><code>-mx</code></td></tr><tr><td><code>DEF</code></td><td>Main definitions file</td><td><code>-h</code></td></tr><tr><td><code>DEF+</code></td><td>Added definitions file</td><td><code>-mh</code></td></tr><tr><td><code>DIR</code></td><td>Search folder</td><td><code>-j</code></td></tr><tr><td><code>MAP</code></td><td>Map to start</td><td><code>-map</code></td></tr><tr><td><code>ADDON</code></td><td>Official add-on to start: 1 = Duke It Out in D.C., 2 = Duke: Nuclear Winter, 3 = Duke Caribbean: Life's a Beach</td><td><code>-addon</code></td></tr></tbody></table>
 
-`FILE`, `CON`, `DEF` and `MAP` are only read once; `FILE+`, `CON+`, `DEF+` and `DIR` can be repeated.
+`FILE`, `CON`, `DEF`, `MAP` and `ADDON` are only read once; `FILE+`, `CON+`, `DEF+` and `DIR` can be repeated.
 
 ## Controls
 
@@ -86,20 +86,23 @@ roms\eduke32\
 └── Duke It Out in D.C..eduke32
 ```
 
-**Duke Nukem 3D**
+##### **Duke Nukem 3D**
 
 ```
 FILE = /duke/DUKE3D.GRP
 ```
 
-**Duke It Out in D.C.** (same with `VACATION.GRP` or `NWINTER.GRP`)
+##### **Duke It Out in D.C.** (same with `NWINTER.GRP` and `ADDON = 2`, or `VACATION.GRP` and `ADDON = 3`)
 
 ```
 FILE = /duke/DUKE3D.GRP
 FILE+ = /duke/DUKEDC.GRP
+ADDON = 1
 ```
 
-**Duke Nukem's Penthouse Paradise**
+The official add-ons need the `DUKE3D.GRP` of the **Atomic Edition** (version 1.5).
+
+##### **Duke Nukem's Penthouse Paradise**
 
 ```
 FILE = /duke/DUKE3D.GRP
@@ -125,4 +128,4 @@ HD textures and 3D models need an OpenGL renderer: **VIDEO > RENDERER** on POLYM
 
 ## Known issues
 
-<table><thead><tr><th width="326.5">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>The game does not start or shows the game selection screen</td><td>Check the paths in the <code>.eduke32</code> file (they start from the file's folder).</td></tr><tr><td>HD packs are not displayed</td><td>Enable <strong>AUTOLOAD CONTENT</strong> and set the renderer to POLYMOST or POLYMER.</td></tr><tr><td>The bezel is not displayed</td><td>It is only displayed in borderless fullscreen, without a forced resolution.</td></tr></tbody></table>
+<table><thead><tr><th width="326.5">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>The game does not start or shows the game selection screen</td><td>Check the paths in the <code>.eduke32</code> file (they start from the file's folder).</td></tr><tr><td>HD packs are not displayed</td><td>Enable <strong>AUTOLOAD CONTENT</strong> and set the renderer to POLYMOST or POLYMER.</td></tr><tr><td>The bezel is not displayed</td><td>It is only displayed in borderless fullscreen, without a forced resolution.</td></tr><tr><td>An official add-on starts on the Duke Nukem 3D campaign</td><td>Add the <code>ADDON</code> line to the <code>.eduke32</code> file, and check that <code>DUKE3D.GRP</code> comes from the Atomic Edition (1.5).</td></tr></tbody></table>

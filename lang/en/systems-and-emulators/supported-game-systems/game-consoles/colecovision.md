@@ -49,23 +49,27 @@ It is the same file under three names. blueMSX uses the BIOS of its machines (`b
 
 RetroBat sets up controllers automatically for all emulators, for two players. The keypad keys are spread over the controller.
 
-| RetroBat controller                 | gearcoleco           | jollycv                                       |
-| ----------------------------------- | -------------------- | --------------------------------------------- |
-| D-pad                               | Joystick             | Joystick                                      |
-| SOUTH                               | Left button (yellow) | Left button (yellow); with L2: 1; with R2: 5  |
-| EAST                                | Right button (red)   | Right button (orange); with L2: 2; with R2: 6 |
-| WEST                                | 1                    | Purple; with L2: 3; with R2: 7                |
-| NORTH                               | 2                    | Blue; with L2: 4; with R2: 8                  |
-| L1                                  | 3                    | Spinner -                                     |
-| R1                                  | 4                    | Spinner +                                     |
-| L2                                  | 5                    | Shift key 1                                   |
-| R2                                  | 6                    | Shift key 2                                   |
-| L3                                  | 7                    | —                                             |
-| R3                                  | 8                    | —                                             |
-| Left stick (horizontal / vertical)  | 0 / 9                | —                                             |
-| Right stick (horizontal / vertical) | Blue / Purple        | —                                             |
-| START                               | \*                   | #                                             |
-| SELECT                              | #                    | \*; with L2: 9; with R2: 0                    |
+| RetroBat controller                 | gearcoleco           | jollycv                                       | ares, BizHawk, Mesen |
+| ----------------------------------- | -------------------- | --------------------------------------------- | -------------------- |
+| D-pad                               | Joystick             | Joystick                                      | Joystick             |
+| SOUTH                               | Left button (yellow) | Left button (yellow); with L2: 1; with R2: 5  | Left button          |
+| EAST                                | Right button (red)   | Right button (orange); with L2: 2; with R2: 6 | Right button         |
+| WEST                                | 1                    | Purple; with L2: 3; with R2: 7                | 1                    |
+| NORTH                               | 2                    | Blue; with L2: 4; with R2: 8                  | 2                    |
+| L1                                  | 3                    | Spinner -                                     | 3                    |
+| R1                                  | 4                    | Spinner +                                     | 5                    |
+| L2                                  | 5                    | Shift key 1                                   | 4                    |
+| R2                                  | 6                    | Shift key 2                                   | 6                    |
+| L3                                  | 7                    | —                                             | 7                    |
+| R3                                  | 8                    | —                                             | 8                    |
+| Left stick (horizontal / vertical)  | 0 / 9                | —                                             | —                    |
+| Right stick (horizontal / vertical) | Blue / Purple        | —                                             | 0 / 9                |
+| START                               | \*                   | #                                             | #                    |
+| SELECT                              | #                    | \*; with L2: 9; with R2: 0                    | \*                   |
+
+With gearcoleco, the left stick is not used as the joystick: enable **ANALOG TO DPAD MODE** to play with the stick.
+
+With BizHawk, 9 and 0 are on the right stick with an XInput controller only: with other controllers, use the keyboard.
 
 The purple and blue buttons are used by the Super Action Controller (Super Action Baseball, Football…).
 

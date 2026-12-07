@@ -22,13 +22,7 @@ RetroBat supports **Eden** (default), **Ryujinx**, **Citron**, **Sudachi** and *
 
 ## Which emulator should I use?
 
-| Emulator           | Supported version                                                                     | Strengths                                                                                                                                        | Limitations                              |
-| ------------------ | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------- |
-| **eden** (default) | [eden-emu.dev](https://eden-emu.dev/)                                                 | Active successor of Yuzu: good performance, updates and DLC loaded from `roms\switchupdates` without installing, saves can go to `saves\switch`. |                                          |
-| **ryujinx**        | Ryubing: [git.ryujinx.app/projects/Ryubing](https://git.ryujinx.app/projects/Ryubing) | Separate emulator, written from scratch. Emulated local wireless multiplayer (**NETWORK > MULTIPLAYER MODE**).                                   | Updates and DLC to add in Ryujinx.       |
-| **citron**         | Citron-Neo: [github.com/citron-neo/emulator](https://github.com/citron-neo/emulator)  | Another Yuzu successor. Updates and DLC from `roms\switchupdates`, saves can go to `saves\switch`.                                               |                                          |
-| **sudachi**        |                                                                                       | Yuzu successor.                                                                                                                                  | Updates and DLC to install in the NAND.  |
-| **yuzu**           | Last version                                                                          | Original emulator Eden, Citron and Sudachi come from.                                                                                            | Discontinued in 2024: no longer updated. |
+<table><thead><tr><th width="114">Emulator</th><th>Supported version</th><th>Strengths</th><th>Limitations</th></tr></thead><tbody><tr><td><strong>eden</strong> (default)</td><td><a href="https://eden-emu.dev/">eden-emu.dev</a></td><td>Active successor of Yuzu: good performance, updates and DLC loaded from <code>roms\switchupdates</code> without installing, saves can go to <code>saves\switch</code>.</td><td></td></tr><tr><td><strong>ryujinx</strong></td><td>Ryubing: <a href="https://git.ryujinx.app/projects/Ryubing">git.ryujinx.app/projects/Ryubing</a></td><td>Separate emulator, written from scratch. Emulated local wireless multiplayer (<strong>NETWORK > MULTIPLAYER MODE</strong>).</td><td>Updates and DLC as <code>.nsp</code> only, named with the game ID.</td></tr><tr><td><strong>citron</strong></td><td>Citron-Neo: <a href="https://github.com/citron-neo/emulator">github.com/citron-neo/emulator</a></td><td>Another Yuzu successor. Updates and DLC from <code>roms\switchupdates</code>, saves can go to <code>saves\switch</code>.</td><td></td></tr><tr><td><strong>sudachi</strong></td><td></td><td>Yuzu successor.</td><td>Updates and DLC to install in the NAND.</td></tr><tr><td><strong>yuzu</strong></td><td>Last version</td><td>Original emulator Eden, Citron and Sudachi come from.</td><td>Discontinued in 2024: no longer updated.</td></tr></tbody></table>
 
 ## Installing the emulators
 
@@ -122,7 +116,7 @@ With Eden, Sudachi and Yuzu, these are emulator hotkeys set by RetroBat, with SE
 
 ## Folders
 
-<table><thead><tr><th width="274">Content</th><th>Folder</th></tr></thead><tbody><tr><td>Games</td><td><code>roms\switch</code></td></tr><tr><td>Updates and DLC (Eden, Citron)</td><td><code>roms\switchupdates</code></td></tr><tr><td>Emulator user content</td><td><strong>Ryujinx</strong>: <code>saves\switch\ryujinx\portable</code><br><strong>Eden, Citron, Sudachi, Yuzu</strong>: <code>emulators\&#x3C;emulator>\user</code></td></tr><tr><td>Config file</td><td><strong>Ryujinx</strong>: <code>saves\switch\ryujinx\portable\Config.json</code><br><strong>Eden, Citron, Sudachi, Yuzu</strong>: <code>emulators\&#x3C;emulator>\user\config\qt-config.ini</code></td></tr><tr><td>Saves (Eden, Citron, with the option below)</td><td><code>saves\switch</code></td></tr><tr><td>Screenshots (Eden)</td><td><code>screenshots\eden</code></td></tr></tbody></table>
+<table><thead><tr><th width="274">Content</th><th>Folder</th></tr></thead><tbody><tr><td>Games</td><td><code>roms\switch</code></td></tr><tr><td>Updates and DLC (Eden, Citron, Ryujinx)</td><td><code>roms\switchupdates</code></td></tr><tr><td>Emulator user content</td><td><strong>Ryujinx</strong>: <code>saves\switch\ryujinx\portable</code><br><strong>Eden, Citron, Sudachi, Yuzu</strong>: <code>emulators\&#x3C;emulator>\user</code></td></tr><tr><td>Config file</td><td><strong>Ryujinx</strong>: <code>saves\switch\ryujinx\portable\Config.json</code><br><strong>Eden, Citron, Sudachi, Yuzu</strong>: <code>emulators\&#x3C;emulator>\user\config\qt-config.ini</code></td></tr><tr><td>Saves (Eden, Citron, with the option below)</td><td><code>saves\switch</code></td></tr><tr><td>Screenshots (Eden)</td><td><code>screenshots\eden</code></td></tr></tbody></table>
 
 If `saves\switch\ryujinx\portable` does not exist, Ryujinx uses `emulators\ryujinx\portable`.
 
@@ -132,9 +126,17 @@ For Eden and Citron, saves can go to the RetroBat `saves\switch` folder instead 
 
 All emulators handle game updates and DLC. They are `.nsp` files, dumped from your console.
 
-### Eden and Citron: roms\switchupdates folder
+### Eden, Citron and Ryujinx: roms\switchupdates folder
 
-Eden and Citron load updates and DLC from a folder, without installing them. RetroBat adds the `roms\switchupdates` folder to them: put the `.nsp` files there.
+Put updates and DLC in `roms\switchupdates`. You can sort them in subfolders, for example `update` and `dlc`. They are loaded at each launch, without installing them.
+
+* **Eden, Citron**: `.nsp`, `.nsz` or `.xci` files.
+*   **Ryujinx**: `.nsp` files only. The game name and the name of each file must contain the title ID in brackets, as most dumping tools do:
+
+    * game: `My game [0100ABCDEF012000].nsp`
+    * update: `My game [0100ABCDEF012800][v65536].nsp`
+
+    RetroBat selects the most recent update and enables new DLC. Choices made afterwards in Ryujinx are kept. To start a game without its updates and DLC, disable **EMULATION > UPDATES AND DLC**.
 
 ### Eden, Citron, Sudachi, Yuzu: install to the NAND
 
@@ -145,7 +147,9 @@ Eden and Citron load updates and DLC from a folder, without installing them. Ret
 
 3. Select the `.nsp` file of the update or DLC and confirm.
 
-### Ryujinx
+### Ryujinx: adding manually
+
+For a file without an ID in its name, or an `.nsp` bundling several DLC:
 
 1. Open Ryujinx with `Configure Ryujinx.bat` or from the RetroBat emulators menu.
 2. In the Ryujinx game list, right-click the game and select **Manage Title Updates** or **Manage DLC**.
@@ -158,11 +162,12 @@ Eden and Citron load updates and DLC from a folder, without installing them. Ret
 
 ## Known issues
 
-| Issue                                                  | Solution                                                                                                                       |
-| ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
-| The emulator asks for keys or shows an error at launch | `prod.keys` is missing or does not match the firmware: see [**Installing the emulators**](switch.md#installing-the-emulators). |
-| Ryujinx does not find the installed keys or firmware   | They were installed with Ryujinx started directly: do it again with `Configure Ryujinx.bat`.                                   |
-| Eden (or Citron, Sudachi, Yuzu) does not find the keys | The `user` folder was missing when the emulator was first opened: create it, then put the keys and firmware back in `user`.    |
-| A game shows a controller selection window             | Enable **CONTROLS > DISABLE CONTROLLER APPLET**.                                                                               |
-| Stutter on the first play                              | The emulator compiles its shaders: it decreases afterwards (shader cache).                                                     |
-| A game update is not taken into account                | It is in `roms\switch`: move it to `roms\switchupdates` (Eden, Citron) or install it in the emulator.                          |
+| Issue                                                     | Solution                                                                                                                                                             |
+| --------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| The emulator asks for keys or shows an error at launch    | `prod.keys` is missing or does not match the firmware: see [**Installing the emulators**](switch.md#installing-the-emulators).                                       |
+| Ryujinx does not find the installed keys or firmware      | They were installed with Ryujinx started directly: do it again with `Configure Ryujinx.bat`.                                                                         |
+| Eden (or Citron, Sudachi, Yuzu) does not find the keys    | The `user` folder was missing when the emulator was first opened: create it, then put the keys and firmware back in `user`.                                          |
+| A game shows a controller selection window                | Enable **CONTROLS > DISABLE CONTROLLER APPLET**.                                                                                                                     |
+| Stutter on the first play                                 | The emulator compiles its shaders: it decreases afterwards (shader cache).                                                                                           |
+| A game update is not taken into account                   | It must be in `roms\switchupdates`, not in `roms\switch`. With Ryujinx, the game and the update must have the title ID in their name (see Game updates and DLC).     |
+| Per-game settings made in Ryujinx or Eden are not applied | They are ignored by default, so that the RetroBat options apply. Enable **EMULATION > USE RYUJINX PER-GAME CONFIG** (or **USE EDEN PER-GAME CONFIG**) for this game. |

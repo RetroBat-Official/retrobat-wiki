@@ -4,7 +4,7 @@ description: Nintendo
 
 # Wii
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/image (487).png" alt="" width="425"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (487).png" alt="" width="284"><figcaption></figcaption></figure></div>
 
 ## Overview
 
@@ -132,7 +132,7 @@ Without any specific setting, the Wiimote is held upright, with no accessory:
 
 Instead of setting the option for each game, you can add a code to the game's file name, just before the extension. For example, `Super Mario Galaxy.ni.rvz` starts the game in WIIMOTE: NUNCHUK/CURSOR mode.
 
-<table><thead><tr><th width="314">Code</th><th>Mode</th></tr></thead><tbody><tr><td><code>.side.</code></td><td>Sideways Wiimote</td></tr><tr><td><code>.cc.</code></td><td>Classic Controller</td></tr><tr><td><code>.is.</code> <code>.it.</code> <code>.in.</code></td><td>Cursor on the left stick, then swing, tilt or Nunchuk on the right stick</td></tr><tr><td><code>.si.</code> <code>.ti.</code> <code>.ni.</code></td><td>Swing, tilt or Nunchuk on the left stick, cursor on the right stick</td></tr><tr><td><code>.st.</code> <code>.ts.</code> <code>.sn.</code> <code>.ns.</code> <code>.tn.</code> <code>.nt.</code></td><td>Other combinations (s = swing, t = tilt, n = Nunchuk)</td></tr><tr><td><code>.guitar.</code> <code>.drumsrb.</code> <code>.drumsgh.</code> <code>.tatacon.</code> <code>.udraw.</code> <code>.ds.</code> <code>.tt.</code></td><td>Guitar, Rock Band drums, Guitar Hero drums, Taiko drum, uDraw, Drawsome tablet, DJ turntable</td></tr></tbody></table>
+<table><thead><tr><th width="314">Code</th><th>Mode</th></tr></thead><tbody><tr><td><code>.side.</code></td><td>Sideways Wiimote</td></tr><tr><td><code>.cc.</code> <code>.ccp.</code></td><td>Classic Controller</td></tr><tr><td><code>.is.</code> <code>.it.</code> <code>.in.</code></td><td>Cursor on the left stick, then swing, tilt or Nunchuk on the right stick</td></tr><tr><td><code>.si.</code> <code>.ti.</code> <code>.ni.</code></td><td>Swing, tilt or Nunchuk on the left stick, cursor on the right stick</td></tr><tr><td><code>.st.</code> <code>.ts.</code> <code>.sn.</code> <code>.ns.</code> <code>.tn.</code> <code>.nt.</code></td><td>Other combinations (s = swing, t = tilt, n = Nunchuk)</td></tr><tr><td><code>.guitar.</code> <code>.drumsrb.</code> <code>.drumsgh.</code> <code>.tatacon.</code> <code>.udraw.</code> <code>.ds.</code> <code>.tt.</code></td><td>Guitar, Rock Band drums, Guitar Hero drums, Taiko drum, uDraw, Drawsome tablet, DJ turntable</td></tr></tbody></table>
 
 ### Other emulated Wiimote settings
 

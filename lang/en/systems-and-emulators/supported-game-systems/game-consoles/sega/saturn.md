@@ -4,7 +4,7 @@ description: Sega
 
 # Saturn
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/image (427).png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (427).png" alt="" width="563"><figcaption></figcaption></figure></div>
 
 ## Overview
 
@@ -137,14 +137,13 @@ The **BUTTON LAYOUT** option (CONTROLS submenu) moves the 6 face buttons, which 
 
 <table><thead><tr><th>Option</th><th width="91.75">A</th><th width="89.25">B</th><th width="76.75">C</th><th width="85.5">X</th><th width="101.75">Y</th><th>Z</th></tr></thead><tbody><tr><td>L/R as Z/C (default)</td><td>SOUTH</td><td>EAST</td><td>R1</td><td>WEST</td><td>NORTH</td><td>L1</td></tr><tr><td>L/R as Y/Z</td><td>WEST</td><td>SOUTH</td><td>EAST</td><td>NORTH</td><td>L1</td><td>R1</td></tr><tr><td>L/R as X/Z</td><td>WEST</td><td>SOUTH</td><td>EAST</td><td>L1</td><td>NORTH</td><td>R1</td></tr></tbody></table>
 
-The **INVERT TRIGGERS AND SHOULDERS** option uses L1/R1 for the Saturn L and R buttons instead of L2/R2.
+The **INVERT TRIGGERS AND SHOULDERS** option uses L1/R1 for the Saturn L and R buttons instead of L2/R2, with every button layout, the default one included.
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/image (432).png" alt=""><figcaption></figcaption></figure></div>
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/image (433).png" alt="" width="225"><figcaption></figcaption></figure></div>
-
 | Option                | Control layout                                                                      |
 | --------------------- | ----------------------------------------------------------------------------------- |
+| L/R AS Z/C (inverted) | ![](<../../../../.gitbook/assets/image (853).png>)                                  |
 | L/R AS Y/Z            | <img src="../../../../.gitbook/assets/image (434).png" alt="" data-size="original"> |
 | L/R AS Y/Z (inverted) | <img src="../../../../.gitbook/assets/image (435).png" alt="" data-size="original"> |
 | L/R AS X/Z            | <img src="../../../../.gitbook/assets/image (436).png" alt="" data-size="original"> |

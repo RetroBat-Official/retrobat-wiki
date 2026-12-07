@@ -59,12 +59,14 @@ By default, RetroBat emulates an **Amiga 1200 with Kickstart 3.1**. The options 
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/image (451).png" alt=""><figcaption></figcaption></figure></div>
 
-| Emulator    | Option                               | Choices                                                             |
-| ----------- | ------------------------------------ | ------------------------------------------------------------------- |
-| lr-puae     | MODEL                                | A1200 (2M Chip), A1200 (2M Chip + 8M Fast)                          |
-| lr-amiberry | MODEL                                | A1200 original (2M Chip), A1200 (2M Chip + 8M Fast)                 |
-| Amiberry    | MODEL / CPU / FAST RAM / Z3 FAST RAM | A1200 with or without Fast RAM, 68020 to 68040, Fast RAM up to 8 MB |
-| WinUAE      | FAST RAM / ENABLE JIT / USE FPU      | Fast RAM (enabled by default), JIT and FPU for 3D games             |
+<table><thead><tr><th width="134.5">Emulator</th><th>Option</th><th>Choices</th></tr></thead><tbody><tr><td>lr-puae</td><td>MODEL</td><td>A1200 (2M Chip), A1200 (2M Chip + 8M Fast)</td></tr><tr><td>lr-amiberry</td><td>MODEL</td><td>A1200 original (2M Chip), A1200 (2M Chip + 8M Fast)</td></tr><tr><td>Amiberry</td><td>MODEL / CPU / FAST RAM / Z3 FAST RAM</td><td>A1200 with or without Fast RAM, 68020 to 68040, Fast RAM up to 8 MB</td></tr><tr><td>WinUAE</td><td>FAST RAM / ENABLE JIT / USE FPU</td><td>Fast RAM (enabled by default), JIT and FPU for 3D games</td></tr></tbody></table>
+
+With lr-puae, when **MODEL** is automatic, the model depends on the type of game:
+
+* **EMULATION > AUTOMATIC MODEL (FLOPPY)**: floppy games, A1200 without Fast RAM by default.
+* **EMULATION > AUTOMATIC MODEL (HARD DRIVE)**: WHDLoad (.lha) and .hdf games, A1200 with 8 MB of Fast RAM by default.
+
+Model settings made in the RetroArch menu are replaced at each start: use these options.
 
 ## Game formats
 

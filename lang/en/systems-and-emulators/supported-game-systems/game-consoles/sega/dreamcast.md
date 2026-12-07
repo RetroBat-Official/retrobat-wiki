@@ -67,14 +67,14 @@ RetroBat configures the controllers automatically for the four emulators, up to 
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/image (579).png" alt="" width="225"><figcaption></figcaption></figure></div>
 
-* **Flycast**: **CONTROLS > PLAYER 1 CONTROLLER TYPE** (to 4) chooses the device (controller, light gun, keyboard, mouse, arcade stick, Samba de Amigo maracas, fishing rod, racing controller…), and **PLAYER 1 EXTENSION** (to 4) what is plugged into the controller (VMU, Puru Puru, microphone).
+* **Flycast**: **CONTROLS > PLAYER 1 CONTROLLER TYPE** (to 4) chooses the device (controller, light gun, keyboard, mouse, arcade stick, Samba de Amigo maracas, fishing rod, racing controller…), and **PLAYER 1 EXTENSION** (to 4) what is plugged into the controller (VMU, Puru Puru, microphone). The C, Z and D buttons (arcade stick, special controllers) are on R1, L1 and R3 (C and Z on R2 and L2 with **USE R1 AND L1**), and the second D-pad on the right stick.
 * **flycast core**: **CONTROLS > CONTROLLER TYPE** chooses the device for all players. Each controller has a VMU and a Puru Puru Pack.
 * **Demul**: **PLAYER 1 EXTENSION** (to 4) adds a Puru Puru Pack or a microphone.
 * **Redream**: **CONTROLS > USE REDREAM CONTROLLER CONFIGURATION** lets Redream configure the controllers itself.
 
 ### Light guns
 
-Light gun games (The House of the Dead 2, Confidential Mission…) work with the flycast core (up to 4 guns), Flycast (2 guns, 4 with DemulShooter) and Demul (1 gun, 2 with DemulShooter). For the options and buttons, see the [**Gun controls**](../../../../controllers/gun_controls.md) page.
+Light gun games (The House of the Dead 2, Confidential Mission…) work with the flycast core (up to 4 guns), Flycast (2 guns, handled by Flycast itself) and Demul (1 gun). For the options and buttons, see the [**Gun controls**](../../../../controllers/gun_controls.md) page.
 
 ### Wheels
 

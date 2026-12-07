@@ -60,12 +60,12 @@ RetroBat configures controllers automatically for all emulators. Buttons are pla
 
 Useful options, in **CONTROLS**:
 
-| Option                               | Effect                                                                                                                                                         |
-| ------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **PLAYER 1 CONTROLLER TYPE** (to 4)  | Emulated controller: digital, DualShock, neGcon, mouse… Some old games only recognize the digital controller.                                                  |
-| **USE TRIGGERS TO BRAKE/ACCELERATE** | <p>Puts throttle and brake on the triggers (Gran Turismo…).<br><img src="../../../../.gitbook/assets/image (496).png" alt=""></p>                              |
-| **FORCE ANALOG STICKS**              | mednafen\_psx\_hw: keeps the DualShock in analog mode.                                                                                                         |
-| **ANALOG/DIGITAL TOGGLE COMBO**      | mednafen\_psx\_hw, swanstation: button combination that switches the DualShock between analog and digital (L1 + R1 + START by default with mednafen\_psx\_hw). |
+| Option                               | Effect                                                                                                                                                                                                                                                                                              |
+| ------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **PLAYER 1 CONTROLLER TYPE** (to 4)  | Emulated controller: digital, DualShock, neGcon, mouse… Some old games only recognize the digital controller.                                                                                                                                                                                       |
+| **USE TRIGGERS TO BRAKE/ACCELERATE** | <p>Puts throttle and brake on the triggers (Gran Turismo…). libretro cores and Mednafen: the triggers drive the right stick. DuckStation: choose LEFT STICK or RIGHT STICK depending on the game. Not available with BizHawk.<br><img src="../../../../.gitbook/assets/image (496).png" alt=""></p> |
+| **FORCE ANALOG STICKS**              | mednafen\_psx\_hw: keeps the DualShock in analog mode.                                                                                                                                                                                                                                              |
+| **ANALOG/DIGITAL TOGGLE COMBO**      | mednafen\_psx\_hw, swanstation: button combination that switches the DualShock between analog and digital (L1 + R1 + START by default with mednafen\_psx\_hw).                                                                                                                                      |
 
 With DuckStation, the **Guide** button of the controller is the Analog button.
 

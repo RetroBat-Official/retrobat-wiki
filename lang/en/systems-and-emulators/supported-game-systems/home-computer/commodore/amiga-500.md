@@ -61,6 +61,13 @@ By default, RetroBat emulates an **Amiga 500 with Kickstart 1.3**, which runs al
 
 Each model needs its own Kickstart (see the table above).
 
+With lr-puae, when **MODEL** is automatic, the model depends on the type of game:
+
+* **EMULATION > AUTOMATIC MODEL (FLOPPY)**: floppy games, A500 by default.
+* **EMULATION > AUTOMATIC MODEL (HARD DRIVE)**: WHDLoad (.lha) and .hdf games, A1200 by default. It needs the A1200 Kickstart 3.1 (`kick40068.A1200`).
+
+Model settings made in the RetroArch menu are replaced at each start: use these options.
+
 ## Game formats
 
 ### Formats

@@ -50,20 +50,20 @@ RetroBat configures controllers automatically. The console has two D-pads, **X**
 
 Horizontal games (most games):
 
-| RetroBat controller | libretro cores                | mednafen     | ares    | bizhawk |
-| ------------------- | ----------------------------- | ------------ | ------- | ------- |
-| D-pad               | X pad                         | X pad        | X pad   | X pad   |
-| Left stick          | —                             | Y pad        | —       | —       |
-| EAST                | A                             | A            | A       | A       |
-| SOUTH               | B                             | B            | B       | B       |
-| NORTH               | —                             | A (autofire) | —       | —       |
-| WEST                | —                             | B (autofire) | —       | —       |
-| START               | Start                         | Start        | Start   | Start   |
-| SELECT              | Screen rotation (manual mode) | —            | —       | —       |
-| L1                  | Y left                        | —            | Y up    | Y left  |
-| R1                  | Y right                       | —            | Y down  | Y right |
-| L2                  | Y down                        | —            | Y right | Y down  |
-| R2                  | Y up                          | —            | Y left  | Y up    |
+| RetroBat controller | libretro cores                | mednafen     | ares, bizhawk |
+| ------------------- | ----------------------------- | ------------ | ------------- |
+| D-pad               | X pad                         | X pad        | X pad         |
+| Left stick          | —                             | Y pad        | —             |
+| EAST                | A                             | A            | A             |
+| SOUTH               | B                             | B            | B             |
+| NORTH               | —                             | A (autofire) | —             |
+| WEST                | —                             | B (autofire) | —             |
+| START               | Start                         | Start        | Start         |
+| SELECT              | Screen rotation (manual mode) | —            | —             |
+| L1                  | Y left                        | —            | Y left        |
+| R1                  | Y right                       | —            | Y right       |
+| L2                  | Y down                        | —            | Y down        |
+| R2                  | Y up                          | —            | Y up          |
 
 Vertical games (console turned a quarter turn): the Y pad is the D-pad, the X pad becomes the buttons.
 

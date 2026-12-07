@@ -4,7 +4,7 @@ description: Sony
 
 # Playstation 3
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/image (497).png" alt="" width="500"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (497).png" alt="" width="334"><figcaption></figcaption></figure></div>
 
 ## Presentation
 
@@ -44,9 +44,9 @@ If the firmware is neither installed nor present in `bios`, RetroBat shows an er
 
 ## Which game format?
 
-<table><thead><tr><th width="128.25">Format</th><th width="205.25">For what?</th><th>Notes</th></tr></thead><tbody><tr><td><strong><code>.ps3</code> folder</strong></td><td>Disc game</td><td>The game copied as a folder, renamed with <code>.ps3</code> at the end: <code>roms\ps3\My game.ps3\PS3_GAME\USRDIR\EBOOT.BIN</code>.</td></tr><tr><td><strong>.iso</strong></td><td>Disc game</td><td>Disc image, read directly by RPCS3.</td></tr><tr><td><strong>.psn</strong></td><td>PSN game</td><td>Text file holding the ID of a game installed in RPCS3 (see <a href="playstation-3.md#add-a-psn-game">Guides</a>).</td></tr><tr><td>.m3u</td><td>PSN game or game stored elsewhere</td><td>Text file whose first line tells where the game is (see <a href="playstation-3.md#use-an-.m3u-file">Guides</a>).</td></tr><tr><td>.squashfs</td><td>Disc or PSN game</td><td>Compressed image, mounted without extraction.</td></tr><tr><td>.7z .zip .rar</td><td>Disc game</td><td>Extracted before launch: slow for big games.</td></tr><tr><td>.lnk</td><td>Windows shortcut</td><td>Launched as is.</td></tr><tr><td>.decomp</td><td>PC port</td><td>See the <a href="../../others/recomp.md"><strong>Recompilations</strong></a> page.</td></tr></tbody></table>
+<table><thead><tr><th width="128.25">Format</th><th width="205.25">For what?</th><th>Notes</th></tr></thead><tbody><tr><td><strong><code>.ps3</code> folder</strong></td><td>Disc game or PSN game</td><td>Folder renamed with <code>.ps3</code> at the end. It contains the copied game (<code>PS3_GAME</code>), an <code>.iso</code> image or the <code>.pkg</code> of a PSN game, with its updates and DLC (<code>.pkg</code>). See <a href="playstation-3.md#guides"><strong>Guides</strong></a>.</td></tr><tr><td><strong>.iso</strong></td><td>Disc game</td><td>Disc image, read directly by RPCS3.</td></tr><tr><td><strong>.psn</strong></td><td>PSN game</td><td>Text file holding the ID of a game installed in RPCS3 (see <a href="playstation-3.md#add-a-psn-game">Guides</a>).</td></tr><tr><td>.m3u</td><td>PSN game or game stored elsewhere</td><td>Text file whose first line tells where the game is (see <a href="playstation-3.md#use-an-.m3u-file">Guides</a>).</td></tr><tr><td>.squashfs</td><td>Disc or PSN game</td><td>Compressed image, mounted without extraction.</td></tr><tr><td>.7z .zip .rar</td><td>Disc game</td><td>Extracted before launch: slow for big games.</td></tr><tr><td>.lnk</td><td>Windows shortcut</td><td>Launched as is.</td></tr><tr><td>.decomp</td><td>PC port</td><td>See the <a href="../../others/recomp.md"><strong>Recompilations</strong></a> page.</td></tr></tbody></table>
 
-PSN games (`.pkg` files) must first be installed in RPCS3.
+Packages (`.pkg`: PSN games, updates, DLC) placed in a `.ps3` folder are installed automatically when the game is launched.
 
 ## Controls
 
@@ -102,7 +102,19 @@ If the `saves\ps3\rpcs3` folder does not exist, RetroBat uses the `dev_hdd0` fol
 
 An `.iso` image goes as is in `roms\ps3`.
 
+To add updates or DLC, put their `.pkg` files in the `.ps3` folder of the game. An `.iso` image can also be stored in a `.ps3` folder with its `.pkg` files: `roms\ps3\My game.ps3\My game.iso`. The packages are installed at the next launch (see [**Add a PSN game**](playstation-3.md#add-a-psn-game)).
+
 ### Add a PSN game
+
+1. In `roms\ps3`, create a folder named after the game, ending with `.ps3`, for example `My game.ps3`.
+2. Put the game `.pkg` and its license (`.rap`, or `.edat`) in it, with its updates and DLC (`.pkg`, subfolders allowed).
+3. Update the game list, then launch the game.
+
+At first launch, RetroBat installs the packages in RPCS3 (game, then updates, then DLC), with a progress screen. A package added later is installed at the next launch.
+
+Keep the `.pkg` files in the folder: RetroBat uses them to find the game.
+
+#### **Other method: game installed in RPCS3**
 
 1. Run `rpcs3.exe` from the `emulators\rpcs3` folder.
 2. In the **File** menu, choose **Install Packages/Raps/Edats** and select the `.pkg` file of the game (and its `.rap` file if it has one).
@@ -144,13 +156,15 @@ By default, RetroBat applies the options set in its menu and ignores per-game co
 
 ## Known issues
 
-| Issue                                                                     | Solution                                                                                                                     |
-| ------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| "PS3 firmware is not installed" message                                   | Put `PS3UPDAT.PUP` in `bios`, or install the firmware by hand (see [Guides](playstation-3.md#install-the-firmware-by-hand)). |
-| At first launch, RPCS3 installs the firmware instead of starting the game | This is normal. Launch the game again once the installation is done.                                                         |
-| The first launch of a game is very long                                   | RPCS3 compiles the game the first time. Later launches are fast.                                                             |
-| No rumble                                                                 | Turn on **ENABLE RUMBLE**.                                                                                                   |
-| Cross and Circle are swapped to confirm                                   | Set **CONFIRM BUTTON**.                                                                                                      |
-| Xbox controller not recognized properly                                   | Turn on **DRIVERS > FORCE SDL DRIVER FOR GAMEPAD**.                                                                          |
-| My per-game settings made in RPCS3 are ignored                            | Choose **CONFIG TO USE**: GAME OVERRIDE.                                                                                     |
-| A `.psn` or `.m3u` game does not start                                    | Check the ID, and that the game is installed in `saves\ps3\rpcs3\dev_hdd0\game`.                                             |
+| Issue                                                                     | Solution                                                                                                                                     |
+| ------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| "PS3 firmware is not installed" message                                   | Put `PS3UPDAT.PUP` in `bios`, or install the firmware by hand (see [Guides](playstation-3.md#install-the-firmware-by-hand)).                 |
+| At first launch, RPCS3 installs the firmware instead of starting the game | This is normal. Launch the game again once the installation is done.                                                                         |
+| The first launch of a game is very long                                   | RPCS3 compiles the game the first time. Later launches are fast.                                                                             |
+| No rumble                                                                 | Turn on **ENABLE RUMBLE**.                                                                                                                   |
+| Cross and Circle are swapped to confirm                                   | Set **CONFIRM BUTTON**.                                                                                                                      |
+| Xbox controller not recognized properly                                   | Turn on **DRIVERS > FORCE SDL DRIVER FOR GAMEPAD**.                                                                                          |
+| My per-game settings made in RPCS3 are ignored                            | Choose **CONFIG TO USE**: GAME OVERRIDE.                                                                                                     |
+| A `.psn` or `.m3u` game does not start                                    | Check the ID, and that the game is installed in `saves\ps3\rpcs3\dev_hdd0\game`.                                                             |
+| "Missing PS3 license file" message                                        | The game or the update is protected: put the `.rap` file shown in the `.ps3` folder of the game.                                             |
+| "Unable to install the PS3 package" message                               | The package could not be installed: check the file. RetroBat tries again at the next launch. Details are in `emulators\rpcs3\log\RPCS3.log`. |

@@ -38,7 +38,7 @@ With Canary and Xenia Manager, RetroBat also writes in the console settings (`xc
 
 ## Which game format?
 
-<table><thead><tr><th width="165.25">Format</th><th>Notes</th></tr></thead><tbody><tr><td><strong>.iso</strong></td><td>Disc image. The most common format. A folder that contains an <code>.iso</code> image can also be launched: RetroBat uses the first image found.</td></tr><tr><td><strong>.xex</strong></td><td>Extracted game: launch the <code>default.xex</code> file of the game folder.</td></tr><tr><td><strong>.zar</strong></td><td>Game compressed into a single file (ZArchive), depending on the emulator.</td></tr><tr><td><strong>.xcp</strong></td><td>Xbox Live content package, depending on the emulator.</td></tr><tr><td><strong>.m3u</strong>, <strong>.xbox360</strong></td><td>Text file that gives the path of the game, for games without extension (Xbox Live Arcade, Games on Demand): see <a href="xbox-360.md#launching-an-xbox-live-arcade-or-games-on-demand-game">Guides</a>.</td></tr><tr><td>.decomp</td><td>PC port, see the <a href="../../others/recomp.md"><strong>Recompilations</strong></a> page.</td></tr></tbody></table>
+<table><thead><tr><th width="165.25">Format</th><th>Notes</th></tr></thead><tbody><tr><td><strong>.iso</strong></td><td>Disc image. The most common format. A folder that contains an <code>.iso</code> image can also be launched: RetroBat uses the first image found.</td></tr><tr><td><strong>.xex</strong></td><td>Extracted game (folder with a <code>default.xex</code> file). Add <code>.xex</code> at the end of the folder name (for example <code>Halo 3.xex</code>): it shows up as a single game. See the "<a href="xbox-360.md#adding-an-extracted-game"><strong>Adding an extracted game</strong></a>" guide.</td></tr><tr><td><strong>.zar</strong></td><td>Game compressed into a single file (ZArchive), depending on the emulator.</td></tr><tr><td><strong>.xcp</strong></td><td>Xbox Live content package, depending on the emulator.</td></tr><tr><td><strong>.m3u</strong>, <strong>.xbox360</strong></td><td>Text file that gives the path of the game, for games without extension (Xbox Live Arcade, Games on Demand): see <a href="xbox-360.md#launching-an-xbox-live-arcade-or-games-on-demand-game">Guides</a>.</td></tr><tr><td>.decomp</td><td>PC port, see the <a href="../../others/recomp.md"><strong>Recompilations</strong></a> page.</td></tr></tbody></table>
 
 `.zip` and `.7z` archives are not supported.
 
@@ -76,6 +76,15 @@ With a Xenia Manager game configuration, the folder set in Xenia Manager is used
 
 ## Guides
 
+### Adding an extracted game
+
+An extracted game is a folder that contains the `default.xex` file and the game files. If you drop it as is in `roms\xbox360`, all its `.xex` files show up in the list, often dozens of entries.
+
+1. Add `.xex` at the end of the game folder name: `roms\xbox360\Halo 3.xex\default.xex`
+2. Update the game list: the folder shows up as a single game, "Halo 3".
+
+If the game was already scraped under its old name, scrape it again.
+
 ### Launching an Xbox Live Arcade or Games on Demand game
 
 These games come as a series of folders, ending with a file without extension. For example, for Banjo-Tooie:
@@ -112,7 +121,7 @@ The profile must be in `saves\xbox360\xenia\content`, otherwise RetroBat ignores
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/image (576).png" alt=""><figcaption></figcaption></figure></div>
 
-At launch, RetroBat looks for the game in the Xenia Manager library (`Config\games.json`), by its file name. If the game has a configuration, RetroBat gives it to Xenia and does not apply its own options. Otherwise, the RetroBat options are used, as with Canary.
+At launch, RetroBat looks for the game in the Xenia Manager library (`Config\games.json`) by its full path. So add your games in Xenia Manager from `roms\xbox360`. If the game has a configuration, RetroBat gives it to Xenia and does not apply its own options. Otherwise, the RetroBat options are used, as with Canary.
 
 ### Xenia Edge per-game settings
 
@@ -124,4 +133,4 @@ Xenia Edge applies the per-game settings of its `config` folder (`<game ID>.conf
 
 ## Known issues
 
-<table><thead><tr><th width="359">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>The game does not start</td><td>Check the game state in the compatibility list, then try Edge, or change the video driver (<strong>DRIVERS > VIDEO</strong>).</td></tr><tr><td>The controller does not respond</td><td>Check <strong>CONTROLS > CONTROLLER TYPE</strong>: <strong>SDL</strong> for all controllers, <strong>XBOX CONTROLLER</strong> for Xbox controllers.</td></tr><tr><td>Players are not in the right order</td><td>The order is handled by Xenia: connect the controllers in player order before launching the game.</td></tr><tr><td>Stuttering at the start of a game</td><td>Shaders are compiled the first time: keep <strong>VIDEO > USE ASYNCHRONOUS SHADER COMPILATION</strong> enabled.</td></tr><tr><td>Invisible characters or objects</td><td>Enable <strong>EMULATION > REFRESH MEMORY PAGES STATE</strong> (Team Ninja games), or try <strong>VIDEO > READBACK RESOLVE</strong>.</td></tr><tr><td>RetroBat options are not applied with Edge</td><td>Enable <strong>EMULATION > IGNORE OPTIMIZED SETTINGS</strong> (see <a href="xbox-360.md#xenia-edge-per-game-settings">Guides</a>).</td></tr><tr><td>RetroBat options are not applied with Xenia Manager</td><td>The game has a configuration in Xenia Manager: set it up in Xenia Manager.</td></tr><tr><td>An Xbox Live Arcade game does not show up</td><td>Create an <code>.m3u</code> or <code>.xbox360</code> file (see <a href="xbox-360.md#launching-an-xbox-live-arcade-or-games-on-demand-game">Guides</a>).</td></tr></tbody></table>
+<table><thead><tr><th width="359">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>The game does not start</td><td>Check the game state in the compatibility list, then try Edge, or change the video driver (<strong>DRIVERS > VIDEO</strong>).</td></tr><tr><td>The controller does not respond</td><td>Check <strong>CONTROLS > CONTROLLER TYPE</strong>: <strong>SDL</strong> for all controllers, <strong>XBOX CONTROLLER</strong> for Xbox controllers.</td></tr><tr><td>Players are not in the right order</td><td>The order is handled by Xenia: connect the controllers in player order before launching the game.</td></tr><tr><td>Stuttering at the start of a game</td><td>Shaders are compiled the first time: keep <strong>VIDEO > USE ASYNCHRONOUS SHADER COMPILATION</strong> enabled.</td></tr><tr><td>Invisible characters or objects</td><td>Enable <strong>EMULATION > REFRESH MEMORY PAGES STATE</strong> (Team Ninja games), or try <strong>VIDEO > READBACK RESOLVE</strong>.</td></tr><tr><td>RetroBat options are not applied with Edge</td><td>Enable <strong>EMULATION > IGNORE OPTIMIZED SETTINGS</strong> (see <a href="xbox-360.md#xenia-edge-per-game-settings">Guides</a>).</td></tr><tr><td>RetroBat options are not applied with Xenia Manager</td><td>The game has a configuration in Xenia Manager: set it up in Xenia Manager.</td></tr><tr><td>An Xbox Live Arcade game does not show up</td><td>Create an <code>.m3u</code> or <code>.xbox360</code> file (see <a href="xbox-360.md#launching-an-xbox-live-arcade-or-games-on-demand-game">Guides</a>).</td></tr><tr><td>Dozens of entries (<code>default.xex</code>, <code>dash.xex</code>…) show up for a single game</td><td>Add <code>.xex</code> at the end of the game folder name (see the "<a href="xbox-360.md#adding-an-extracted-game"><strong>Adding an extracted game</strong></a>" guide).</td></tr><tr><td>"Unable to find default.xex or iso file in the folder" error</td><td>The <code>.xex</code> folder contains neither <code>default.xex</code> nor an <code>.iso</code> image. For an Xbox Live Arcade game, use an <code>.m3u</code> file.</td></tr></tbody></table>
