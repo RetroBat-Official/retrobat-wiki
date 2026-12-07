@@ -83,7 +83,7 @@ Dolphin swaps discs on its own when the game asks for it. You can also do it wit
 
 RetroBat configures your controllers automatically, for Dolphin and lr-dolphin, up to 4 players. Supported: XInput controllers (Xbox…), DualShock 4, DualSense, Switch Pro, most SDL controllers, and **real GameCube controllers** connected through an adapter ([see below](gamecube.md#using-a-real-gamecube-controller-adapter)).
 
-<table><thead><tr><th width="230.25">RetroBat controller</th><th>GameCube controller</th></tr></thead><tbody><tr><td>Face buttons</td><td>A / B / X / Y (depending on the selected layout, <a href="gamecube.md#button-layout">see below</a>)</td></tr><tr><td>R1</td><td>Z</td></tr><tr><td>L2 / R2</td><td>L / R triggers</td></tr><tr><td>Left stick</td><td>Main stick</td></tr><tr><td>Right stick</td><td>C-stick</td></tr><tr><td>D-pad</td><td>D-pad</td></tr><tr><td>START</td><td>START</td></tr></tbody></table>
+<table><thead><tr><th width="230.25">RetroBat controller</th><th>GameCube controller</th></tr></thead><tbody><tr><td>Face buttons</td><td>A / B / X / Y (depending on the selected layout, <a href="gamecube.md#button-layout">see below</a>)</td></tr><tr><td>R1</td><td>Z</td></tr><tr><td>L3 / R3</td><td>Main stick / C-stick at half range while the button is held (Dolphin only), for example to walk</td></tr><tr><td>L2 / R2</td><td>L / R triggers</td></tr><tr><td>Left stick</td><td>Main stick</td></tr><tr><td>Right stick</td><td>C-stick</td></tr><tr><td>D-pad</td><td>D-pad</td></tr><tr><td>START</td><td>START</td></tr></tbody></table>
 
 ### Button layout
 

@@ -22,7 +22,7 @@ The engine has changed a lot, and each game was written for a specific OpenBOR v
 
 ## Which emulator should I choose?
 
-<table><thead><tr><th width="234.5">Emulator</th><th>Strengths</th><th>Limitations</th></tr></thead><tbody><tr><td><strong>libretro: anybor</strong> (default)</td><td>Contains about thirty engine versions and automatically picks the one of the game. Save states, special move macros, rumble.</td><td>—</td></tr><tr><td><strong>openbor</strong></td><td>The official OpenBOR engine, recent version provided by RetroBat.</td><td>Games written for an older version may not work properly. No save states.</td></tr><tr><td><strong>openbor-specific-version</strong></td><td>Runs the game with an OpenBOR version you installed yourself (see <a href="open-beats-of-rage.md#using-a-specific-openbor-version">Guides</a>).</td><td>Controllers and settings are set up in OpenBOR.</td></tr></tbody></table>
+<table><thead><tr><th width="234.5">Emulator</th><th>Strengths</th><th>Limitations</th></tr></thead><tbody><tr><td><strong>libretro: anybor</strong> (default)</td><td>Contains more than 350 engine versions and automatically picks the one of the game. Save states, special move macros, rumble.</td><td>—</td></tr><tr><td><strong>openbor</strong></td><td>The official OpenBOR engine, recent version provided by RetroBat.</td><td>Games written for an older version may not work properly. No save states.</td></tr><tr><td><strong>openbor-specific-version</strong></td><td>Runs the game with an OpenBOR version you installed yourself (see <a href="open-beats-of-rage.md#using-a-specific-openbor-version">Guides</a>).</td><td>Controllers and settings are set up in OpenBOR.</td></tr></tbody></table>
 
 Keep **anybor**: it is the easiest, as it finds the engine version by itself. If a game does not work, try forcing its version (see [Guides](open-beats-of-rage.md#choosing-the-engine-version-anybor)), then the **openbor** emulator.
 
@@ -88,8 +88,8 @@ Some games are distributed with their own `OpenBOR.exe`. Copy the whole game fol
 
 anybor detects the engine version from the game data. If the detection is wrong:
 
-* Give the version between square brackets at the end of the file name, for example `My game [4086].pak`. It is the same tag as for openbor-specific-version.
-* Or select the version in **EMULATION > ENGINE BUILD**.
+* Give the version between square brackets at the end of the file name, for example `My game [4086].pak`. It is the same tag as for openbor-specific-version. Every version of the core is recognized.
+* Or select the version in **EMULATION > ENGINE BUILD**, which offers the most common versions.
 
 The game documentation, or the page you downloaded it from, usually gives the OpenBOR version used.
 
@@ -103,19 +103,20 @@ RetroBat copies the game to the `Paks` folder of this version before running it 
 
 ### Other useful options
 
-| Option                                     | Effect                                                                                                       |
-| ------------------------------------------ | ------------------------------------------------------------------------------------------------------------ |
-| **EMULATION > ENGINE BUILD** (anybor)      | Forces the OpenBOR version used for the game.                                                                |
-| **VIDEO > ADJUST FOR 4:3 CRT TV** (anybor) | Fits high resolution or widescreen games inside a 640x480 frame with black borders. Only useful on a CRT TV. |
-| **SHADER SET** (openbor)                   | OpenBOR picture filters: Bilinear, HQ2X, Scanlines…                                                          |
-| **GAME ASPECT RATIO** (openbor)            | **STRETCH** stretches the picture to the whole screen.                                                       |
-| **DECORATIONS** (openbor)                  | Shows a bezel around the picture.                                                                            |
+| Option                                     | Effect                                                                                                 |
+| ------------------------------------------ | ------------------------------------------------------------------------------------------------------ |
+| **EMULATION > ENGINE BUILD** (anybor)      | Forces the OpenBOR version used for the game.                                                          |
+| **VIDEO > ADJUST FOR 4:3 CRT TV** (anybor) | Fits the games in a frame suited to a CRT TV. Enabled automatically when **CRT SCREEN OUTPUT** is set. |
+| **SHADER SET** (openbor)                   | OpenBOR picture filters: Bilinear, HQ2X, Scanlines…                                                    |
+| **GAME ASPECT RATIO** (openbor)            | **STRETCH** stretches the picture to the whole screen.                                                 |
+| **DECORATIONS** (openbor)                  | Shows a bezel around the picture.                                                                      |
 
 ## Known issues
 
-| Issue                                                          | Solution                                                                                     |
-| -------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| The game crashes, displays incorrectly or does not start       | It needs another engine version: give it in the file name (`[4086]`) or in **ENGINE BUILD**. |
-| An `.exe` game does not start with anybor                      | The game folder must contain `data\models.txt` or a `Paks` folder with a `.pak` file.        |
-| The buttons do not match those of openbor                      | Set **BUTTON LAYOUT** to **OPENBOR STANDALONE**.                                             |
-| With openbor-specific-version, the controller does not respond | RetroBat does not configure specific versions: set the keys in the OpenBOR menu.             |
+| Issue                                                          | Solution                                                                                                                                             |
+| -------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| The game crashes, displays incorrectly or does not start       | It needs another engine version: give it in the file name (`[4086]`) or in **ENGINE BUILD**.                                                         |
+| The version given in the file name is ignored                  | The number matches no version of the core: anybor goes back to automatic detection. Check the number, or select a close version in **ENGINE BUILD**. |
+| An `.exe` game does not start with anybor                      | The game folder must contain `data\models.txt` or a `Paks` folder with a `.pak` file.                                                                |
+| The buttons do not match those of openbor                      | Set **BUTTON LAYOUT** to **OPENBOR STANDALONE**.                                                                                                     |
+| With openbor-specific-version, the controller does not respond | RetroBat does not configure specific versions: set the keys in the OpenBOR menu.                                                                     |

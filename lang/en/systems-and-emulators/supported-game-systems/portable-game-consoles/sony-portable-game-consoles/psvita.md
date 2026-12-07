@@ -4,7 +4,7 @@ description: Sony
 
 # PlayStation Vita
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/image (4) (1) (1).png" alt="" width="563"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (4) (1) (1).png" alt="" width="375"><figcaption></figcaption></figure></div>
 
 ## Overview
 
@@ -203,16 +203,16 @@ Vita3K can save settings for each game. By default, RetroBat ignores them and ap
 
 ### Other useful options
 
-| Option                                  | Effect                                                                                                                                   |
-| --------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| **INTERNAL RESOLUTION**                 | Increases the rendering resolution (up to 8X). Native resolution is 960x544.                                                             |
-| **EMULATION > LANGUAGE**                | Language of the emulated console. By default, it is the RetroBat language.                                                               |
-| **EMULATION > FPS HACK**                | Runs some 30 fps games at 60 fps.                                                                                                        |
-| **VIDEO > MEMORY MAPPING**              | Vulkan only. Improves performance and fixes many graphical issues, but may be unstable on some GPUs.                                     |
-| **VIDEO > RENDERER ACCURACY**           | **HIGH** (default) or **STANDARD**, faster but less accurate.                                                                            |
-| **DRIVERS > VIDEO**                     | Vulkan (default) or OpenGL.                                                                                                              |
-| **AUDIO > NGS AUDIO SUPPORT**           | Audio library used by many games. Disable only if a game crashes or has audio issues.                                                    |
-| **MODULES > MODULES MANAGEMENT METHOD** | **AUTOMATIC** lets Vita3K choose the firmware modules to load (recommended). **EMULATOR SETTINGS** keeps the modules selected in Vita3K. |
+| Option                                  | Effect                                                                                                                                                                   |
+| --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **INTERNAL RESOLUTION**                 | Increases the rendering resolution (up to 8X). Native resolution is 960x544.                                                                                             |
+| **EMULATION > LANGUAGE**                | Language of the emulated console. By default, it is the RetroBat language.                                                                                               |
+| **EMULATION > VBLANK FREQUENCY**        | Speeds up the emulated display rate (120 to 240 Hz, or **SCREEN REFRESH RATE**). Only for games running at 60 frames per second (60 FPS patch): the others run too fast. |
+| **VIDEO > MEMORY MAPPING**              | Vulkan only. Improves performance and fixes many graphical issues, but may be unstable on some GPUs.                                                                     |
+| **VIDEO > RENDERER ACCURACY**           | **HIGH** (default) or **STANDARD**, faster but less accurate.                                                                                                            |
+| **DRIVERS > VIDEO**                     | Vulkan (default) or OpenGL.                                                                                                                                              |
+| **AUDIO > NGS AUDIO SUPPORT**           | Audio library used by many games. Disable only if a game crashes or has audio issues.                                                                                    |
+| **MODULES > MODULES MANAGEMENT METHOD** | **AUTOMATIC** lets Vita3K choose the firmware modules to load (recommended). **EMULATOR SETTINGS** keeps the modules selected in Vita3K.                                 |
 
 ## Known issues
 

@@ -64,8 +64,8 @@ The CD-i controller has a d-pad (or a thumbpad) moving a cursor and two action b
 | RetroBat controller | same\_cdi | zcdi          | OpenCDi  |
 | ------------------- | --------- | ------------- | -------- |
 | D-pad, left stick   | Cursor    | Cursor        | Cursor   |
-| SOUTH               | Button 2  | Button 2      | Button 2 |
-| EAST                | Button 1  | Button 1      | Button 1 |
+| SOUTH               | Button 2  | Button 1      | Button 1 |
+| EAST                | Button 1  | Button 2      | Button 2 |
 | NORTH               | —         | Button 1      | —        |
 | WEST                | —         | Buttons 1 + 2 | Button 2 |
 | START               | —         | —             | Button 1 |
