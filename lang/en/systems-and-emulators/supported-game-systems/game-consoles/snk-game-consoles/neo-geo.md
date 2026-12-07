@@ -84,7 +84,7 @@ The Neo Geo has 4 buttons, **A**, **B**, **C** and **D**, lined up from left to 
 
 **geolith core**: **CONTROLS > 4-PLAYER MODE** turns on the NEO-FTC1B multitap for the few 4-player games. It only works with the **MVS (ARCADE)** system type and the **JAPAN** or **ASIA** region.
 
-**Raine**: **CONTROLS > USE HAT AND STICK** also moves the player with the d-pad (on by default).
+**Raine**: **CONTROLS > USE HAT AND STICK** also moves the player with the d-pad (on by default). **CONTROLS > TEST/SERVICE ON L3/R3** (on by default) removes Test and Service from the controller.
 
 **FBNeo (standalone)** and **MAME**: see the [**FinalBurn Neo**](../../arcade/final-burn-neo.md) and [**MAME**](../../arcade/mame.md) pages.
 

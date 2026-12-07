@@ -96,14 +96,7 @@ The buttons use the Xbox names (A = bottom button). With a Nintendo layout pad, 
 
 #### Keyboard
 
-| Key    | Function                            |
-| ------ | ----------------------------------- |
-| 1 / 5  | Player 1 Start / Coin               |
-| 2 / 6  | Player 2 Start / Coin               |
-| 0 / 9  | Test / Service                      |
-| Arrows | Steering, gas (Up) and brake (Down) |
-| Z / X  | Gear up / Gear down                 |
-| C      | Card In                             |
+<table><thead><tr><th width="97.75">Key</th><th>Function</th></tr></thead><tbody><tr><td>1 / 5</td><td>Player 1 Start / Coin</td></tr><tr><td>2 / 6</td><td>Player 2 Start / Coin</td></tr><tr><td>0 / 9</td><td>Test / Service (without a controller, or with <strong>TEST/SERVICE ON L3/R3</strong> turned off)</td></tr><tr><td>Arrows</td><td>Steering, gas (Up) and brake (Down)</td></tr><tr><td>Z / X</td><td>Gear up / Gear down</td></tr><tr><td>C</td><td>Card In</td></tr></tbody></table>
 
 The game-specific keys are the xemu-chihiro defaults (for example Space for the Virtua Cop 3 pedal and the Ghost Squad weapon change, W A S D + arrows for Gundam). They can be changed in the xemu-chihiro input menu.
 
@@ -136,6 +129,8 @@ A wheel used as player 1 controller drives with the same bindings as a gamepad (
 
 Controls must be set up directly in CXBX-Reloaded emulator in `\emulators\cxbx-reloaded` folder.
 
+Test and Service are on **F1** and **F2** on the keyboard only. These keys are fixed in CXBX-Reloaded, with no setting. **F1** also opens the CXBX menu and **F2** changes the pixel shader rendering. To play with a controller, prefer xemu-chihiro.
+
 <div align="left"><figure><img src="https://i.imgur.com/W2oGLGE.png" alt=""><figcaption></figcaption></figure></div>
 
 For Teknoparrot, controls are managed in a similar way to other Teknoparrot games: [details here](../teknoparrot.md#controls)
@@ -164,8 +159,8 @@ Usually the .xbe file ending with t (e.g.`vc3_t.xbe`) is used to run the test me
 
 The Test menu contains options that can be adjusted within the game itself, such as aligning the crosshair for lightgun games and changing the difficulty.&#x20;
 
-* **On xemu-chihiro**: access the test menu with 9 and 0 on your keyboard
-* **On cxbx**: run the .xbe file ending with "t" to enter the test menu.
+* **xemu-chihiro**: **R3** (Test) and **L3** (Service) on the controller, or `0` and `9` on the keyboard (without a controller, or with **CONTROLS > TEST/SERVICE ON L3/R3** turned off).
+* **CXBX**: **F1** (Test) and **F2** (Service) on the keyboard, or run the `.xbe` file ending with "t" to start directly in the test menu.
 
 <div align="left"><figure><img src="https://i.imgur.com/V1mJQyY.png" alt=""><figcaption></figcaption></figure></div>
 

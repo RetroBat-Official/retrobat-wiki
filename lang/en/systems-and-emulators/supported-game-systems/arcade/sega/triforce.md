@@ -86,16 +86,19 @@ To configure your controllers yourself, turn off **AUTOCONFIGURE CONTROLLERS**.
 
 Some games get stuck at startup, wait for cabinet hardware that isn't there (F-Zero seat motor, Mario Kart GP 2 camera, cabinet link…) or slow down. RetroBat offers patches for these games, in the game options, under **GAME PATCHES**:
 
-<table><thead><tr><th width="272.75">Game</th><th>Patches</th></tr></thead><tbody><tr><td>F-Zero AX</td><td>Disable the motor setup (rev D or rev E, depending on your version).</td></tr><tr><td>F-Zero AX Monster Ride</td><td>Disable the motor, bypass the Cycraft seat, fix slowdowns.</td></tr><tr><td>Mario Kart Arcade GP</td><td>Loop fix, skip the cabinet link, fix slowdowns, skip the boot check.</td></tr><tr><td>Mario Kart Arcade GP 2</td><td>Disable the camera (NamCam), loop fix, slowdown fix, skip the cabinet link and boot checks (US or JAP versions).</td></tr><tr><td>Virtua Striker 4 / Ver. 2006</td><td>Bypass boot (2006 version: US or JAP).</td></tr></tbody></table>
+<table><thead><tr><th width="272.75">Game</th><th>Patches</th></tr></thead><tbody><tr><td>F-Zero AX</td><td>Skip the motor setup: <strong>REV. D</strong> or <strong>REV. E</strong>, depending on your game revision (Dolphin, lr-dolphin and dolphin-triforce).</td></tr><tr><td>F-Zero AX Monster Ride</td><td>Disable the motor, bypass the Cycraft seat, fix slowdowns.</td></tr><tr><td>Mario Kart Arcade GP</td><td>Loop fix, skip the cabinet link, fix slowdowns, skip the boot check.</td></tr><tr><td>Mario Kart Arcade GP 2</td><td>Disable the camera (NamCam), loop fix, slowdown fix, skip the cabinet link and boot checks (US or JAP versions).</td></tr><tr><td>Virtua Striker 4 / Ver. 2006</td><td>Bypass boot (2006 version: US or JAP).</td></tr></tbody></table>
 
-All patches are off by default: only turn on the ones matching your game and its version.
+In **AUTO**, RetroBat turns on the patches each game needs, depending on the emulator and the game region. Dolphin and lr-dolphin only offer the patches useful on these emulators (cabinet link, boot checks, Cycraft seat, F-Zero AX motor); dolphin-triforce offers the full list. Patches are rewritten at each start: set them in **GAME PATCHES**, not in Dolphin.
+
+**F-Zero AX**: without a patch, the game stays stuck on the **Motor Setup** screen (steering motor test). Choose your game revision in **GAME PATCHES > F-ZERO AX SKIP MOTOR SETUP** (**REV. D** or **REV. E**). This patch is not turned on in AUTO: a wrong revision changes the game code and can make it crash.
 
 ## Known issues
 
-| Issue                                                   | Solution                                                                                 |
-| ------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| The game is stuck on a check or error screen at startup | Turn on the matching patch in **GAME PATCHES** (see [Guides](triforce.md#game-patches)). |
-| The test menu doesn't open with Dolphin                 | Put `segaboot.gcm` in `bios\triforce`.                                                   |
-| The controls don't match the game                       | Pick the right **CONTROLLER LAYOUT** in the game options.                                |
-| A game doesn't work with Dolphin                        | Try **dolphin-triforce**.                                                                |
-| lr-dolphin doesn't start the game                       | lr-dolphin doesn't read .zip or .7z games: extract them, or use Dolphin.                 |
+| Issue                                                   | Solution                                                                                               |
+| ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| The game is stuck on a check or error screen at startup | Turn on the matching patch in **GAME PATCHES** (see [Guides](triforce.md#game-patches)).               |
+| F-Zero AX stays stuck on the Motor Setup screen         | Choose your game revision (**REV. D** or **REV. E**) in **GAME PATCHES > F-ZERO AX SKIP MOTOR SETUP**. |
+| The test menu doesn't open with Dolphin                 | Put `segaboot.gcm` in `bios\triforce`.                                                                 |
+| The controls don't match the game                       | Pick the right **CONTROLLER LAYOUT** in the game options.                                              |
+| A game doesn't work with Dolphin                        | Try **dolphin-triforce**.                                                                              |
+| lr-dolphin doesn't start the game                       | lr-dolphin doesn't read .zip or .7z games: extract them, or use Dolphin.                               |

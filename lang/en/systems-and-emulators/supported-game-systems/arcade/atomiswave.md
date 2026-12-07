@@ -42,7 +42,7 @@ RetroBat offers three emulators: the **flycast** libretro core (default), standa
 
 RetroBat sets up the controllers for the three emulators. The controls shared by every game:
 
-<table><thead><tr><th width="174">Cabinet</th><th>Controller</th></tr></thead><tbody><tr><td>Joystick</td><td>D-pad, left stick</td></tr><tr><td>Start</td><td>START</td></tr><tr><td>Coin</td><td>SELECT</td></tr><tr><td>Test</td><td>R3 (with the service menu enabled, see <a href="atomiswave.md#service-menu-and-test-menu"><strong>Guides</strong></a>)</td></tr><tr><td>Service</td><td>L3 (with the service menu enabled, see <a href="atomiswave.md#service-menu-and-test-menu"><strong>Guides</strong></a>)</td></tr></tbody></table>
+<table><thead><tr><th width="174">Cabinet</th><th>Controller</th></tr></thead><tbody><tr><td>Joystick</td><td>D-pad, left stick</td></tr><tr><td>Start</td><td>START</td></tr><tr><td>Coin</td><td>SELECT</td></tr><tr><td>Test</td><td>R3 (<strong>CONTROLS > TEST/SERVICE ON L3/R3</strong> option, on by default)</td></tr><tr><td>Service</td><td>L3 (<strong>CONTROLS > TEST/SERVICE ON L3/R3</strong> option, on by default</td></tr></tbody></table>
 
 * **flycast core** and **Flycast**: the position of the action buttons is defined game by game, to match the cabinet layout. The files used are `libretro_flycast_atomiswave.yml` (core) and `flycast_Arcade.yml` (Flycast), see the [**Emulator specific controller configuration**](../../../controllers/controller-configuration.md#adapting-the-controls-without-disabling-autoconfiguration) page. **CONTROLS > CONTROLLER LAYOUT** picks another layout when the file offers one.
 * **Flycast**: **CONTROLS > USE DPAD** moves the analog controls to the d-pad.
@@ -89,8 +89,7 @@ Demul save states stay in Demul: they do not show up in the save state manager.
 
 The cabinet test menu sets the number of credits, the difficulty, the number of rounds, and checks the controls.
 
-1. Enable **EMULATION > SERVICE MODE** (flycast core) or **EMULATION > ENABLE SERVICE MENU** (Flycast). With Demul, the buttons are always active.
-2. In game, press **R3** (Test) to open the menu, then browse with the cabinet buttons. **L3** (Service) adds a service credit.
+In game, press **R3** (Test) to open the menu. In the menu, **L3** (Service) selects the line and **R3** confirms. Outside the menu, **L3** adds a service credit. These buttons work with every emulator; **CONTROLS > TEST/SERVICE ON L3/R3**, on by default, removes them from the controller.
 
 <div align="left"><figure><img src="../../../.gitbook/assets/image (592).png" alt="" width="563"><figcaption></figcaption></figure></div>
 

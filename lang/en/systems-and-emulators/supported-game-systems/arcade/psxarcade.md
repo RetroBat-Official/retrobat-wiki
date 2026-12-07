@@ -8,13 +8,7 @@ The **PSX Arcade** system gathers the arcade boards built around PlayStation har
 
 The main boards:
 
-| Board                                       | Publisher                                                         | Example games                                                                |
-| ------------------------------------------- | ----------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| **ZN-1**, **ZN-2**                          | Capcom                                                            | Street Fighter EX, Star Gladiator, Rival Schools, Strider 2, Tech Romancer   |
-| ZN-1 (other publishers)                     | Taito (FX-1), Tecmo, Atlus, Raizing, Video System, Acclaim, Atari | Ray Storm, G-Darius, Dead or Alive, Fighting Layer, Brave Blade, Beastorizer |
-| **System 11**, **System 12**                | Namco                                                             | Tekken, Tekken 2, Tekken 3, Soul Edge, Soul Calibur, Point Blank 2, Ehrgeiz  |
-| **G-Net**                                   | Taito                                                             | Psychic Force 2012, Chaos Heat, Zoku Otenamihaiken                           |
-| **GV**, **GQ**, **System 573**, **Twinkle** | Konami                                                            | Dance Dance Revolution, beatmania IIDX, Simpsons Bowling                     |
+<table><thead><tr><th width="210.25">Board</th><th width="229.5">Publisher</th><th>Example games</th></tr></thead><tbody><tr><td><strong>ZN-1</strong>, <strong>ZN-2</strong></td><td>Capcom</td><td>Street Fighter EX, Star Gladiator, Rival Schools, Strider 2, Tech Romancer</td></tr><tr><td><strong>ZN-1 (other publishers)</strong></td><td>Taito (FX-1), Tecmo, Atlus, Raizing, Video System, Acclaim, Atari</td><td>Ray Storm, G-Darius, Dead or Alive, Fighting Layer, Brave Blade, Beastorizer</td></tr><tr><td><strong>System 11</strong>, <strong>System 12</strong></td><td>Namco</td><td>Tekken, Tekken 2, Tekken 3, Soul Edge, Soul Calibur, Point Blank 2, Ehrgeiz</td></tr><tr><td><strong>G-Net</strong></td><td>Taito</td><td>Psychic Force 2012, Chaos Heat, Zoku Otenamihaiken</td></tr><tr><td><strong>GV</strong>, <strong>GQ</strong>, <strong>System 573</strong>, <strong>Twinkle</strong></td><td>Konami</td><td>Dance Dance Revolution, beatmania IIDX, Simpsons Bowling</td></tr></tbody></table>
 
 RetroBat offers five emulators: **ArcadeDuck** (default), **PSXMame**, **Zinc**, the **mame** libretro core and **MAME**. This system replaces the former **Zinc** system: since RetroBat 8.4.0, the games in `roms\zinc` are moved automatically to `roms\psxarcade`.
 
@@ -57,11 +51,15 @@ A game that works with one emulator does not necessarily work with another.
 
 RetroBat sets up the controllers for every emulator. Default button layout (ArcadeDuck, mame core, MAME):
 
-<table><thead><tr><th width="232.75">Cabinet</th><th>Controller</th></tr></thead><tbody><tr><td>Joystick</td><td>D-pad, left stick</td></tr><tr><td>Buttons 1 to 4</td><td>WEST, SOUTH, EAST, NORTH</td></tr><tr><td>Buttons 5, 6</td><td>L1, R1</td></tr><tr><td>Start</td><td>START</td></tr><tr><td>Coin</td><td>SELECT</td></tr><tr><td>Test</td><td>R3</td></tr><tr><td>Service</td><td>L3</td></tr></tbody></table>
+<table><thead><tr><th width="182.75">Cabinet</th><th>Controller</th></tr></thead><tbody><tr><td>Joystick</td><td>D-pad, left stick</td></tr><tr><td>Buttons 1 to 4</td><td>WEST, SOUTH, EAST, NORTH</td></tr><tr><td>Buttons 5, 6</td><td>L1, R1</td></tr><tr><td>Start</td><td>START</td></tr><tr><td>Coin</td><td>SELECT</td></tr><tr><td>Test</td><td>R3 (mame core: <code>0</code> key on the keyboard)</td></tr><tr><td>Service</td><td>L3 (mame core: <code>9</code> key on the keyboard)</td></tr></tbody></table>
+
+**CONTROLS > TEST/SERVICE ON L3/R3** (on by default) removes Test and Service from the controller.
+
+
 
 * **ArcadeDuck**: up to 4 players. The controls of each game come from the ArcadeDuck database (joysticks, light guns, trackballs, cabinet menu buttons). The button positions are set in `arcadeduck.yml` (for example Tekken 3: punches on WEST and NORTH, kicks on SOUTH and EAST, Tag on R1), and **CONTROLS > CONTROLLER LAYOUT** picks the layout (gamepad, 6 or 8 buttons). See the [**Arcade Guide**](../../arcade-guide.md#arcade-controls) page.
-* **PSXMame**: buttons 1 to 4 on SOUTH, EAST, WEST, NORTH, buttons 5 and 6 on L1 and R1. **L3 + R3**: service. **SELECT + EAST**: pause. **CONTROLS > CONTROLLER PROFILE > GAME SPECIFIC** uses the game file in `emulators\psxmame\ctrlr` (`<game>.cfg`) when it exists. **ANALOG TO D-PAD** uses the left stick as a d-pad.
-* **Zinc**: 2 players. **CONTROLS > CONTROLLER CONFIGURATION METHOD**: dynamic profile (default), pre-defined files from the `emulators\zinc\cfg` folder, or no configuration. **CONTROLS > CONTROL SCHEME** picks the dynamic profile: standard, Street Fighter, Soul Edge or Tekken. Zinc uses the left stick for movement: **CONTROLS > USE DPAD** switches to the d-pad.
+* **PSXMame**: buttons 1 to 4 on SOUTH, EAST, WEST, NORTH, buttons 5 and 6 on L1 and R1. **R3**: Test, **L3**: Service (or `0` / `9` on the keyboard). **SELECT + EAST**: pause. **CONTROLS > CONTROLLER PROFILE > GAME SPECIFIC** uses the game file in `emulators\psxmame\ctrlr` (`<game>.cfg`) when it exists. **ANALOG TO D-PAD** uses the left stick as a d-pad.
+* **Zinc**: 2 players. **R3**: Test, **L3**: Service (player 1). **CONTROLS > CONTROLLER CONFIGURATION METHOD**: dynamic profile (default), pre-defined files from the `emulators\zinc\cfg` folder, or no configuration. **CONTROLS > CONTROL SCHEME** picks the dynamic profile: standard, Street Fighter, Soul Edge or Tekken. Zinc uses the left stick for movement: **CONTROLS > USE DPAD** switches to the d-pad.
 * **mame core**, **MAME**: MAME per-game configuration, see the [**MAME controller mapping**](../../../controllers/specific_mapping/mame64-controller-mapping.md) page.
 
 ### Light guns
@@ -111,7 +109,7 @@ If the `.chd` shows up in the game list, launching it starts the game it belongs
 
 ### Test menu
 
-In game, **R3** (Test) opens the cabinet test menu (credits, difficulty, controls) and **L3** (Service) adds a service credit, with ArcadeDuck, the mame core and MAME. On the keyboard: `0` (Test) and `9` (Service) with ArcadeDuck.
+In game, **R3** (Test) opens the cabinet test menu (credits, difficulty, controls) and **L3** (Service) adds a service credit, with ArcadeDuck, PSXMame, Zinc and MAME. On the keyboard: `0` (Test) and `9` (Service) with ArcadeDuck, PSXMame and the mame core. The mame core has no Test / Service on the controller. **CONTROLS > TEST/SERVICE ON L3/R3**, on by default, removes them from the controller.
 
 ### Games compatible with Zinc
 

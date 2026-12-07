@@ -64,6 +64,8 @@ In most games, only the directions and button 1 are used (the sword in Dragon's 
 
 For flight games, the **CONTROLS > INVERT UP AND DOWN** option swaps up and down.
 
+With Hypseus, **CONTROLS > TEST/SERVICE ON L3/R3** (on by default) removes Test and Service from the controller; the `0` and `9` keys on the keyboard stay active.
+
 With **daphne**, RetroBat doesn't configure the controller: the game is played with the keyboard.
 
 To configure the Hypseus keys yourself, turn off **AUTOCONFIGURE CONTROLLERS**.

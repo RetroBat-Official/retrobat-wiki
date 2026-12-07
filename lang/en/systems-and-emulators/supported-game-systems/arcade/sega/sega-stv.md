@@ -4,7 +4,7 @@ description: Sega
 
 # Sega Titan-Video
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/image (609).png" alt="" width="376"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (609).png" alt="" width="251"><figcaption></figcaption></figure></div>
 
 ## Overview
 
@@ -69,9 +69,9 @@ The kronos core, the mednafen\_saturn core, Mednafen, the mame core and MAME use
 
 <table><thead><tr><th width="234">Cabinet</th><th>Controller</th></tr></thead><tbody><tr><td>Joystick</td><td>D-pad, left stick</td></tr><tr><td>Start</td><td>START</td></tr><tr><td>Coin</td><td>SELECT</td></tr><tr><td>Test / Service</td><td>R3 / L3 (mame cores: keyboard, see below)</td></tr></tbody></table>
 
-* **mednafen\_saturn**, **mame** and **mame2003\_plus cores**: button placement is defined per game, to match the cabinet layout (default: buttons 1 to 4 on WEST, SOUTH, EAST, NORTH, buttons 5 and 6 on L1 and R1). **CONTROLS > CONTROLLER LAYOUT** selects the layout for an arcade stick (6 or 8 buttons). Files used: `libretro_mednafen_saturn_segastv.yml` (mednafen\_saturn core), `libretro_mame.yml` (mame and mame2003\_plus cores), see the [**MAME controller mapping**](../../../../controllers/specific_mapping/mame64-controller-mapping.md) page.
-* **kronos core**: buttons 1 to 4 on SOUTH, EAST, WEST, NORTH; 6-button games: WEST, NORTH, L1, SOUTH, EAST, R1. Test and Service are on by default; **EMULATION > ENABLE SERVICE MENU** turns them off.
-* **Mednafen**: cabinet buttons on the Saturn pad buttons, adjustable with **CONTROLS > BUTTON LAYOUT** and **CONTROLS > INVERT TRIGGERS AND SHOULDERS**. Test and Service also on `0` and `9` on the keyboard.
+* **mednafen\_saturn**, **mame** and **mame2003\_plus cores**: button placement is defined per game, to match the cabinet layout (default: buttons 1 to 4 on WEST, SOUTH, EAST, NORTH, buttons 5 and 6 on L1 and R1). **CONTROLS > CONTROLLER LAYOUT** selects the layout for an arcade stick (6 or 8 buttons). Files used: `libretro_mednafen_saturn_segastv.yml` (mednafen\_saturn core), `libretro_mame.yml` (mame and mame2003\_plus cores), see the [**MAME controller mapping**](../../../../controllers/specific_mapping/mame64-controller-mapping.md) page. With the mednafen\_saturn core, **CONTROLS > TEST/SERVICE ON L3/R3** removes Test and Service from the controller.
+* **kronos core**: buttons 1 to 4 on SOUTH, EAST, WEST, NORTH; 6-button games: WEST, NORTH, L1, SOUTH, EAST, R1. Test and Service are on by default; Test and Service are on by default; **CONTROLS > TEST/SERVICE ON L3/R3** removes them from the controller.
+* **Mednafen**: cabinet buttons on the Saturn pad buttons, adjustable with **CONTROLS > BUTTON LAYOUT** and **CONTROLS > INVERT TRIGGERS AND SHOULDERS**. Test and Service also on `0` and `9` on the keyboard; **CONTROLS > TEST/SERVICE ON L3/R3** removes them from the controller (the keyboard stays active).
 * **MAME**: cabinet buttons in controller order. Test and Service also on `0` and `9` on the keyboard; **CONTROLS > TEST/SERVICE ON L3/R3** removes them from the controller.
 * **mame2016**, **mame2014**, **mame2010**, **mame2003 cores**: default core configuration, no per-game placement.
 * **mame cores** (all versions): Test and Service are not on the controller; with the mame core, use `0` (Test) and `9` (Service) on the keyboard.
@@ -90,6 +90,8 @@ All emulators use the default RetroBat hotkeys (save, load, screenshot…). For 
 
 The cabinet test menu lets you set credits, difficulty or check the controls. In game, press **R3** (Test); **L3** (Service) adds a service credit. With the mame cores, use the keyboard (see [**Controls**](sega-stv.md#controls)).
 
+With the other emulators, **CONTROLS > TEST/SERVICE ON L3/R3**, on by default, removes Test and Service from the controller.
+
 <div align="left"><figure><img src="../../../../.gitbook/assets/image (610).png" alt=""><figcaption></figcaption></figure></div>
 
 ### BIOS region
@@ -106,4 +108,4 @@ The region changes the language and sometimes the game content (texts, censorshi
 
 ## Known issues
 
-<table><thead><tr><th width="345.25">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>The kronos core does not start the game</td><td>Check <code>stvbios.zip</code> in <code>bios</code> (or <code>bios\kronos</code>), and OpenGL 4.3 support of the graphics card.</td></tr><tr><td>Mednafen does not start the game</td><td>Copy <code>epr-20091.ic8</code>, <code>epr-17952a.ic8</code> and <code>epr-17954a.ic8</code> (from <code>stvbios.zip</code>) to the root of <code>bios</code>.</td></tr><tr><td>The mednafen_saturn core, the mame core or MAME does not start the game</td><td>Put <code>stvbios.zip</code> in <code>bios</code>: <code>bios\kronos</code> is only used by the kronos core.</td></tr><tr><td>Astra Superstars, Decathlete, Final Fight Revenge, Steep Slope Sliders, Tecmo World Cup '98 or Touryuu Densetsu Elan Doree do not work with Mednafen</td><td>These games are not supported by Mednafen: use the kronos core or the mame core.</td></tr><tr><td>A game does not start with an older mame core</td><td>Use the romset of the core's MAME version, or the mame core.</td></tr><tr><td>Test and Service do not respond with the kronos core</td><td>Check that <strong>EMULATION > ENABLE SERVICE MENU</strong> is not turned off.</td></tr></tbody></table>
+<table><thead><tr><th width="345.25">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>The kronos core does not start the game</td><td>Check <code>stvbios.zip</code> in <code>bios</code> (or <code>bios\kronos</code>), and OpenGL 4.3 support of the graphics card.</td></tr><tr><td>Mednafen does not start the game</td><td>Copy <code>epr-20091.ic8</code>, <code>epr-17952a.ic8</code> and <code>epr-17954a.ic8</code> (from <code>stvbios.zip</code>) to the root of <code>bios</code>.</td></tr><tr><td>The mednafen_saturn core, the mame core or MAME does not start the game</td><td>Put <code>stvbios.zip</code> in <code>bios</code>: <code>bios\kronos</code> is only used by the kronos core.</td></tr><tr><td>Astra Superstars, Decathlete, Final Fight Revenge, Steep Slope Sliders, Tecmo World Cup '98 or Touryuu Densetsu Elan Doree do not work with Mednafen</td><td>These games are not supported by Mednafen: use the kronos core or the mame core.</td></tr><tr><td>A game does not start with an older mame core</td><td>Use the romset of the core's MAME version, or the mame core.</td></tr><tr><td>Test and Service do not respond with the kronos core</td><td>Check that <strong>CONTROLS > TEST/SERVICE ON L3/R3</strong> is not turned off.</td></tr></tbody></table>
