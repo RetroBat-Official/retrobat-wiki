@@ -16,8 +16,6 @@ description: Nintendo / GeoStudio
 3DSen est un logiciel payant : il n'est pas fourni avec RetroBat.
 {% endhint %}
 
-{% embed url="http://www.geodstudio.net" %}
-
 ## En bref
 
 <table><thead><tr><th width="276.5"></th><th></th></tr></thead><tbody><tr><td><strong>Dossier des jeux</strong></td><td><code>roms\nes3d</code></td></tr><tr><td><strong>Extensions</strong></td><td>.3dsen</td></tr><tr><td><strong>Émulateur par défaut</strong></td><td>3dsen</td></tr><tr><td><strong>BIOS</strong></td><td>Aucun</td></tr><tr><td><strong>Configuration des manettes</strong></td><td>Non, à faire dans 3DSen</td></tr><tr><td><strong>Sauvegardes instantanées</strong></td><td>Non</td></tr><tr><td><strong>RetroAchievements</strong></td><td>Non</td></tr><tr><td><strong>Jeu en réseau</strong></td><td>Non</td></tr></tbody></table>
@@ -90,6 +88,3 @@ RetroBat ne configure pas les manettes de 3DSen : réglez-les une fois dans les 
 ## Problèmes connus
 
 <table><thead><tr><th width="289">Problème</th><th>Solution</th></tr></thead><tbody><tr><td>Rien ne se lance</td><td>3DSen n'est pas dans <code>emulators\3dsen</code>, ou la première ligne du <code>.3dsen</code> ne correspond pas au nom de l'exécutable.</td></tr><tr><td>3DSen s'ouvre sur sa liste de jeux</td><td>Le jeu n'est pas lié à sa ROM : voir <a href="nes-3d.md#lier-les-jeux-a-leur-rom"><strong>Lier les jeux à leur ROM</strong></a>.</td></tr><tr><td>La manette ne fait rien</td><td>Réglez la manette dans les options de 3DSen.</td></tr></tbody></table>
-
-<figure><img src="../../../../.gitbook/assets/UEfJvcM.png" alt=""><figcaption></figcaption></figure>
-
