@@ -19,6 +19,24 @@ Le fichier est créé dans le dossier `saves`, sous le nom `retrobat-support-AAA
 
 <div align="left"><figure><img src="../.gitbook/assets/image (881).png" alt=""><figcaption></figcaption></figure></div>
 
+## EmulationStation affiche un écran noir, se fige ou s'affiche mal sur un PC portable avec deux cartes graphiques
+
+Sur certains PC portables avec un GPU intégré (Intel / AMD) et un GPU dédié (NVIDIA / AMD), EmulationStation peut afficher un écran noir, se figer ou mal s'afficher. Demandez à Windows de lancer EmulationStation sur le GPU dédié :
+
+1. Ouvrez les **Paramètres** Windows > **Système > Affichage > Graphiques**.
+2. Cliquez sur **Parcourir** et choisissez `RetroBat\emulationstation\emulationstation.exe`.
+3. Cliquez sur **Options**, choisissez **Hautes performances** (votre GPU dédié), puis **Enregistrer**.
+4. Relancez RetroBat.
+
+Si un émulateur a le même problème, faites de même avec son exe (dans `RetroBat\emulators\<émulateur>`).
+
+{% hint style="info" %}
+**Astuce :** le choix du GPU peut aussi se faire dans l'application du pilote graphique, et un réglage fait là peut passer avant celui de Windows.
+
+* **Panneau de configuration NVIDIA** : **Gérer les paramètres 3D > Paramètres de programme**, ajoutez `emulationstation.exe`, réglez **Processeur graphique préféré** sur **Processeur NVIDIA haute performance**.
+* **AMD Software** : les anciennes versions (Radeon Settings) ont une page **Graphiques commutables** ; les versions récentes utilisent le réglage Windows ci-dessus.
+{% endhint %}
+
 ## Fichier es\_input "propre"
 
 Si vous rencontrez des problèmes de configuration de vos manettes ou que ces dernières fonctionnent bizaremment, vous pouvez copier le fichier ci-dessous dans le dossier `retrobat\emulationstation\.emulationstation` afin de réinitialiser la configuration de vos manettes.
