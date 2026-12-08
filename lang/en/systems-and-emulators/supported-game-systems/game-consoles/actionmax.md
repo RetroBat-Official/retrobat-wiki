@@ -4,6 +4,8 @@ description: Worlds of Wonder
 
 # Actionmax
 
+<div align="left"><figure><img src="../../../.gitbook/assets/actionmax.png" alt="" width="375"><figcaption></figcaption></figure></div>
+
 ## Overview
 
 The **Action Max** is a console by Worlds of Wonder, released in 1987. It has no game processor: games are VHS tapes, played by a VCR connected to the console. The player shoots at the TV with a light gun, and a sensor stuck on the screen detects the light flashes in the video to count the points. It disappeared as early as 1988.
