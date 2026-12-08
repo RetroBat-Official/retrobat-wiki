@@ -4,6 +4,8 @@ description: Worlds of Wonder
 
 # Actionmax
 
+<div align="left"><figure><img src="../../../.gitbook/assets/actionmax.png" alt="" width="375"><figcaption></figcaption></figure></div>
+
 ## Présentation
 
 L'**Action Max** est une console de Worlds of Wonder, sortie en 1987. Elle ne contient pas de processeur de jeu : les jeux sont des cassettes VHS, lues par un magnétoscope branché à la console. Le joueur tire au pistolet sur la télévision, et un capteur collé sur l'écran détecte les flashs lumineux de la vidéo pour compter les points. Elle disparaît dès 1988.

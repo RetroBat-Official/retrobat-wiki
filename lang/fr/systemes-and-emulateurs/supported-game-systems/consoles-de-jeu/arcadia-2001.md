@@ -4,44 +4,54 @@ description: Emerson Radio
 
 # Arcadia 2001 (Home Arcade)
 
-<div align="left"><figure><picture><source srcset="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/91d85c7849cc550b0cac4e75cb8e0923d3b61b5e/art/logos/arcadia-w.svg" media="(prefers-color-scheme: dark)"><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/52ff37c9e265587d006945a2ba695b5a962b3a3d/art/logos/arcadia.svg" alt=""></picture><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (890).png" alt="" width="300"><figcaption></figcaption></figure></div>
 
-Console de jeu - Durée de vie : 1982 - 1984
+## Présentation
+
+L'**Arcadia 2001** (Emerson, 1982) est une console à cartouches construite autour du processeur Signetics 2650. Elle a connu plus d'une trentaine de variantes sous d'autres marques (Bandai Arcadia au Japon, Hanimex, Leonardo…), compatibles entre elles. Ses manettes associent un disque directionnel, deux boutons latéraux et un pavé de 12 touches, dans lequel on glisse un cache propre à chaque jeu.
 
 {% embed url="https://fr.wikipedia.org/wiki/Home_Arcade" %}
 
-## Informations
+## En bref
 
-<table data-header-hidden><thead><tr><th width="197"></th><th></th><th data-hidden></th></tr></thead><tbody><tr><td><strong>Émulateurs</strong></td><td><ul><li>libretro: amiarcadia</li><li>libretro: mame</li><li>mame64</li></ul></td><td></td></tr><tr><td><strong>Dossier des jeux</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c1">📁</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> arcadia</td><td></td></tr><tr><td><strong>Extensions</strong></td><td>.bin .zip .7z</td><td></td></tr><tr><td><strong>Groupe</strong></td><td>MESS</td><td></td></tr><tr><td><strong>Modèles émulés</strong></td><td>arcadia</td><td></td></tr><tr><td><strong>Softlists</strong></td><td>arcadia</td><td></td></tr><tr><td><strong>Types de média</strong></td><td>cartouche</td><td></td></tr></tbody></table>
+<table><thead><tr><th width="291.5"></th><th></th></tr></thead><tbody><tr><td><strong>Dossier des jeux</strong></td><td><code>roms\arcadia</code></td></tr><tr><td><strong>Extensions</strong></td><td>.bin .zip .7z</td></tr><tr><td><strong>Émulateur par défaut</strong></td><td>libretro: amiarcadia</td></tr><tr><td><strong>BIOS</strong></td><td>Aucun</td></tr><tr><td><strong>Configuration des manettes</strong></td><td>Automatique, tous les émulateurs</td></tr><tr><td><strong>Sauvegardes instantanées</strong></td><td>libretro: amiarcadia</td></tr><tr><td><strong>RetroAchievements</strong></td><td>libretro: amiarcadia</td></tr><tr><td><strong>Jeu en réseau</strong></td><td>Non</td></tr></tbody></table>
 
-## Fonctionnalités
+## Quel émulateur choisir ?
 
-<table><thead><tr><th width="245">Succès Rétro</th><th width="221.25">Parties en Réseau</th><th>Auto configuration des contrôles</th></tr></thead><tbody><tr><td>lr-amiarcadia: OUI<br>MAME: NON</td><td>lr-amiarcadia: NON<br>MAME: NON</td><td>lr-amiarcadia: OUI<br>MAME: NON</td></tr></tbody></table>
+<table><thead><tr><th width="181.25">Émulateur</th><th width="141.5">Pour qui ?</th><th>Points forts</th><th>Limites</th></tr></thead><tbody><tr><td><strong>libretro: amiarcadia</strong> (défaut)</td><td>Tout le monde</td><td>Sauvegardes instantanées, RetroAchievements, scintillement réduit.</td><td>—</td></tr><tr><td><strong>libretro: mame</strong></td><td>Utilisateurs de MAME</td><td>Toutes les variantes de la console.</td><td>Pas de sauvegardes instantanées.</td></tr><tr><td><strong>mame64</strong> (MAME)</td><td>Utilisateurs de MAME</td><td>MAME autonome.</td><td>Pas de sauvegardes instantanées.</td></tr></tbody></table>
+
+**En cas de doute, gardez libretro: amiarcadia.**
 
 ## BIOS
 
-<table><thead><tr><th width="209.55555555555557">Fichier BIOS</th><th width="189">Dossier</th><th>md5</th></tr></thead><tbody><tr><td>arcadia.xml</td><td><code>\bios\mame\hash</code></td><td></td></tr><tr><td>ar_bios.zip</td><td><code>\bios</code></td><td>37e9746f4491aa2df9a83729d1a93620</td></tr></tbody></table>
+Aucun BIOS n'est nécessaire. Avec MAME, la liste des cartouches `arcadia.xml` peut être placée dans `bios\mame\hash`.
+
+## Quel format de jeu ?
+
+<table><thead><tr><th width="259">Format</th><th>Description</th></tr></thead><tbody><tr><td><strong>.bin</strong></td><td>Image de la cartouche.</td></tr><tr><td><strong>.zip</strong>, <strong>.7z</strong></td><td>Cartouche compressée.</td></tr></tbody></table>
 
 ## Contrôles
 
-| Retrobat                                              | Arcadia 2001 |
-| ----------------------------------------------------- | ------------ |
-| START                                                 | 0            |
-| SELECT                                                | 9            |
-| D-PAD                                                 | Stick        |
-| Stick analogique gauche                               | Stick        |
-| Stick analogique droit                                |              |
-| ![](<../../../.gitbook/assets/image (33).png>)        | 4            |
-| ![](<../../../.gitbook/assets/image (20) (1).png>)    | 2            |
-| ![](<../../../.gitbook/assets/image (7) (1) (1).png>) | 1            |
-| ![](<../../../.gitbook/assets/image (35).png>)        | 3            |
-| L1                                                    | 6            |
-| R1                                                    | 5            |
-| L2                                                    | 8            |
-| R2                                                    | 7            |
-| L3                                                    | 0            |
-| R3                                                    | 9            |
+RetroBat configure automatiquement les manettes. Avec libretro: amiarcadia :
 
-## Information spécifique du système
+<table><thead><tr><th width="331.5">Manette RetroBat</th><th>Arcadia 2001</th></tr></thead><tbody><tr><td>Croix directionnelle, stick gauche</td><td>Disque directionnel</td></tr><tr><td>SUD</td><td>1</td></tr><tr><td>EST</td><td>2</td></tr><tr><td>OUEST</td><td>3</td></tr><tr><td>NORD</td><td>4</td></tr><tr><td>R1</td><td>5</td></tr><tr><td>L1</td><td>6</td></tr><tr><td>R2</td><td>7</td></tr><tr><td>L2</td><td>8</td></tr><tr><td>START</td><td>0</td></tr><tr><td>SELECT</td><td>9</td></tr></tbody></table>
 
-Aucune information spécifique.
+### Raccourcis
+
+Les cores libretro utilisent les raccourcis standards de RetroArch. MAME utilise les raccourcis communs de RetroBat. Voir la page [**Raccourcis**](../../../navigation/hotkeys.md).
+
+## Dossiers
+
+| Contenu                                    | Dossier                             |
+| ------------------------------------------ | ----------------------------------- |
+| Core amiarcadia : sauvegardes instantanées | `saves\arcadia\libretro.amiarcadia` |
+
+## Guides
+
+### Autres options utiles
+
+<table><thead><tr><th width="356.5">Option</th><th>Effet</th></tr></thead><tbody><tr><td><strong>ÉMULATION > RÉGION</strong></td><td>PAL (par défaut) ou NTSC. Passez en NTSC pour les jeux américains et japonais s'ils tournent trop lentement.</td></tr><tr><td><strong>VIDÉO > DÉMULTIPLEXAGE DES SPRITES</strong></td><td>Réduit le scintillement des sprites (activé par défaut).</td></tr></tbody></table>
+
+## Problèmes connus
+
+<table><thead><tr><th width="351.5">Problème</th><th>Solution</th></tr></thead><tbody><tr><td>Les sprites scintillent</td><td>Vérifiez que <strong>DÉMULTIPLEXAGE DES SPRITES</strong> est activé (libretro: amiarcadia).</td></tr><tr><td>Le jeu tourne trop lentement ou trop vite</td><td>Changez <strong>RÉGION</strong> (PAL ou NTSC).</td></tr></tbody></table>
