@@ -4,44 +4,52 @@ description: Emerson Radio
 
 # Arcadia 2001
 
-<div align="left"><figure><picture><source srcset="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/91d85c7849cc550b0cac4e75cb8e0923d3b61b5e/art/logos/arcadia-w.svg" media="(prefers-color-scheme: dark)"><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/52ff37c9e265587d006945a2ba695b5a962b3a3d/art/logos/arcadia.svg" alt=""></picture><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (857).png" alt="" width="300"><figcaption></figcaption></figure></div>
 
-Game Console - Lifespan: 1982 - 1984
+## Overview
+
+The **Arcadia 2001** (Emerson, 1982) is a cartridge console built around the Signetics 2650 CPU. It had more than thirty variants under other brands (Bandai Arcadia in Japan, Hanimex, Leonardo…), compatible with each other. Its controllers combine a directional disc, two side buttons and a 12-key keypad, in which each game's overlay is inserted.
 
 {% embed url="https://en.wikipedia.org/wiki/Arcadia_2001" %}
 
-## Information
+## At a glance
 
-<table data-header-hidden><thead><tr><th width="191"></th><th></th><th data-hidden></th></tr></thead><tbody><tr><td><strong>Emulators</strong></td><td><ul><li>libretro-amiarcadia</li><li>libretroo: mame</li><li>mame64</li></ul></td><td></td></tr><tr><td><strong>Games Location</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c1">📁</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> arcadia</td><td></td></tr><tr><td><strong>File extensions</strong></td><td>.bin .zip .7z</td><td></td></tr><tr><td><strong>Group</strong></td><td>MESS</td><td></td></tr><tr><td><strong>Emulated Model</strong></td><td>arcadia</td><td></td></tr><tr><td><strong>Softlists available</strong></td><td>arcadia</td><td></td></tr><tr><td><strong>Media Types</strong></td><td>cartridge</td><td></td></tr></tbody></table>
+<table><thead><tr><th width="289"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\arcadia</code></td></tr><tr><td><strong>Extensions</strong></td><td>.bin .zip .7z</td></tr><tr><td><strong>Default emulator</strong></td><td>libretro: amiarcadia</td></tr><tr><td><strong>BIOS</strong></td><td>None</td></tr><tr><td><strong>Controller setup</strong></td><td>Automatic, every emulator</td></tr><tr><td><strong>Save states</strong></td><td>libretro: amiarcadia</td></tr><tr><td><strong>RetroAchievements</strong></td><td>libretro: amiarcadia</td></tr><tr><td><strong>Netplay</strong></td><td>No</td></tr></tbody></table>
 
-## System Features
+## Which emulator should I use?
 
-<table><thead><tr><th width="245">Retroachievements</th><th width="200">Netplay</th><th>Controller autoconfig</th></tr></thead><tbody><tr><td>lr-amiarcadia: YES<br>MAME: NO</td><td>lr-amiarcadia: NO<br>MAME: NO</td><td>lr-amiarcadia: YES<br>MAME: NO</td></tr></tbody></table>
+<table><thead><tr><th width="146.5">Emulator</th><th width="138">For whom?</th><th>Strengths</th><th>Limitations</th></tr></thead><tbody><tr><td><strong>libretro: amiarcadia</strong> (default)</td><td>Everyone</td><td>Save states, RetroAchievements, reduced flickering.</td><td>—</td></tr><tr><td><strong>libretro: mame</strong></td><td>MAME users</td><td>Every variant of the console.</td><td>No save states.</td></tr><tr><td><strong>mame64</strong> (MAME)</td><td>MAME users</td><td>Standalone MAME.</td><td>No save states.</td></tr></tbody></table>
+
+**When in doubt, keep libretro: amiarcadia.**
 
 ## BIOS
 
-<table><thead><tr><th width="209.55555555555557">bios file</th><th width="189">Folder</th><th>md5</th></tr></thead><tbody><tr><td>arcadia.xml</td><td><code>\bios\mame\hash</code></td><td></td></tr><tr><td>ar_bios.zip</td><td><code>\bios</code></td><td>37e9746f4491aa2df9a83729d1a93620</td></tr></tbody></table>
+No BIOS is needed. With MAME, the `arcadia.xml` cartridge list can be put in `bios\mame\hash`.
+
+## Which game format?
+
+<table><thead><tr><th width="204">Format</th><th>Description</th></tr></thead><tbody><tr><td><strong>.bin</strong></td><td>Cartridge image.</td></tr><tr><td><strong>.zip</strong>, <strong>.7z</strong></td><td>Compressed cartridge.</td></tr></tbody></table>
 
 ## Controls
 
-| Retrobat Button                                    | Arcadia 2001 key |
-| -------------------------------------------------- | ---------------- |
-| START                                              | 0                |
-| SELECT                                             | 9                |
-| D-PAD                                              | Stick            |
-| Left analog stick                                  | Stick            |
-| Right analog stick                                 |                  |
-| ![](<../../../.gitbook/assets/image (48).png>)     | 4                |
-| ![](<../../../.gitbook/assets/image (30).png>)     | 2                |
-| ![](<../../../.gitbook/assets/image (16) (1).png>) | 1                |
-| ![](<../../../.gitbook/assets/image (50).png>)     | 3                |
-| L1                                                 | 6                |
-| R1                                                 | 5                |
-| L2                                                 | 8                |
-| R2                                                 | 7                |
-| L3                                                 | 0                |
-| R3                                                 | 9                |
+RetroBat sets up the controllers automatically. With libretro: amiarcadia:
 
-## Specific system information
+<table><thead><tr><th width="292.75">RetroBat controller</th><th>Arcadia 2001</th></tr></thead><tbody><tr><td>D-pad, left stick</td><td>Directional disc</td></tr><tr><td>SOUTH</td><td>1</td></tr><tr><td>EAST</td><td>2</td></tr><tr><td>WEST</td><td>3</td></tr><tr><td>NORTH</td><td>4</td></tr><tr><td>R1</td><td>5</td></tr><tr><td>L1</td><td>6</td></tr><tr><td>R2</td><td>7</td></tr><tr><td>L2</td><td>8</td></tr><tr><td>START</td><td>0</td></tr><tr><td>SELECT</td><td>9</td></tr></tbody></table>
 
-There is no specific System information documented here yet.
+### Hotkeys
+
+The libretro cores use the standard RetroArch hotkeys. MAME uses the common RetroBat hotkeys. See the [**Hotkeys**](../../../navigation/hotkeys.md) page.
+
+## Folders
+
+<table><thead><tr><th width="290.25">Content</th><th>Folder</th></tr></thead><tbody><tr><td>amiarcadia core: save states</td><td><code>saves\arcadia\libretro.amiarcadia</code></td></tr></tbody></table>
+
+## Guides
+
+### Other useful options
+
+<table><thead><tr><th width="286.5">Option</th><th>Effect</th></tr></thead><tbody><tr><td><strong>EMULATION > REGION</strong></td><td>PAL (default) or NTSC. Switch to NTSC for American and Japanese games if they run too slow.</td></tr><tr><td><strong>VIDEO > SPRITE DEMULTIPLEX</strong></td><td>Reduces sprite flickering (enabled by default).</td></tr></tbody></table>
+
+## Known issues
+
+<table><thead><tr><th width="310.25">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>Sprites flicker</td><td>Check that <strong>SPRITE DEMULTIPLEX</strong> is enabled (libretro: amiarcadia).</td></tr><tr><td>The game runs too slow or too fast</td><td>Change <strong>REGION</strong> (PAL or NTSC).</td></tr></tbody></table>

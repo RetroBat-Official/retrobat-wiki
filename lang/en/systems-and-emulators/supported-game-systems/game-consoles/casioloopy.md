@@ -4,38 +4,42 @@ description: Casio
 
 # Casio Loopy
 
-<div align="left"><figure><picture><source srcset="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/5e8d8070cabfa15865e3d2a2b873bb55ec1e1768/art/logos/loopy.svg" media="(prefers-color-scheme: dark)"><img src="../../../.gitbook/assets/loopy.png" alt="" width="375"></picture><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (859).png" alt="" width="300"><figcaption></figcaption></figure></div>
 
-Game console - Lifespan: 1995 - 1998
+## Overview
+
+The **Casio Loopy** (Casio, 1995) is a 32-bit console released only in Japan and aimed at girls. It has a built-in thermal printer that prints stickers from game pictures. About ten cartridges were released, along with the Magical Shop add-on that captures pictures from a video source.
 
 {% embed url="https://en.wikipedia.org/wiki/Casio_Loopy" %}
 
-## Information
+## At a glance
 
-<table data-header-hidden><thead><tr><th width="198"></th><th></th><th data-hidden></th></tr></thead><tbody><tr><td><strong>Emulators</strong></td><td><ul><li>libretro: mame</li><li>mame64</li></ul></td><td></td></tr><tr><td><strong>Games Location</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c1">📁</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> loopy</td><td></td></tr><tr><td><strong>File extensions</strong></td><td>.bin .zip</td><td></td></tr><tr><td><strong>Group</strong></td><td>MESS</td><td></td></tr><tr><td><strong>Softlists available</strong></td><td>casloopy</td><td></td></tr><tr><td><strong>Media Types</strong></td><td>cartridge</td><td></td></tr></tbody></table>
+<table><thead><tr><th width="244"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\loopy</code></td></tr><tr><td><strong>Extensions</strong></td><td>.bin .zip</td></tr><tr><td><strong>Default emulator</strong></td><td>libretro: mame</td></tr><tr><td><strong>BIOS</strong></td><td><code>casloopy.zip</code></td></tr><tr><td><strong>Controller setup</strong></td><td>Automatic, every emulator</td></tr><tr><td><strong>Save states</strong></td><td>No</td></tr><tr><td><strong>RetroAchievements</strong></td><td>No</td></tr><tr><td><strong>Netplay</strong></td><td>No</td></tr></tbody></table>
 
-## System Features
+## Which emulator should I use?
 
-<table><thead><tr><th width="245">Retroachievements</th><th width="200">Netplay</th><th>Controller autoconfig</th></tr></thead><tbody><tr><td>NO</td><td>NO</td><td>NO</td></tr></tbody></table>
+<table><thead><tr><th width="141.5">Emulator</th><th width="138.75">For whom?</th><th>Strengths</th><th>Limitations</th></tr></thead><tbody><tr><td><strong>libretro: mame</strong> (default)</td><td>Everyone</td><td>RetroArch menu.</td><td>No sound nor printer, no save states.</td></tr><tr><td><strong>mame64</strong> (MAME)</td><td>MAME users</td><td>Standalone MAME, always up to date.</td><td>Same limitations.</td></tr></tbody></table>
+
+**When in doubt, keep libretro: mame.**
 
 ## BIOS
 
-<table><thead><tr><th width="159">Bios file</th><th width="209.03610108303252">Folder</th><th>md5</th></tr></thead><tbody><tr><td>casloopy.xml</td><td><code>\bios\mame\hash</code></td><td></td></tr><tr><td>casloopy.zip</td><td><code>\bios</code></td><td>See below</td></tr></tbody></table>
+<table><thead><tr><th width="132.75">File</th><th width="153">Folder</th><th>Content</th><th>Used by</th></tr></thead><tbody><tr><td><code>casloopy.zip</code></td><td><code>bios</code></td><td><code>hd6437021.lsi302</code>, <code>hn62434fa.lsi352</code></td><td>Every emulator (required)</td></tr><tr><td><code>casloopy.xml</code></td><td><code>bios\mame\hash</code></td><td>MAME cartridge list</td><td>Every emulator</td></tr></tbody></table>
 
-### Content of BIOS file
+## Which game format?
 
-```
-casloopy.zip
-- hd6437021.lsi302
-- hn62434fa.lsi352
-```
+<table><thead><tr><th width="155.25">Format</th><th>Description</th></tr></thead><tbody><tr><td><strong>.bin</strong></td><td>Cartridge image.</td></tr><tr><td><strong>.zip</strong></td><td>Compressed cartridge, or romset from the MAME <code>casloopy</code> software list.</td></tr></tbody></table>
 
 ## Controls
 
-{% hint style="danger" %}
-In construction
-{% endhint %}
+RetroBat sets up the controllers automatically.
 
-## Specific system information
+<table><thead><tr><th width="220.25">RetroBat controller</th><th>Casio Loopy</th></tr></thead><tbody><tr><td>D-pad</td><td>D-pad</td></tr><tr><td>WEST</td><td>A</td></tr><tr><td>SOUTH</td><td>B</td></tr><tr><td>EAST</td><td>C</td></tr><tr><td>NORTH</td><td>D</td></tr><tr><td>L1 / R1</td><td>L / R</td></tr><tr><td>START</td><td>Start</td></tr></tbody></table>
 
-There is no specific System information documented here yet.
+### Hotkeys
+
+The libretro core uses the standard RetroArch hotkeys. MAME uses the common RetroBat hotkeys. See the [**Hotkeys**](../../../navigation/hotkeys.md) page.
+
+## Known issues
+
+<table><thead><tr><th width="229">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>No sound</td><td>The console sound is not emulated by MAME yet.</td></tr><tr><td>The game does not start</td><td><code>casloopy.zip</code> is missing in <code>bios</code>, or it does not match the MAME version.</td></tr></tbody></table>

@@ -4,52 +4,46 @@ description: Entex
 
 # Adventure Vision
 
-<div align="left"><figure><img src="https://i.imgur.com/8lVhiHK.png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (855).png" alt="" width="563"><figcaption></figcaption></figure></div>
 
-Game Console - Lifespan: 1982 - 1983
+## Overview
+
+The **Adventure Vision** (Entex, 1982) is a tabletop console with a built-in screen. Its display is unique: a column of 40 red LEDs and a fast spinning mirror draw a 150 x 40 dot picture. It was sold for less than two years and only got four games: Defender, Super Cobra, Space Force and Turtles.
 
 {% embed url="https://en.wikipedia.org/wiki/Entex_Adventure_Vision" %}
 
-## Information
+## At a glance
 
-<table data-header-hidden><thead><tr><th width="224"></th><th></th></tr></thead><tbody><tr><td><strong>Emulators</strong></td><td><ul><li>Libretro: mame</li><li>mame64</li></ul></td></tr><tr><td><strong>File folder</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> advision</td></tr><tr><td><strong>File extension</strong></td><td>.bin .zip .7z</td></tr><tr><td><strong>Group</strong></td><td>MESS</td></tr><tr><td><strong>Emulated Model</strong></td><td>advision</td></tr><tr><td><strong>Softlists available</strong></td><td>advision</td></tr><tr><td><strong>Media Types</strong></td><td>cartridge</td></tr></tbody></table>
+<table><thead><tr><th width="235.25"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\advision</code></td></tr><tr><td><strong>Extensions</strong></td><td>.bin .zip .7z</td></tr><tr><td><strong>Default emulator</strong></td><td>libretro: mame</td></tr><tr><td><strong>BIOS</strong></td><td><code>advision.zip</code></td></tr><tr><td><strong>Controller setup</strong></td><td>Automatic, every emulator</td></tr><tr><td><strong>Save states</strong></td><td>libretro: mame; MAME with hotkeys</td></tr><tr><td><strong>RetroAchievements</strong></td><td>No</td></tr><tr><td><strong>Netplay</strong></td><td>libretro: mame</td></tr></tbody></table>
 
-## System Features
+## Which emulator should I use?
 
-<table><thead><tr><th width="245">Retroachievements</th><th width="200">Netplay</th><th>Controller autoconfig</th></tr></thead><tbody><tr><td>NO</td><td>NO</td><td>NO</td></tr></tbody></table>
+<table><thead><tr><th width="150.25">Emulator</th><th width="143.25">For whom?</th><th>Strengths</th><th>Limitations</th></tr></thead><tbody><tr><td><strong>libretro: mame</strong> (default)</td><td>Everyone</td><td>RetroArch menu, save states, netplay.</td><td>—</td></tr><tr><td><strong>mame64</strong> (MAME)</td><td>MAME users</td><td>Standalone MAME, always up to date.</td><td>Save states with hotkeys.</td></tr></tbody></table>
 
-## Bios Information
+**When in doubt, keep libretro: mame.**
 
-<table><thead><tr><th width="187">bios file</th><th width="192">Folder</th><th>md5</th></tr></thead><tbody><tr><td>advision.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>advision.xml</td><td><code>bios\mame\hash</code></td><td></td></tr></tbody></table>
+## BIOS
 
-### Content of BIOS file
+<table><thead><tr><th width="142.75">File</th><th width="153.75">Folder</th><th>Content</th><th>Used by</th></tr></thead><tbody><tr><td><code>advision.zip</code></td><td><code>bios</code></td><td><code>ins8048-11kdp_n.u5</code>, <code>cop411l-kcn_n.u8</code></td><td>Every emulator (required)</td></tr><tr><td><code>advision.xml</code></td><td><code>bios\mame\hash</code></td><td>MAME cartridge list</td><td>Every emulator</td></tr></tbody></table>
 
-```
-advision.zip
-- b225__ins8048-11kdp_n.u5 "5729638bd856c475678467a353bd921c"
-- b8223__cop411l-kcn_n.u8 "fc5e71445e4947a9d00eedbc66b13a8f"
-```
+## Which game format?
+
+<table><thead><tr><th width="115.25">Format</th><th>Description</th></tr></thead><tbody><tr><td><strong>.bin</strong></td><td>Cartridge image.</td></tr><tr><td><strong>.zip</strong>, <strong>.7z</strong></td><td>Compressed cartridge, or romset from the MAME <code>advision</code> software list.</td></tr></tbody></table>
 
 ## Controls
 
-| Retrobat Button                                    | Adventure Vision key |
-| -------------------------------------------------- | -------------------- |
-| START                                              | START                |
-| SELECT                                             | SELECT               |
-| D-PAD                                              | D'PAD                |
-| Left analog stick                                  |                      |
-| Right analog stick                                 |                      |
-| ![](<../../../.gitbook/assets/image (48).png>)     | Y                    |
-| ![](<../../../.gitbook/assets/image (30).png>)     | B                    |
-| ![](<../../../.gitbook/assets/image (16) (1).png>) | A                    |
-| ![](<../../../.gitbook/assets/image (50).png>)     | X                    |
-| L1                                                 | L1                   |
-| R1                                                 | R1                   |
-| L2                                                 | L2                   |
-| R2                                                 | R2                   |
-| L3                                                 | L3                   |
-| R3                                                 | R3                   |
+RetroBat sets up the controllers automatically for every emulator. The console has a joystick and four buttons in a diamond, numbered 1 to 4.
 
-## Specific system information
+<table><thead><tr><th width="187.75">RetroBat controller</th><th>Adventure Vision</th></tr></thead><tbody><tr><td>D-pad</td><td>Joystick</td></tr><tr><td>NORTH</td><td>Button 1 (up)</td></tr><tr><td>EAST</td><td>Button 2 (right)</td></tr><tr><td>SOUTH</td><td>Button 3 (down)</td></tr><tr><td>WEST</td><td>Button 4 (left)</td></tr></tbody></table>
 
-There is no specific System information documented here yet.
+### Hotkeys
+
+The libretro core uses the standard RetroArch hotkeys. MAME uses the common RetroBat hotkeys. See the [**Hotkeys**](../../../navigation/hotkeys.md) page.
+
+## Folders
+
+<table><thead><tr><th width="266.5">Content</th><th>Folder</th></tr></thead><tbody><tr><td>mame core: save states</td><td><code>saves\advision\libretro.mame</code></td></tr><tr><td>MAME: save states</td><td><code>saves\mame\states</code></td></tr></tbody></table>
+
+## Known issues
+
+<table><thead><tr><th width="241.5">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>The game does not start</td><td><code>advision.zip</code> is missing in <code>bios</code>, or it does not match the MAME version.</td></tr></tbody></table>
