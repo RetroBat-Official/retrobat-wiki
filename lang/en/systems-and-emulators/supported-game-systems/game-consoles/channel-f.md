@@ -4,28 +4,90 @@ description: Fairchild
 
 # Channel F
 
-<div align="left"><figure><picture><source srcset="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/91d85c7849cc550b0cac4e75cb8e0923d3b61b5e/art/logos/channelf-w.svg" media="(prefers-color-scheme: dark)"><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/52ff37c9e265587d006945a2ba695b5a962b3a3d/art/logos/channelf.svg" alt=""></picture><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (861).png" alt="" width="427"><figcaption></figcaption></figure></div>
 
-Game Console - Lifespan: 1976 - 1983
+## Overview
+
+The **Channel F** (Fairchild, 1976) is the first cartridge console built around a microprocessor, the Fairchild F8. Its controllers have a unique shape: a handle topped by a cap that you push, pull, tilt and twist. The console has four buttons (TIME, MODE, HOLD, START) used to pick the game and its settings. Hockey and Tennis are built in. A redesigned version, the **Channel F System II**, came out in 1979.
 
 {% embed url="https://en.wikipedia.org/wiki/Fairchild_Channel_F" %}
 
-## Information
+## At a glance
 
-<table data-header-hidden><thead><tr><th width="184"></th><th></th><th data-hidden></th></tr></thead><tbody><tr><td><strong>Emulators</strong></td><td><ul><li>libretroo: freechaf</li><li>bizhawk</li></ul></td><td></td></tr><tr><td><strong>Games Location</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c1">📁</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> channelf</td><td></td></tr><tr><td><strong>File extensions</strong></td><td>.bin .rom .zip .7z</td><td></td></tr></tbody></table>
+<table><thead><tr><th width="244"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\channelf</code></td></tr><tr><td><strong>Extensions</strong></td><td>.bin .rom .zip .7z</td></tr><tr><td><strong>Default emulator</strong></td><td>libretro: freechaf</td></tr><tr><td><strong>BIOS</strong></td><td><code>sl31253.bin</code> or <code>sl90025.bin</code>, and <code>sl31254.bin</code></td></tr><tr><td><strong>Controller setup</strong></td><td>Automatic, every emulator</td></tr><tr><td><strong>Save states</strong></td><td>libretro: freechaf, BizHawk</td></tr><tr><td><strong>RetroAchievements</strong></td><td>libretro: freechaf</td></tr><tr><td><strong>Netplay</strong></td><td>No</td></tr></tbody></table>
 
-## System Features
+## Which emulator should I use?
 
-<table><thead><tr><th width="245">Retroachievements</th><th width="200">Netplay</th><th>Controller autoconfig</th></tr></thead><tbody><tr><td>lr-freechaf: NO<br>bizhawk: NO</td><td>lr-freechaf: NO<br>bizhawk: NO</td><td>lr-freechaf: NO<br>bizhawk: YES</td></tr></tbody></table>
+| Emulator                         | For whom?     | Strengths                                                                              | Limitations            |
+| -------------------------------- | ------------- | -------------------------------------------------------------------------------------- | ---------------------- |
+| **libretro: freechaf** (default) | Everyone      | RetroAchievements, save states, console buttons on the controller.                     | —                      |
+| **bizhawk: ChannelFHawk**        | BizHawk users | Choice of model (Channel F or System II) and region, save states in the RetroBat menu. | RESET on the keyboard. |
+
+**When in doubt, keep libretro: freechaf.**
 
 ## BIOS
 
-<table><thead><tr><th width="209.55555555555557">bios file</th><th width="189">Folder</th><th>md5</th></tr></thead><tbody><tr><td>sl31253.bin</td><td><code>\bios</code></td><td>ac9804d4c0e9d07e33472e3726ed15c3</td></tr><tr><td>sl31254.bin</td><td><code>\bios</code></td><td>da98f4bb3242ab80d76629021bb27585</td></tr><tr><td>sl90025.bin</td><td><code>\bios</code></td><td>95d339631d867c8f1d15a5f2ec26069d</td></tr></tbody></table>
+The console has two BIOS chips: PSU 1 and PSU 2.
+
+<table><thead><tr><th width="131.75">File</th><th width="74">Folder</th><th width="351">md5</th><th>Role</th></tr></thead><tbody><tr><td><code>sl31253.bin</code></td><td><code>bios</code></td><td>ac9804d4c0e9d07e33472e3726ed15c3</td><td>Channel F PSU 1</td></tr><tr><td><code>sl90025.bin</code></td><td><code>bios</code></td><td>95d339631d867c8f1d15a5f2ec26069d</td><td>Channel F System II PSU 1</td></tr><tr><td><code>sl31254.bin</code></td><td><code>bios</code></td><td>da98f4bb3242ab80d76629021bb27585</td><td>PSU 2 (both models)</td></tr></tbody></table>
+
+* One of the two PSU 1 files is enough. With both, freechaf uses `sl90025.bin`.
+* With BizHawk, the model chosen in **EMULATION > CONSOLE MODEL** needs its PSU 1: `sl31253.bin` for CHANNELF, `sl90025.bin` for CHANNELF II.
+* Without BIOS, freechaf switches to an experimental mode (on-screen message): some games may not work properly.
+
+## Which game format?
+
+<table><thead><tr><th width="172.75">Format</th><th>Description</th></tr></thead><tbody><tr><td><strong>.bin</strong>, <strong>.rom</strong></td><td>Cartridge image.</td></tr><tr><td><strong>.zip</strong>, <strong>.7z</strong></td><td>Compressed cartridge.</td></tr></tbody></table>
 
 ## Controls
 
-<table><thead><tr><th width="247">Retrobat Button</th><th>Channel F key</th></tr></thead><tbody><tr><td>START</td><td>Show/Hide Console Overlay</td></tr><tr><td>SELECT</td><td>Controller Swap</td></tr><tr><td>D-PAD</td><td>UP: forward<br>DOWN: Backward</td></tr><tr><td>Left analog stick</td><td>UP: forward<br>DOWN: Backward</td></tr><tr><td>Right analog stick</td><td>LEFT: Rotate Left<br>RIGHT: Rotate Right<br>UP: Pull Up<br>DOWN: Push Down</td></tr><tr><td><img src="../../../.gitbook/assets/image (48).png" alt=""></td><td>Rotate Left</td></tr><tr><td><img src="../../../.gitbook/assets/image (30).png" alt=""></td><td>Push Down</td></tr><tr><td><img src="../../../.gitbook/assets/image (16) (1).png" alt=""></td><td>Rotate Right</td></tr><tr><td><img src="../../../.gitbook/assets/image (50).png" alt=""></td><td>Pull Up</td></tr><tr><td>L1</td><td>Rotate Left</td></tr><tr><td>R1</td><td>Rotate Right</td></tr><tr><td>L2</td><td></td></tr><tr><td>R2</td><td></td></tr><tr><td>L3</td><td></td></tr><tr><td>R3</td><td></td></tr></tbody></table>
+RetroBat sets up the controllers automatically. The controller cap is split between the D-pad and the buttons.
 
-## Specific system information
+| RetroBat controller | libretro: freechaf                        | bizhawk: ChannelFHawk    |
+| ------------------- | ----------------------------------------- | ------------------------ |
+| D-pad Up / Down     | Push forward / pull back                  | Push forward / pull back |
+| D-pad Left / Right  | Tilt left / right                         | Tilt left / right        |
+| SOUTH               | Press the cap down                        | Twist right              |
+| EAST                | Twist right                               | Press the cap down       |
+| NORTH               | Lift the cap                              | Lift the cap             |
+| WEST                | Twist left                                | Twist left               |
+| START               | Switch to the console buttons (see below) | START (console)          |
+| SELECT              | Swap the left and right controllers       | HOLD (console)           |
+| L3 / R3             | —                                         | TIME / MODE (console)    |
+| Keyboard            | —                                         | RESET: `Backspace`       |
 
-There is no specific System information documented here yet.
+<div align="left"><figure><img src="../../../.gitbook/assets/image (862).png" alt="" width="338"><figcaption></figcaption></figure></div>
+
+### Console buttons with freechaf
+
+The TIME, MODE, HOLD and START console buttons start the game and choose the game, speed or duration.
+
+1. Press **START**: a strip with the console buttons appears.
+2. Choose the button with D-pad **Left / Right**.
+3. Press a controller button (SOUTH, EAST, NORTH or WEST) to press the console button.
+4. Press **START** again to go back to the game controller.
+
+### Games played with the right controller
+
+On the console, many single-player games use the right controller (player 2).
+
+* With freechaf, press **SELECT** to swap the controllers.
+* With BizHawk, enable **CONTROLS > SWAP CONTROLLERS**.
+
+### Hotkeys
+
+The libretro core uses the standard RetroArch hotkeys. BizHawk uses the common RetroBat hotkeys. See the [**Hotkeys**](../../../navigation/hotkeys.md) page.
+
+## Folders
+
+<table><thead><tr><th width="279">Content</th><th>Folder</th></tr></thead><tbody><tr><td>freechaf core: save states</td><td><code>saves\channelf\libretro.freechaf</code></td></tr><tr><td>BizHawk: save states</td><td><code>saves\channelf\bizhawk\sstates\ChannelFHawk</code></td></tr><tr><td>BizHawk: screenshots</td><td><code>screenshots\bizhawk\channelf</code></td></tr></tbody></table>
+
+## Guides
+
+### Other useful options
+
+<table><thead><tr><th width="218.25">Emulator</th><th width="230.25">Option</th><th>Effect</th></tr></thead><tbody><tr><td>bizhawk: ChannelFHawk</td><td><strong>EMULATION > CONSOLE MODEL</strong></td><td>CHANNELF (default) or CHANNELF II.</td></tr><tr><td>bizhawk: ChannelFHawk</td><td><strong>EMULATION > CONSOLE REGION</strong></td><td>NTSC (default) or PAL.</td></tr></tbody></table>
+
+## Known issues
+
+<table><thead><tr><th width="322.75">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>"Couldn't load BIOS" message with freechaf</td><td>Put <code>sl31254.bin</code> and <code>sl31253.bin</code> (or <code>sl90025.bin</code>) in <code>bios</code>.</td></tr><tr><td>The controller does nothing</td><td>The game expects the right controller: see <a href="channel-f.md#games-played-with-the-right-controller"><strong>Games played with the right controller</strong></a>.</td></tr><tr><td>The game stays on the selection screen</td><td>Start the game with the console buttons: see <a href="channel-f.md#console-buttons-with-freechaf"><strong>Console buttons with freechaf</strong></a>.</td></tr></tbody></table>

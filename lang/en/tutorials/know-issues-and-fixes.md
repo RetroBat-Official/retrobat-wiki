@@ -19,6 +19,24 @@ The file is created in the `saves` folder, named `retrobat-support-YYYYMMDD-HHMM
 
 <div align="left"><figure><img src="../.gitbook/assets/image (848).png" alt=""><figcaption></figcaption></figure></div>
 
+## EmulationStation shows a black screen, freezes or displays badly on a laptop with two graphics cards
+
+On some laptops with an integrated GPU (Intel / AMD) and a dedicated GPU (NVIDIA / AMD), EmulationStation can show a black screen, freeze or display incorrectly. Make Windows run EmulationStation on the dedicated GPU:
+
+1. Open Windows **Settings > System > Display > Graphics**.
+2. Click **Browse** and select `RetroBat\emulationstation\emulationstation.exe`.
+3. Click **Options**, choose **High performance** (your dedicated GPU), then **Save**.
+4. Restart RetroBat.
+
+If an emulator has the same problem, do the same with its exe (in `RetroBat\emulators\<emulator>`).
+
+{% hint style="info" %}
+**Tip:** the GPU choice can also be set in your graphics driver app, and a setting made there may take priority over Windows.
+
+* **NVIDIA Control Panel**: **Manage 3D settings > Program Settings**, add `emulationstation.exe`, set **Preferred graphics processor** to **High-performance NVIDIA processor**.
+* **AMD Software**: older versions (Radeon Settings) have a **Switchable Graphics** page; recent versions use the Windows setting above.
+{% endhint %}
+
 ## Clean es\_input file
 
 If your controller settings become messed-up and you need a clean start, here is a `es_input.cfg` file that you can copy in your `retrobat\emulationstation\.emulationstation` folder.
