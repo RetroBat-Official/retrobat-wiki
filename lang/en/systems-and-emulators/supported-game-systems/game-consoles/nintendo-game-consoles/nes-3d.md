@@ -6,57 +6,175 @@ description: Nintendo / GeoStudio
 
 ![](../../../../.gitbook/assets/3dsen.png)
 
-Emulator
+## Overview
 
-{% embed url="http://www.geodstudio.net" %}
+**3DSen** (Geod Studio) is a NES emulator that shows the games in 3D: every background and sprite gets volume, with an adjustable camera and lighting effects. Each game needs a 3D profile made by the author: only a list of games is compatible, each one identified by a number (ID).
+
+{% embed url="https://geod.itch.io/3dsenpc" %}
 
 {% hint style="warning" %}
-3DSen is a paid software, it will not be provided by Retrobat team.&#x20;
-
-Once purchased the emulator must be installed in the \emulators\3dsen folder.&#x20;
+3DSen is paid software: it is not provided with RetroBat.
 {% endhint %}
 
-## Information
+## At a glance
 
-<table data-header-hidden><thead><tr><th width="224"></th><th></th></tr></thead><tbody><tr><td><strong>Emulators</strong></td><td><ul><li>3DSen</li></ul></td></tr><tr><td><strong>File folder</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> nes3d</td></tr><tr><td><strong>File extension</strong></td><td>.3dsen</td></tr></tbody></table>
+<table><thead><tr><th width="254"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\nes3d</code></td></tr><tr><td><strong>Extensions</strong></td><td>.3dsen</td></tr><tr><td><strong>Default emulator</strong></td><td>3dsen</td></tr><tr><td><strong>BIOS</strong></td><td>None</td></tr><tr><td><strong>Controller setup</strong></td><td>No, done in 3DSen</td></tr><tr><td><strong>Save states</strong></td><td>No</td></tr><tr><td><strong>RetroAchievements</strong></td><td>No</td></tr><tr><td><strong>Netplay</strong></td><td>No</td></tr></tbody></table>
 
-## Features
+## Which emulator should I use?
 
-<table><thead><tr><th width="256">Retroachievements</th><th width="243">Netplay</th><th>Controller autoconfig</th></tr></thead><tbody><tr><td>NO</td><td>NO</td><td>NO</td></tr></tbody></table>
+<table><thead><tr><th width="150.25">Emulator</th><th width="144.5">For whom?</th><th width="178.5">Strengths</th><th>Limitations</th></tr></thead><tbody><tr><td><strong>3dsen</strong> (default)</td><td>3DSen owners</td><td>NES games in 3D.</td><td>Paid software, limited game list, controllers set up in 3DSen.</td></tr></tbody></table>
 
-## Bios Information
+## Installation
 
-No specific BIOS is required to play NES games.
+1. Buy 3DSen and install it in the RetroBat `emulators\3dsen` folder.
+2. Install the NES 3D system from the RetroBat store.
+3. Put the NES ROMs of the compatible games in `roms\nes`.
+4. Create one `.3dsen` file per game in `roms\nes3d` (see [**Which game format?**](nes-3d.md#which-game-format)).
+5. Link each game to its ROM in 3DSen (see [**Link the games to their ROM**](nes-3d.md#link-the-games-to-their-rom)).
+
+## BIOS
+
+No BIOS is needed.
+
+## Which game format?
+
+A NES 3D game is a `.3dsen` text file in `roms\nes3d`. It holds two lines:
+
+1. the path of the 3DSen executable, from the `emulators` folder;
+2. the game ID in 3DSen (see [**Compatible games**](nes-3d.md#compatible-games)).
+
+Example for Super Mario Bros. (ID 37), `Super Mario Bros.3dsen`:
+
+```
+\3dsen\3dSen.exe
+-id=37
+```
+
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (869).png" alt=""><figcaption></figcaption></figure></div>
+
+{% hint style="info" %}
+The RetroBat team prepared a pack of `.3dsen` files for every compatible game (as of 10/01/2022), and a JSON file that links each ID to its ROM (No-Intro set names). It is available in the **Downloads** section of the RetroBat website.
+{% endhint %}
 
 ## Controls
 
-Same controls as [NES system](nintendo-entertainment-system-family-computer.md#controls).
+RetroBat does not set up the 3DSen controllers: set them once in the 3DSen options. The controls are the NES ones.
 
-## Specific system information
+| Hotkey         | Action                             |
+| -------------- | ---------------------------------- |
+| HOTKEY + START | Quit 3DSen and go back to RetroBat |
 
-### 3DSen ROM file
+## Folders
 
-{% hint style="info" %}
-The RetroBat team has prepared the full set of 3DSen files for you and a preconfigured json file linking game ROMs to 3DSen IDs based on the "NoIntro" romset ROM names.
+<table><thead><tr><th width="310.25">Content</th><th>Folder</th></tr></thead><tbody><tr><td>3DSen executable</td><td><code>emulators\3dsen</code></td></tr><tr><td>Game NES ROMs</td><td><code>roms\nes</code></td></tr><tr><td>Links between IDs and ROMs (<code>rom.json</code>)</td><td><code>%USERPROFILE%\AppData\LocalLow\Geod Studio\3dSen</code></td></tr></tbody></table>
 
-The method described below is based on version 0.9.5 of 3dsen.
-{% endhint %}
+## Guides
 
-3DSen Emulator has a fixed ID for each compatible game, in order for Retrobat to be able to launch 3DSen with a game, the game ID needs to be specified in a .3dsen file:
+### Link the games to their ROM
 
-<div align="left"><figure><img src="https://i.imgur.com/egozosL.png" alt=""><figcaption></figcaption></figure></div>
+3DSen needs to know which ROM matches each ID. This link is made once, in 3DSen:
 
-In addition, it is required to link each game ID to the NES system rom directly in 3DSen Emulator.
+1. Start 3DSen from the `emulators\3dsen` folder.
+2. Double-click a game in the list.
 
-The actual NES ROM is located in the `\roms\nes` folder.
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (868).png" alt=""><figcaption></figcaption></figure></div>
 
-<figure><img src="../../../../.gitbook/assets/UEfJvcM.png" alt=""><figcaption></figcaption></figure>
+3. Choose the game's ROM in `roms\nes`.
 
-Double-click on the game and select the NES ROM:
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (867).png" alt=""><figcaption></figcaption></figure></div>
 
-<div align="left"><figure><img src="https://i.imgur.com/P7Kgbvj.png" alt=""><figcaption></figcaption></figure></div>
+### Compatible games
 
-### Supported Games & IDs
+| ID | Game                            |
+| -- | ------------------------------- |
+| 1  | Arkanoid                        |
+| 2  | Balloon Fight                   |
+| 3  | Batman                          |
+| 4  | Battle Kid                      |
+| 5  | Battle City                     |
+| 6  | Bomberman                       |
+| 7  | Castlevania                     |
+| 8  | Circus Charlie                  |
+| 9  | Contra                          |
+| 10 | Digdug                          |
+| 11 | Donkey Kong                     |
+| 12 | Donkey Kong 3                   |
+| 13 | Donkey Kong Jr                  |
+| 14 | Dr Mario                        |
+| 15 | Duck Hunt                       |
+| 16 | Elevator Action                 |
+| 17 | Excitebike                      |
+| 18 | Galaga                          |
+| 19 | Gyromite                        |
+| 20 | Hogan's Alley                   |
+| 21 | Ice Climber                     |
+| 22 | Journey To Silius               |
+| 23 | Shadow Of Ninja / Kage          |
+| 24 | Kungfu / Spartan X              |
+| 25 | Legacy Of The Wizard            |
+| 26 | Legend Of Kage                  |
+| 27 | Lode Runner                     |
+| 28 | Mappy                           |
+| 29 | Mario Bros.                     |
+| 30 | Mega Man 1                      |
+| 31 | Mega Man 2                      |
+| 32 | Metroid                         |
+| 33 | Pacman                          |
+| 34 | Popeye                          |
+| 35 | Road Fighter                    |
+| 36 | Super Bat Puncher               |
+| 37 | Super Mario Bros.               |
+| 38 | Tetris - Nintendo               |
+| 39 | Tetris - Tengen                 |
+| 40 | Urban Champion                  |
+| 41 | Wrecking Crew                   |
+| 42 | Yie Ar Kungfu                   |
+| 43 | Bubble Bobble                   |
+| 44 | Wild Gun Man                    |
+| 45 | Legend Of Zelda                 |
+| 46 | Zooming Secretary               |
+| 47 | 2D Mode                         |
+| 48 | City Connection                 |
+| 49 | Micro Mages                     |
+| 50 | TwinBee                         |
+| 51 | Pinball                         |
+| 52 | Flappy Bird                     |
+| 53 | Flappy Bird FPV                 |
+| 54 | Shatterhand                     |
+| 55 | Super Mario Bro. 3              |
+| 56 | Goonies                         |
+| 57 | Pooyan                          |
+| 58 | Chip & Dale Rescue Ranger       |
+| 59 | Duck Tales                      |
+| 60 | Adventures of Lolo              |
+| 61 | Antarctic Adventure             |
+| 62 | Clu Clu Land                    |
+| 63 | Spy Hunter                      |
+| 64 | Mega Man 3                      |
+| 65 | Ghosts N Goblins                |
+| 66 | Adventures Of Lolo 2            |
+| 67 | Adventures Of Lolo 3            |
+| 68 | Duck Tales 2                    |
+| 69 | Adventure Island                |
+| 70 | Snow Brothers                   |
+| 71 | Jackie Chan's Action KungFu     |
+| 72 | Depths                          |
+| 73 | Zelda II: The Adventure of Link |
+| 74 | Castlevania II: Simon's Quest   |
+| 75 | Solomon's Key                   |
+| 76 | Fire 'n Ice                     |
+| 77 | Final Fantasy                   |
+| 78 | Dragon Warrior I                |
+| 79 | Dragon Warrior II               |
+| 80 | Felix the Cat                   |
+| 81 | Gradius                         |
+| 82 | Burger Time                     |
+| 83 | Life Force                      |
+| 84 | Ninja Gaiden III                |
+| 85 | Blaster Master                  |
+| 86 | Super Spike V'Ball              |
 
-<table data-header-hidden><thead><tr><th width="112">ID</th><th width="443">Title</th></tr></thead><tbody><tr><td>1</td><td>Arkanoid</td></tr><tr><td>2</td><td>Balloon Fight</td></tr><tr><td>3</td><td>Batman</td></tr><tr><td>4</td><td>Battle Kid</td></tr><tr><td>5</td><td>Battle City</td></tr><tr><td>6</td><td>Bomberman</td></tr><tr><td>7</td><td>Castlevania</td></tr><tr><td>8</td><td>Circus Charlie</td></tr><tr><td>9</td><td>Contra</td></tr><tr><td>10</td><td>Digdug</td></tr><tr><td>11</td><td>Donkey Kong</td></tr><tr><td>12</td><td>Donkey Kong 3</td></tr><tr><td>13</td><td>Donkey Kong Jr</td></tr><tr><td>14</td><td>Dr Mario</td></tr><tr><td>15</td><td>Duck Hunt</td></tr><tr><td>16</td><td>Elevator Action</td></tr><tr><td>17</td><td>Excitebike</td></tr><tr><td>18</td><td>Galaga</td></tr><tr><td>19</td><td>Gyromite</td></tr><tr><td>20</td><td>Hogan's Alley</td></tr><tr><td>21</td><td>Ice Climber</td></tr><tr><td>22</td><td>Journey To Silius</td></tr><tr><td>23</td><td>Shadow Of Ninja / Kage</td></tr><tr><td>24</td><td>Kungfu / Spartan X</td></tr><tr><td>25</td><td>Legacy Of The Wizard</td></tr><tr><td>26</td><td>Legend Of Kage</td></tr><tr><td>27</td><td>Lode Runner</td></tr><tr><td>28</td><td>Mappy</td></tr><tr><td>29</td><td>Mario Bros.</td></tr><tr><td>30</td><td>Mega Man 1</td></tr><tr><td>31</td><td>Mega Man 2</td></tr><tr><td>32</td><td>Metroid</td></tr><tr><td>33</td><td>Pacman</td></tr><tr><td>34</td><td>Popeye</td></tr><tr><td>35</td><td>Road Fighter</td></tr><tr><td>36</td><td>Super Bat Puncher</td></tr><tr><td>37</td><td>Super Mario Bros.</td></tr><tr><td>38</td><td>Tetris - Nintendo</td></tr><tr><td>39</td><td>Tetris - Tengen</td></tr><tr><td>40</td><td>Urban Champion</td></tr><tr><td>41</td><td>Wrecking Crew</td></tr><tr><td>42</td><td>Yie Ar Kungfu</td></tr><tr><td>43</td><td>Bubble Bobble</td></tr><tr><td>44</td><td>Wild Gun Man</td></tr><tr><td>45</td><td>Legend Of Zelda</td></tr><tr><td>46</td><td>Zooming Secretary</td></tr><tr><td>47</td><td>2D Mode</td></tr><tr><td>48</td><td>City Connection</td></tr><tr><td>49</td><td>Micro Mages</td></tr><tr><td>50</td><td>TwinBee</td></tr><tr><td>51</td><td>Pinball</td></tr><tr><td>52</td><td>Flappy Bird</td></tr><tr><td>53</td><td>Flappy Bird FPV</td></tr><tr><td>54</td><td>Shatterhand</td></tr><tr><td>55</td><td>Super Mario Bro. 3</td></tr><tr><td>56</td><td>Goonies</td></tr><tr><td>57</td><td>Pooyan</td></tr><tr><td>58</td><td>Chip &#x26; Dale Rescue Ranger</td></tr><tr><td>59</td><td>Duck Tales</td></tr><tr><td>60</td><td>Adventures of Lolo</td></tr><tr><td>61</td><td>Antarctic Adventure</td></tr><tr><td>62</td><td>Clu Clu Land</td></tr><tr><td>63</td><td>Spy Hunter</td></tr><tr><td>64</td><td>Mega Man 3</td></tr><tr><td>65</td><td>Ghosts N Goblins</td></tr><tr><td>66</td><td>Adventures Of Lolo 2</td></tr><tr><td>67</td><td>Adventures Of Lolo 3</td></tr><tr><td>68</td><td>Duck Tales 2</td></tr><tr><td>69</td><td>Adventure Island</td></tr><tr><td>70</td><td>Snow Brothers</td></tr><tr><td>71</td><td>Jackie Chan's Action KungFu</td></tr><tr><td>72</td><td>Depths</td></tr><tr><td>73</td><td>Zelda II: The Adventure of Link</td></tr><tr><td>74</td><td>Castlevania II: Simon's Quest</td></tr><tr><td>75</td><td>Solomon's Key</td></tr><tr><td>76</td><td>Fire 'n Ice</td></tr><tr><td>77</td><td>Final Fantasy</td></tr><tr><td>78</td><td>Dragon Warrior I</td></tr><tr><td>79</td><td>Dragon Warrior II</td></tr><tr><td>80</td><td>Felix the Cat</td></tr><tr><td>81</td><td>Gradius</td></tr><tr><td>82</td><td>Burger Time</td></tr><tr><td>83</td><td>Life Force</td></tr><tr><td>84</td><td>Ninja Gaiden III</td></tr><tr><td>85</td><td>Blaster Master</td></tr><tr><td>86</td><td>Super Spike V'Ball</td></tr></tbody></table>
+## Known issues
+
+<table><thead><tr><th width="256.5">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>Nothing starts</td><td>3DSen is not in <code>emulators\3dsen</code>, or the first line of the <code>.3dsen</code> does not match the executable name.</td></tr><tr><td>3DSen opens on its game list</td><td>The game is not linked to its ROM: see <a href="nes-3d.md#link-the-games-to-their-rom"><strong>Link the games to their ROM</strong></a>.</td></tr><tr><td>The controller does nothing</td><td>Set up the controller in the 3DSen options.</td></tr></tbody></table>
 
