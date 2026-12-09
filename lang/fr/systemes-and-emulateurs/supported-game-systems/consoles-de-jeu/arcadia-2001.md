@@ -34,7 +34,24 @@ Aucun BIOS n'est nécessaire. Avec MAME, la liste des cartouches `arcadia.xml` p
 
 RetroBat configure automatiquement les manettes. Avec libretro: amiarcadia :
 
-<table><thead><tr><th width="331.5">Manette RetroBat</th><th>Arcadia 2001</th></tr></thead><tbody><tr><td>Croix directionnelle, stick gauche</td><td>Disque directionnel</td></tr><tr><td>SUD</td><td>1</td></tr><tr><td>EST</td><td>2</td></tr><tr><td>OUEST</td><td>3</td></tr><tr><td>NORD</td><td>4</td></tr><tr><td>R1</td><td>5</td></tr><tr><td>L1</td><td>6</td></tr><tr><td>R2</td><td>7</td></tr><tr><td>L2</td><td>8</td></tr><tr><td>START</td><td>0</td></tr><tr><td>SELECT</td><td>9</td></tr></tbody></table>
+| Manette RetroBat                   | Arcadia 2001                         |
+| ---------------------------------- | ------------------------------------ |
+| Croix directionnelle, stick gauche | Disque directionnel                  |
+| Stick droit                        | Touches 1 à 9 du pavé (8 directions) |
+| SUD                                | Touche 1                             |
+| EST                                | Touche 2 (tir)                       |
+| OUEST                              | Touche 4                             |
+| NORD                               | Touche 5                             |
+| R1                                 | Touche 0                             |
+| R2                                 | Touche Entrée                        |
+| L3                                 | Touche Effacer                       |
+| R3                                 | Touche 6                             |
+| START                              | START (console)                      |
+| SELECT                             | Bouton A de la console               |
+| L1                                 | Bouton B de la console               |
+| L2                                 | RESET (console)                      |
+
+Les boutons de la console sont sur la manette du joueur 1. Au clavier : `0` à `9`, `[` pour Effacer, `]` pour Entrée.
 
 ### Raccourcis
 

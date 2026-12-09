@@ -1,43 +1,51 @@
 # Uzebox
 
-<div align="left"><figure><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/78a0a78ab8f5e6a606f63833349382908d01d8af/art/logos/uzebox-w.svg" alt="" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/uzebox.png" alt=""><figcaption></figcaption></figure></div>
 
-Console de jeu open-source - Création: 2008
+## Présentation
+
+L'**Uzebox** (2008) est une console rétro open source conçue par Alec Bourque autour d'un microcontrôleur Atmel AVR. Tout se fait en logiciel, y compris l'image et le son. Elle se joue avec des manettes de Super Nintendo ; certains jeux utilisent la souris SNES. Les jeux, créés par la communauté, sont des fichiers `.uze`.
 
 {% embed url="https://fr.wikipedia.org/wiki/Uzebox" %}
 
-## Information
+## En bref
 
-<table data-header-hidden><thead><tr><th width="184"></th><th></th><th data-hidden></th></tr></thead><tbody><tr><td><strong>Émulateurs</strong></td><td><ul><li>libretro: uzem</li><li>bizhawk</li></ul></td><td></td></tr><tr><td><strong>Dossier des jeux</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c1">📁</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> uzebox</td><td></td></tr><tr><td><strong>Extensions</strong></td><td>.uze</td><td></td></tr></tbody></table>
+<table><thead><tr><th width="282.75"></th><th></th></tr></thead><tbody><tr><td><strong>Dossier des jeux</strong></td><td><code>roms\uzebox</code></td></tr><tr><td><strong>Extensions</strong></td><td>.uze</td></tr><tr><td><strong>Émulateur par défaut</strong></td><td>libretro: uzem</td></tr><tr><td><strong>BIOS</strong></td><td>Aucun</td></tr><tr><td><strong>Configuration des manettes</strong></td><td>Automatique, tous les émulateurs</td></tr><tr><td><strong>Sauvegardes instantanées</strong></td><td>libretro: uzem, BizHawk</td></tr><tr><td><strong>RetroAchievements</strong></td><td>libretro: uzem, BizHawk</td></tr><tr><td><strong>Jeu en réseau</strong></td><td>Non</td></tr></tbody></table>
 
-## Fonctionnalités
+## Quel émulateur choisir ?
 
-<table><thead><tr><th width="256">Succès Rétro</th><th width="243">Parties en Réseau</th><th>Auto configuration des contrôles</th></tr></thead><tbody><tr><td>lr-uzem : OUI<br>BizHawk : OUI</td><td>lr-uzem : NON<br>BizHawk : NON</td><td>lr-uzem : OUI<br>BizHawk : OUI</td></tr></tbody></table>
+<table><thead><tr><th width="158.75">Émulateur</th><th width="140.25">Pour qui ?</th><th width="287.75">Points forts</th><th>Limites</th></tr></thead><tbody><tr><td><strong>libretro: uzem</strong> (défaut)</td><td>Tout le monde</td><td>RetroAchievements, sauvegardes instantanées.</td><td>Un seul joueur.</td></tr><tr><td><strong>bizhawk: Uzem</strong></td><td>Utilisateurs de BizHawk</td><td>Deux joueurs, sauvegardes instantanées dans le menu de RetroBat.</td><td>—</td></tr></tbody></table>
+
+**En cas de doute, gardez libretro: uzem.**
 
 ## BIOS
 
-Aucun BIOS nécessaire.
+Aucun BIOS n'est nécessaire.
+
+## Quel format de jeu ?
+
+<table><thead><tr><th width="151.5">Format</th><th>Description</th></tr></thead><tbody><tr><td><strong>.uze</strong></td><td>Jeu Uzebox.</td></tr></tbody></table>
+
+Les jeux se téléchargent sur le site de l'Uzebox (rubrique [**Games**](https://uzebox.org/wiki/index.php?title=Games_and_Demos)).
 
 ## Contrôles
 
-| RetroBat                                                                        | Uzebox |
-| ------------------------------------------------------------------------------- | ------ |
-| START                                                                           | START  |
-| SELECT                                                                          |        |
-| D-PAD                                                                           | D-PAD  |
-| Stick analogique gauche                                                         |        |
-| Stick analogique droit                                                          |        |
-| ![A](<../../../.gitbook/assets/image (20) (1).png>)                             | A      |
-| ![B](<../../../.gitbook/assets/image (7) (1) (1).png>)                          | B      |
-| <img src="../../../.gitbook/assets/image (35).png" alt="" data-size="original"> |        |
-| <img src="../../../.gitbook/assets/image (33).png" alt="" data-size="line">     |        |
-| L1                                                                              |        |
-| R1                                                                              |        |
-| L2                                                                              |        |
-| R2                                                                              |        |
-| L3                                                                              |        |
-| R3                                                                              |        |
+RetroBat configure automatiquement les manettes. La manette est celle de la Super Nintendo, avec les mêmes positions de boutons.
 
-## Information spécifique au système
+<table><thead><tr><th width="250.25">Manette RetroBat</th><th>Uzebox (manette SNES)</th></tr></thead><tbody><tr><td>Croix directionnelle</td><td>Croix</td></tr><tr><td>EST</td><td>A</td></tr><tr><td>SUD</td><td>B</td></tr><tr><td>NORD</td><td>X</td></tr><tr><td>OUEST</td><td>Y</td></tr><tr><td>L1 / R1</td><td>L / R</td></tr><tr><td>START</td><td>Start</td></tr><tr><td>SELECT</td><td>Select</td></tr></tbody></table>
 
-Aucune information spécifique.
+### Raccourcis
+
+Le core libretro utilise les raccourcis standards de RetroArch. BizHawk utilise les raccourcis communs de RetroBat. Voir la page [**Raccourcis**](../../../navigation/hotkeys.md).
+
+## Dossiers
+
+| Contenu                              | Dossier                             |
+| ------------------------------------ | ----------------------------------- |
+| Core uzem : sauvegardes instantanées | `saves\uzebox\libretro.uzem`        |
+| BizHawk : sauvegardes instantanées   | `saves\uzebox\bizhawk\sstates\Uzem` |
+| BizHawk : captures d'écran           | `screenshots\bizhawk\uzebox`        |
+
+## Problèmes connus
+
+<table><thead><tr><th width="266.5">Problème</th><th>Solution</th></tr></thead><tbody><tr><td>Le joueur 2 ne répond pas</td><td>Le core libretro ne gère qu'un joueur : utilisez <strong>bizhawk: Uzem</strong>.</td></tr></tbody></table>
