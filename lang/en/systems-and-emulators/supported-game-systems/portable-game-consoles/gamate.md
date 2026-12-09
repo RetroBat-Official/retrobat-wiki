@@ -4,36 +4,45 @@ description: Bitcorp.
 
 # Gamate
 
-<div align="left"><figure><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/52ff37c9e265587d006945a2ba695b5a962b3a3d/art/logos/gamate.svg" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (875).png" alt="" width="473"><figcaption></figcaption></figure></div>
 
-Portable Game Console - Lifespan: 1990 - 1994
+## Overview
+
+The **Gamate** (Bit Corporation, 1990) is a Taiwanese handheld with a monochrome screen, released against the Game Boy. It was sold in Asia, Europe and North America until 1994, with several dozen cartridge games.
 
 {% embed url="https://en.wikipedia.org/wiki/Gamate" %}
 
-## Information
+## At a glance
 
-<table data-header-hidden><thead><tr><th width="195"></th><th></th><th data-hidden></th></tr></thead><tbody><tr><td><strong>Emulators</strong></td><td><ul><li>libretro: mame</li><li>mame64</li></ul></td><td></td></tr><tr><td><strong>Games Location</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span>roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> gamate</td><td></td></tr><tr><td><strong>File extensions</strong></td><td>.bin .zip</td><td></td></tr><tr><td><strong>Group</strong></td><td>MESS</td><td></td></tr><tr><td><strong>Emulated Model</strong></td><td>gamate</td><td></td></tr><tr><td><strong>Softlists available</strong></td><td>gamate</td><td></td></tr><tr><td><strong>Media Types</strong></td><td>cartridge</td><td></td></tr></tbody></table>
+<table><thead><tr><th width="251.5"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\gamate</code></td></tr><tr><td><strong>Extensions</strong></td><td>.bin .zip</td></tr><tr><td><strong>Default emulator</strong></td><td>libretro: mame</td></tr><tr><td><strong>BIOS</strong></td><td><code>gamate.zip</code></td></tr><tr><td><strong>Controller setup</strong></td><td>Automatic, every emulator</td></tr><tr><td><strong>Save states</strong></td><td>No</td></tr><tr><td><strong>RetroAchievements</strong></td><td>No</td></tr><tr><td><strong>Netplay</strong></td><td>No</td></tr></tbody></table>
 
-## System Features
+## Which emulator should I use?
 
-<table><thead><tr><th width="256">Retroachievements</th><th width="243">Netplay</th><th>Controller autoconfig</th></tr></thead><tbody><tr><td>NO</td><td>NO</td><td>NO</td></tr></tbody></table>
+| Emulator                     | For whom?  | Strengths                           | Limitations     |
+| ---------------------------- | ---------- | ----------------------------------- | --------------- |
+| **libretro: mame** (default) | Everyone   | Runs inside RetroArch.              | No save states. |
+| **mame64** (MAME)            | MAME users | Standalone MAME, always up to date. | No save states. |
+
+**When in doubt, keep libretro: mame.**
 
 ## BIOS
 
-<table><thead><tr><th width="209.55555555555557">bios file</th><th width="189">Folder</th><th>md5</th></tr></thead><tbody><tr><td>gamate.xml</td><td><code>\bios\mame\hash</code></td><td></td></tr><tr><td>gamate.zip</td><td><code>\bios</code></td><td>See below</td></tr></tbody></table>
+<table><thead><tr><th width="120.25">File</th><th width="153.25">Folder</th><th width="340.75">Content</th><th>Used by</th></tr></thead><tbody><tr><td><code>gamate.zip</code></td><td><code>bios</code></td><td><code>gamate_bios_bit.bin</code> (b411167df6dd563111729296f4c547f6), <code>gamate_bios_umc.bin</code> (ef67993a94503c4b7798b5901c7dda52)</td><td>Every emulator (required)</td></tr><tr><td><code>gamate.xml</code></td><td><code>bios\mame\hash</code></td><td>MAME cartridge list</td><td>Every emulator</td></tr></tbody></table>
 
-### Content of BIOS file
+## Which game format?
 
-```
-gamate.zip
-- gamate_bios_bit.bin "b411167df6dd563111729296f4c547f6"
-- gamate_bios_umc.bin "ef67993a94503c4b7798b5901c7dda52"
-```
+<table><thead><tr><th width="125.25">Format</th><th>Description</th></tr></thead><tbody><tr><td><strong>.bin</strong></td><td>Cartridge image.</td></tr><tr><td><strong>.zip</strong></td><td>Compressed cartridge, or romset from the MAME <code>gamate</code> software list.</td></tr></tbody></table>
 
 ## Controls
 
-<table><thead><tr><th width="258">RetroBat key</th><th width="443">Gamate key</th></tr></thead><tbody><tr><td>START</td><td>START</td></tr><tr><td>SELECT</td><td>SELECT</td></tr><tr><td>D-PAD</td><td>D-PAD</td></tr><tr><td>Left Analog stick</td><td></td></tr><tr><td>Right Analog stick</td><td></td></tr><tr><td><img src="../../../.gitbook/assets/image (30).png" alt="A"></td><td>B</td></tr><tr><td><img src="../../../.gitbook/assets/image (16) (1).png" alt="B"></td><td>A</td></tr><tr><td><img src="../../../.gitbook/assets/image (50).png" alt="" data-size="original"></td><td></td></tr><tr><td><img src="../../../.gitbook/assets/image (48).png" alt="" data-size="line"></td><td></td></tr><tr><td>L1</td><td></td></tr><tr><td>R1</td><td></td></tr><tr><td>L2</td><td></td></tr><tr><td>R2</td><td></td></tr><tr><td>L3</td><td></td></tr><tr><td>R3</td><td></td></tr></tbody></table>
+RetroBat sets up the controllers automatically.
 
-## Specific system information
+<table><thead><tr><th width="270.25">RetroBat controller</th><th>Gamate</th></tr></thead><tbody><tr><td>D-pad, left stick</td><td>D-pad</td></tr><tr><td>EAST</td><td>A</td></tr><tr><td>SOUTH</td><td>B</td></tr><tr><td>START</td><td>Start / Pause</td></tr><tr><td>SELECT</td><td>Select</td></tr></tbody></table>
 
-No specific system information yet.
+### Hotkeys
+
+The libretro core uses the standard RetroArch hotkeys. MAME uses the common RetroBat hotkeys. See the [**Hotkeys**](../../../navigation/hotkeys.md) page.
+
+## Known issues
+
+<table><thead><tr><th width="256.5">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>The game does not start</td><td><code>gamate.zip</code> is missing from <code>bios</code>, or it does not match the MAME version.</td></tr></tbody></table>

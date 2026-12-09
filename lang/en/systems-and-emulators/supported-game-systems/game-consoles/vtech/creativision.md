@@ -45,8 +45,9 @@ RetroBat sets up the controllers automatically (two players).
 | RetroBat controller       | libretro: jollycv | MAME (libretro: mame, mame64) |
 | ------------------------- | ----------------- | ----------------------------- |
 | D-pad                     | Joystick          | Joystick                      |
-| SOUTH                     | Left fire         | Left fire                     |
-| EAST                      | Right fire        | Right fire                    |
+| SOUTH                     | Left fire         | Button 2                      |
+| EAST                      | Right fire        | —                             |
+| WEST                      | —                 | Button 1                      |
 | SELECT                    | Start 1           | —                             |
 | START                     | Start 2           | —                             |
 | L2 + SELECT or L2 + START | RESET             | —                             |

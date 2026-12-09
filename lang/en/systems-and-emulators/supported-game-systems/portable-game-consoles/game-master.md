@@ -4,51 +4,46 @@ description: Hartung
 
 # Game Master
 
-<div align="left"><figure><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/52ff37c9e265587d006945a2ba695b5a962b3a3d/art/logos/gmaster.svg" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (879).png" alt="" width="563"><figcaption></figcaption></figure></div>
 
-Portable Game Console - Released: 1990
+## Overview
+
+The **Game Master** (Hartung, 1990) is a handheld made in Hong Kong and sold mainly in Europe under several names: Systema 2000 in the UK, Videojet Game Master in France, Prodis PDJ-10 in Spain, Game Tronic, Super Game… Cheap, it was meant as an alternative to the Game Boy. Its monochrome LCD screen shows 61 × 64 pixels. It has a D-pad, two buttons (A and B), Select and Start, and about twenty cartridge games.
 
 {% embed url="https://en.wikipedia.org/wiki/Game_Master_(console)" %}
 
-## Information
+## At a glance
 
-<table data-header-hidden><thead><tr><th width="224"></th><th></th></tr></thead><tbody><tr><td><strong>Emulators</strong></td><td><ul><li>Libretro: mame</li><li>mame64</li></ul></td></tr><tr><td><strong>File folder</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> gmaster</td></tr><tr><td><strong>File extension</strong></td><td>.bin .zip .7z</td></tr><tr><td><strong>Group</strong></td><td>MESS</td></tr><tr><td><strong>Emulated Model</strong></td><td>gmaster</td></tr><tr><td><strong>Softlists available</strong></td><td>gmaster</td></tr><tr><td><strong>Media Types</strong></td><td>cartridge</td></tr></tbody></table>
+<table><thead><tr><th width="222.75"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\gmaster</code></td></tr><tr><td><strong>Extensions</strong></td><td>.bin .zip .7z</td></tr><tr><td><strong>Default emulator</strong></td><td>libretro: mame</td></tr><tr><td><strong>BIOS</strong></td><td><code>gmaster.zip</code></td></tr><tr><td><strong>Controller setup</strong></td><td>Automatic, every emulator</td></tr><tr><td><strong>Save states</strong></td><td>libretro: mame; MAME with hotkeys</td></tr><tr><td><strong>RetroAchievements</strong></td><td>No</td></tr><tr><td><strong>Netplay</strong></td><td>libretro: mame</td></tr></tbody></table>
 
-## System Features
+## Which emulator should I use?
 
-<table><thead><tr><th width="256">Retroachievements</th><th width="243">Netplay</th><th>Controller autoconfig</th></tr></thead><tbody><tr><td>NO</td><td>NO</td><td>NO</td></tr></tbody></table>
+<table><thead><tr><th width="147.75">Emulator</th><th width="125.5">For whom?</th><th>Strengths</th><th>Limitations</th></tr></thead><tbody><tr><td><strong>libretro: mame</strong> (default)</td><td>Everyone</td><td>Save states, netplay.</td><td>—</td></tr><tr><td><strong>mame64</strong> (MAME)</td><td>MAME users</td><td>Standalone MAME, always up to date.</td><td>Save states with hotkeys.</td></tr></tbody></table>
 
-## Bios Information
+**When in doubt, keep libretro: mame.**
 
-<table><thead><tr><th width="181">bios file</th><th width="211">Folder</th><th>md5</th></tr></thead><tbody><tr><td>gmaster.xml</td><td><code>\bios\mame\hash</code></td><td></td></tr><tr><td>gmaster.zip</td><td><code>\bios</code></td><td>See below</td></tr></tbody></table>
+## BIOS
 
-### Content of BIOS file
+<table><thead><tr><th width="129">File</th><th width="152.5">Folder</th><th width="333.5">Content</th><th>Used by</th></tr></thead><tbody><tr><td><code>gmaster.zip</code></td><td><code>bios</code></td><td><code>d78c11agf_e19.u1</code> (6bff08b5e5f96de405cd56d5f04a08f8)</td><td>Every emulator (required)</td></tr><tr><td><code>gmaster.xml</code></td><td><code>bios\mame\hash</code></td><td>MAME cartridge list (shipped with RetroBat)</td><td>Every emulator</td></tr></tbody></table>
 
-```
-gmaster.zip
-- d78c11agf_e19.u1 "6bff08b5e5f96de405cd56d5f04a08f8"
-```
+## Which game format?
+
+<table><thead><tr><th width="174">Format</th><th>Description</th></tr></thead><tbody><tr><td><strong>.bin</strong></td><td>Cartridge image.</td></tr><tr><td><strong>.zip</strong>, <strong>.7z</strong></td><td>Compressed cartridge, or romset from the MAME <code>gmaster</code> software list.</td></tr></tbody></table>
 
 ## Controls
 
-| Retrobat Button                                    | Game Master key |
-| -------------------------------------------------- | --------------- |
-| START                                              | START           |
-| SELECT                                             | SELECT          |
-| D-PAD                                              | D-PAD           |
-| Left analog stick                                  |                 |
-| Right analog stick                                 |                 |
-| ![](<../../../.gitbook/assets/image (48).png>)     |                 |
-| ![](<../../../.gitbook/assets/image (30).png>)     | A               |
-| ![](<../../../.gitbook/assets/image (16) (1).png>) | B               |
-| ![](<../../../.gitbook/assets/image (50).png>)     |                 |
-| L1                                                 |                 |
-| R1                                                 |                 |
-| L2                                                 |                 |
-| R2                                                 |                 |
-| L3                                                 |                 |
-| R3                                                 |                 |
+RetroBat sets up the controllers automatically.
 
-## Specific system information
+<table><thead><tr><th width="235.25">RetroBat controller</th><th>Game Master</th></tr></thead><tbody><tr><td>D-pad, left stick</td><td>D-pad</td></tr><tr><td>SOUTH</td><td>A</td></tr><tr><td>EAST</td><td>B</td></tr><tr><td>START</td><td>Start</td></tr><tr><td>SELECT</td><td>Select</td></tr></tbody></table>
 
-There is no specific System information documented here yet.
+### Hotkeys
+
+The libretro core uses the standard RetroArch hotkeys. MAME uses the common RetroBat hotkeys. See the [**Hotkeys**](../../../navigation/hotkeys.md) page.
+
+## Folders
+
+<table><thead><tr><th width="270.25">Content</th><th>Folder</th></tr></thead><tbody><tr><td>libretro: mame: save states</td><td><code>saves\gmaster\libretro.mame</code></td></tr><tr><td>MAME: save states</td><td><code>saves\mame\states</code></td></tr></tbody></table>
+
+## Known issues
+
+<table><thead><tr><th width="251.5">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>The game does not start</td><td><code>gmaster.zip</code> is missing from <code>bios</code>, or it does not match the MAME version.</td></tr><tr><td>The screen flickers at times</td><td>Real hardware flaw, reproduced by MAME (very visible in Finite Zone).</td></tr></tbody></table>

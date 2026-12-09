@@ -4,42 +4,52 @@ description: Watara
 
 # Supervision
 
-<div align="left"><figure><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/52ff37c9e265587d006945a2ba695b5a962b3a3d/art/logos/supervision.svg" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (883).png" alt="" width="563"><figcaption></figcaption></figure></div>
 
-Portable Game Console - Released: 1992
+## Overview
+
+The **Supervision** (Watara, 1992) is a handheld made in Hong Kong, sold cheaper than the Game Boy. Its 160 × 160 monochrome LCD screen shows 4 shades of grey. An accessory, the **TV-Link**, let you play on a TV set, in colour. About sixty games were released.
 
 {% embed url="https://en.wikipedia.org/wiki/Watara_Supervision" %}
 
-## Information
+## At a glance
 
-<table data-header-hidden><thead><tr><th width="224"></th><th></th></tr></thead><tbody><tr><td><strong>Emulators</strong></td><td><ul><li>Libretro: potator</li></ul></td></tr><tr><td><strong>File folder</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> supervision</td></tr><tr><td><strong>File extension</strong></td><td>.sv .zip .7z</td></tr></tbody></table>
+<table><thead><tr><th width="239"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\supervision</code></td></tr><tr><td><strong>Extensions</strong></td><td>.sv .zip .7z</td></tr><tr><td><strong>Default emulator</strong></td><td>libretro: potator</td></tr><tr><td><strong>BIOS</strong></td><td>None</td></tr><tr><td><strong>Controller setup</strong></td><td>Automatic</td></tr><tr><td><strong>Save states</strong></td><td>Yes</td></tr><tr><td><strong>RetroAchievements</strong></td><td>Yes</td></tr><tr><td><strong>Netplay</strong></td><td>Yes</td></tr></tbody></table>
 
-## System Features
+## Which emulator should I use?
 
-<table><thead><tr><th width="256">Retroachievements</th><th width="243">Netplay</th><th>Controller autoconfig</th></tr></thead><tbody><tr><td>YES</td><td>NO</td><td>YES</td></tr></tbody></table>
+A single emulator: the **libretro: potator** core (Potator). It reads every game and handles save states, netplay and RetroAchievements.
 
-## Bios Information
+## BIOS
 
-No BIOS required.
+No BIOS is needed.
+
+## Which game format?
+
+Games are `.sv` files, which can be compressed as `.zip` or `.7z`.
 
 ## Controls
 
-| Retrobat Button                                    | Supervision key |
-| -------------------------------------------------- | --------------- |
-| START                                              | START           |
-| SELECT                                             | SELECT          |
-| D-PAD                                              | D-PAD           |
-| Left analog stick                                  | D-PAD           |
-| Right analog stick                                 |                 |
-| ![](<../../../.gitbook/assets/image (48).png>)     |                 |
-| ![](<../../../.gitbook/assets/image (30).png>)     | B               |
-| ![](<../../../.gitbook/assets/image (16) (1).png>) | A               |
-| ![](<../../../.gitbook/assets/image (50).png>)     |                 |
-| L1                                                 |                 |
-| R1                                                 |                 |
-| L2                                                 |                 |
-| R2                                                 |                 |
+RetroBat sets up the controller automatically.
 
-## Specific system information
+<table><thead><tr><th width="237.75">RetroBat controller</th><th>Supervision</th></tr></thead><tbody><tr><td>D-pad, left stick</td><td>D-pad</td></tr><tr><td>SOUTH</td><td>B</td></tr><tr><td>EAST</td><td>A</td></tr><tr><td>START</td><td>Start</td></tr><tr><td>SELECT</td><td>Select</td></tr></tbody></table>
 
-No specific system information documented yet.
+### Hotkeys
+
+The core uses the standard RetroArch hotkeys (see the [**Hotkeys**](../../../navigation/hotkeys.md) page).
+
+## Folders
+
+<table><thead><tr><th width="206.5">Content</th><th>Folder</th></tr></thead><tbody><tr><td>Games</td><td><code>roms\supervision</code></td></tr><tr><td>Save states</td><td><code>saves\supervision\libretro.potator</code></td></tr><tr><td>Screenshots</td><td><code>screenshots</code></td></tr></tbody></table>
+
+## Guides
+
+### Display
+
+The Supervision screen has ghosting, and many games flicker without this effect. Two options help:
+
+<table><thead><tr><th width="310.25">Option</th><th>Effect</th></tr></thead><tbody><tr><td><strong>VISUAL RENDERING > LCD GHOSTING EFFECT</strong></td><td>Blends the last frames (1 to 8) to reproduce ghosting and reduce flickering.</td></tr><tr><td><strong>VISUAL RENDERING > COLOR PALETTE</strong></td><td>Screen colours: greyscale (default), Potator palettes, Game Boy colours…</td></tr></tbody></table>
+
+## Known issues
+
+<table><thead><tr><th width="202.75">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>Sprites flicker</td><td>Turn on <strong>LCD GHOSTING EFFECT</strong> (2 or 3 frames are usually enough).</td></tr></tbody></table>

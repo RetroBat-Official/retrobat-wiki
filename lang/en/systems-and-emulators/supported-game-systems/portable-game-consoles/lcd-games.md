@@ -1,6 +1,6 @@
 # LCD Games
 
-<div align="left"><figure><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/52ff37c9e265587d006945a2ba695b5a962b3a3d/art/logos/lcdgames.svg" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (880).png" alt="" width="501"><figcaption></figcaption></figure></div>
 
 Handheld LCD Games
 
