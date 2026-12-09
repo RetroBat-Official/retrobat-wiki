@@ -47,8 +47,8 @@ RetroBat sets up the controllers automatically. The controller cap is split betw
 | ------------------- | ----------------------------------------- | ------------------------ |
 | D-pad Up / Down     | Push forward / pull back                  | Push forward / pull back |
 | D-pad Left / Right  | Tilt left / right                         | Tilt left / right        |
-| SOUTH               | Press the cap down                        | Twist right              |
-| EAST                | Twist right                               | Press the cap down       |
+| SOUTH               | Press the cap down                        | Press the cap down       |
+| EAST                | Twist right                               | Twist right              |
 | NORTH               | Lift the cap                              | Lift the cap             |
 | WEST                | Twist left                                | Twist left               |
 | START               | Switch to the console buttons (see below) | START (console)          |

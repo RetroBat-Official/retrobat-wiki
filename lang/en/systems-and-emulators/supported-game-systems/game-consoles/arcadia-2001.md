@@ -34,7 +34,24 @@ No BIOS is needed. With MAME, the `arcadia.xml` cartridge list can be put in `bi
 
 RetroBat sets up the controllers automatically. With libretro: amiarcadia:
 
-<table><thead><tr><th width="292.75">RetroBat controller</th><th>Arcadia 2001</th></tr></thead><tbody><tr><td>D-pad, left stick</td><td>Directional disc</td></tr><tr><td>SOUTH</td><td>1</td></tr><tr><td>EAST</td><td>2</td></tr><tr><td>WEST</td><td>3</td></tr><tr><td>NORTH</td><td>4</td></tr><tr><td>R1</td><td>5</td></tr><tr><td>L1</td><td>6</td></tr><tr><td>R2</td><td>7</td></tr><tr><td>L2</td><td>8</td></tr><tr><td>START</td><td>0</td></tr><tr><td>SELECT</td><td>9</td></tr></tbody></table>
+| RetroBat controller | Arcadia 2001                      |
+| ------------------- | --------------------------------- |
+| D-pad, left stick   | Directional disc                  |
+| Right stick         | Keypad keys 1 to 9 (8 directions) |
+| SOUTH               | Key 1                             |
+| EAST                | Key 2 (fire)                      |
+| WEST                | Key 4                             |
+| NORTH               | Key 5                             |
+| R1                  | Key 0                             |
+| R2                  | Enter key                         |
+| L3                  | Clear key                         |
+| R3                  | Key 6                             |
+| START               | START (console)                   |
+| SELECT              | Console button A                  |
+| L1                  | Console button B                  |
+| L2                  | RESET (console)                   |
+
+The console buttons are on player 1's controller. On the keyboard: `0` to `9`, `[` for Clear, `]` for Enter.
 
 ### Hotkeys
 

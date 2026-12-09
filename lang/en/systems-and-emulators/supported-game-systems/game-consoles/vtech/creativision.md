@@ -4,47 +4,73 @@ description: VTech
 
 # CreatiVision
 
-<div align="left"><figure><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/52ff37c9e265587d006945a2ba695b5a962b3a3d/art/logos/creativision.svg" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (870).png" alt="" width="563"><figcaption></figcaption></figure></div>
 
-Game Console - Lifespan: 1982 - 1986
+## Overview
+
+The **CreatiVision** (VTech, 1982) is a hybrid machine, halfway between a game console and a computer. Its two controllers, stored on top, combine a joystick, two fire buttons and a rubber keypad: put together, they form the computer keyboard. Each game came with an overlay card to slide onto the controller to show the keys. It was sold under several names (FunVision, Dick Smith Wizzard, Hanimex Rameses…).
 
 {% embed url="https://en.wikipedia.org/wiki/VTech_CreatiVision" %}
 
-## Information
+## At a glance
 
-<table data-header-hidden><thead><tr><th width="224"></th><th></th></tr></thead><tbody><tr><td><strong>Emulators</strong></td><td><ul><li>Libretro: jollycv</li><li>Libretro: mame</li><li>mame64</li></ul></td></tr><tr><td><strong>File folder</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> crvision</td></tr><tr><td><strong>File extension</strong></td><td>.bin .rom .zip .7z</td></tr><tr><td><strong>Group</strong></td><td>MESS</td></tr><tr><td><strong>Model Emulated</strong></td><td>crvision</td></tr><tr><td><strong>Softlists available</strong></td><td>crvision</td></tr><tr><td><strong>Media Types</strong></td><td>cassette, cartridge</td></tr></tbody></table>
+<table><thead><tr><th width="230.25"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\crvision</code></td></tr><tr><td><strong>Extensions</strong></td><td>.bin .rom .zip .7z</td></tr><tr><td><strong>Default emulator</strong></td><td>libretro: jollycv</td></tr><tr><td><strong>BIOS</strong></td><td><code>bioscv.rom</code> (jollycv), <code>crvision.zip</code> (MAME)</td></tr><tr><td><strong>Controller setup</strong></td><td>Automatic, every emulator</td></tr><tr><td><strong>Save states</strong></td><td>libretro: jollycv, libretro: mame; MAME with hotkeys</td></tr><tr><td><strong>RetroAchievements</strong></td><td>libretro: jollycv</td></tr><tr><td><strong>Netplay</strong></td><td>libretro: jollycv, libretro: mame</td></tr></tbody></table>
 
-## System Features
+## Which emulator should I use?
 
-<table><thead><tr><th width="256">Retroachievements</th><th width="243">Netplay</th><th>Controller autoconfig</th></tr></thead><tbody><tr><td>lr-jollycv: YES<br>MAME: NO</td><td>lr-jollycv: YES<br>MAME: NO</td><td>lr-jollycv: YES<br>MAME: NO</td></tr></tbody></table>
+| Emulator                        | For whom?  | Strengths                                                           | Limitations               |
+| ------------------------------- | ---------- | ------------------------------------------------------------------- | ------------------------- |
+| **libretro: jollycv** (default) | Everyone   | RetroAchievements, save states, netplay, games start straight away. | —                         |
+| **libretro: mame**              | MAME users | Save states, netplay, cassettes.                                    | —                         |
+| **mame64** (MAME)               | MAME users | Standalone MAME, always up to date.                                 | Save states with hotkeys. |
 
-## Bios Information
+**When in doubt, keep libretro: jollycv.**
 
-<table><thead><tr><th width="184">bios file</th><th width="202">Folder</th><th>md5</th></tr></thead><tbody><tr><td>bioscv.rom</td><td><code>\bios</code></td><td>3b1ef759d8e3fb4071582efd33dd05f9</td></tr><tr><td>crvision.xml</td><td><code>\bios\mame\hash\</code></td><td></td></tr><tr><td>crvision.zip</td><td><code>\bios</code></td><td>See below</td></tr></tbody></table>
+## BIOS
 
-### Content of BIOS file
+| File           | Folder           | md5                              | Content                                    | Used by                           |
+| -------------- | ---------------- | -------------------------------- | ------------------------------------------ | --------------------------------- |
+| `bioscv.rom`   | `bios`           | 3b1ef759d8e3fb4071582efd33dd05f9 | Console BIOS                               | libretro: jollycv (required)      |
+| `crvision.zip` | `bios`           |                                  | `crvision.u20` (same file as `bioscv.rom`) | libretro: mame, mame64 (required) |
+| `crvision.xml` | `bios\mame\hash` |                                  | MAME cartridge list                        | libretro: mame, mame64            |
 
-```
-crvision.zip
-- crvision.u20 "3b1ef759d8e3fb4071582efd33dd05f9"
-```
+## Which game format?
+
+<table><thead><tr><th width="152.75">Format</th><th>Description</th></tr></thead><tbody><tr><td><strong>.bin</strong>, <strong>.rom</strong></td><td>Cartridge image.</td></tr><tr><td><strong>.zip</strong>, <strong>.7z</strong></td><td>Compressed cartridge, or romset from the MAME <code>crvision</code> software list.</td></tr></tbody></table>
 
 ## Controls
 
-CreatiVision games come with a decorative overlay that is slot into the rails of the controller, covering the membrane buttons.&#x20;
+RetroBat sets up the controllers automatically (two players).
 
-The layout would is unique to each game.
+| RetroBat controller       | libretro: jollycv | MAME (libretro: mame, mame64) |
+| ------------------------- | ----------------- | ----------------------------- |
+| D-pad                     | Joystick          | Joystick                      |
+| SOUTH                     | Left fire         | Left fire                     |
+| EAST                      | Right fire        | Right fire                    |
+| SELECT                    | Start 1           | —                             |
+| START                     | Start 2           | —                             |
+| L2 + SELECT or L2 + START | RESET             | —                             |
 
-| Retrobat Button                                       | CrVision key |
-| ----------------------------------------------------- | ------------ |
-| START                                                 | START 2      |
-| SELECT                                                | START 1      |
-| D-PAD                                                 | Directions   |
-| ![](<../../../../.gitbook/assets/image (30).png>)     | Fire Left    |
-| ![](<../../../../.gitbook/assets/image (16) (1).png>) | Fire Right   |
-| L2 + SELECT                                           | RESET        |
-| L2 + START                                            | RESET        |
+With MAME, the other console keys are on the keyboard.
 
-## Specific system information
+### Hotkeys
 
-There is no specific System information documented here yet.
+The libretro cores use the standard RetroArch hotkeys. MAME uses the common RetroBat hotkeys. See the [**Hotkeys**](../../../../navigation/hotkeys.md) page.
+
+## Folders
+
+<table><thead><tr><th width="276.5">Content</th><th>Folder</th></tr></thead><tbody><tr><td>jollycv core: save states</td><td><code>saves\crvision\libretro.jollycv</code></td></tr><tr><td>mame core: save states</td><td><code>saves\crvision\libretro.mame</code></td></tr><tr><td>MAME: save states</td><td><code>saves\mame\states</code></td></tr></tbody></table>
+
+## Guides
+
+### Starting games
+
+On the real console, you press RESET to take control when a game starts. With libretro: jollycv, RetroBat does this RESET automatically: the game is playable straight away.
+
+### Other useful options
+
+<table><thead><tr><th width="140.75">Emulator</th><th>Option</th><th>Effect</th></tr></thead><tbody><tr><td>libretro: jollycv</td><td><strong>VISUAL RENDERING > NO SPRITE LIMIT</strong></td><td>Removes flickering when many objects are on screen.</td></tr></tbody></table>
+
+## Known issues
+
+<table><thead><tr><th width="304">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>The game does not start with jollycv</td><td><code>bioscv.rom</code> is missing from <code>bios</code>, or its md5 does not match.</td></tr><tr><td>The game does not start with MAME</td><td><code>crvision.zip</code> is missing from <code>bios</code>.</td></tr></tbody></table>

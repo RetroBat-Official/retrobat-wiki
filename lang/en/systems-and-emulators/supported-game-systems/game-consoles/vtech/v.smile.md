@@ -4,43 +4,51 @@ description: VTech
 
 # V.Smile
 
-<div align="left">
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (871).png" alt="" width="375"><figcaption></figcaption></figure></div>
 
-<figure><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/52ff37c9e265587d006945a2ba695b5a962b3a3d/art/logos/vsmile.svg" alt=""><figcaption></figcaption></figure>
+## Overview
 
-</div>
-
-Game Console - Lifespan: 2004 - 2010
+The **V.Smile** (VTech, 2004) is an educational console for children aged 3 to 8. Its games mix adventure and learning (reading, maths, logic), often with well-known characters. The controller has a large joystick, four coloured buttons and the OK, Help, Exit and ABC buttons. The **V.Smile Motion** (2008) adds a motion-sensing controller.
 
 {% embed url="https://en.wikipedia.org/wiki/V.Smile" %}
 
-## Information
+## At a glance
 
-<table data-header-hidden><thead><tr><th width="224"></th><th></th></tr></thead><tbody><tr><td><strong>Emulators</strong></td><td><ul><li>Libretro: mame</li><li>mame64</li></ul></td></tr><tr><td><strong>File folder</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> vsmile</td></tr><tr><td><strong>File extension</strong></td><td>.bin .zip</td></tr><tr><td><strong>Group</strong></td><td>MESS</td></tr><tr><td><strong>Emulated Model</strong></td><td>vsmile, vsmilem, vsmilpro</td></tr><tr><td><strong>Softlists available</strong></td><td>vsmile_cart, vsmilem_cart, vsmile_cd</td></tr><tr><td><strong>Media Types</strong></td><td>cartridge, cdrom</td></tr></tbody></table>
+<table><thead><tr><th width="264"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\vsmile</code></td></tr><tr><td><strong>Extensions</strong></td><td>.bin .zip</td></tr><tr><td><strong>Default emulator</strong></td><td>libretro: mame</td></tr><tr><td><strong>BIOS</strong></td><td><code>vsmile.zip</code></td></tr><tr><td><strong>Controller setup</strong></td><td>Automatic, every emulator</td></tr><tr><td><strong>Save states</strong></td><td>No</td></tr><tr><td><strong>RetroAchievements</strong></td><td>No</td></tr><tr><td><strong>Netplay</strong></td><td>No</td></tr></tbody></table>
 
-## System Features
+## Which emulator should I use?
 
-<table><thead><tr><th width="256">Retroachievements</th><th width="243">Netplay</th><th>Controller autoconfig</th></tr></thead><tbody><tr><td>NO</td><td>NO</td><td>NO</td></tr></tbody></table>
+| Emulator                     | For whom?  | Strengths                           | Limitations     |
+| ---------------------------- | ---------- | ----------------------------------- | --------------- |
+| **libretro: mame** (default) | Everyone   | Runs inside RetroArch.              | No save states. |
+| **mame64** (MAME)            | MAME users | Standalone MAME, always up to date. | No save states. |
 
-## Bios Information
+**When in doubt, keep libretro: mame.**
 
-<table><thead><tr><th width="184">bios file</th><th width="202">Folder</th><th>md5</th></tr></thead><tbody><tr><td>vsmile.zip</td><td><code>\bios</code></td><td>See below</td></tr></tbody></table>
+## BIOS
 
-### Content of BIOS file
+<table><thead><tr><th width="171.25">File</th><th width="156.5">Folder</th><th>Content</th><th>Used by</th></tr></thead><tbody><tr><td><code>vsmile.zip</code></td><td><code>bios</code></td><td><code>vsmile_v100.bin</code>, <code>vsmile_v102.bin</code>, <code>vsmile_v103.bin</code></td><td>Every emulator (required)</td></tr><tr><td><code>vsmilem.zip</code></td><td><code>bios</code></td><td>V.Smile Motion BIOS</td><td>V.SMILE MOTION model only</td></tr><tr><td><code>vsmile_cart.xml</code>, <code>vsmilem_cart.xml</code></td><td><code>bios\mame\hash</code></td><td>MAME cartridge lists</td><td>Every emulator</td></tr></tbody></table>
 
-```
-vsmile.zip
-- vsmile_v100.bin "851ff77a89ec3f4f2793eb4aede30e5f"
-- vsmile_v102.bin "f41fcc19ebe1e90fa359cd0df6293fab"
-- vsmile_v103.bin "11e59253c578c8f16ea2375ec398e4e9"
-```
+## Which game format?
+
+<table><thead><tr><th width="144">Format</th><th>Description</th></tr></thead><tbody><tr><td><strong>.bin</strong></td><td>Cartridge image.</td></tr><tr><td><strong>.zip</strong></td><td>Compressed cartridge, or romset from the MAME <code>vsmile_cart</code> / <code>vsmilem_cart</code> software lists.</td></tr></tbody></table>
 
 ## Controls
 
-{% hint style="danger" %}
-In construction.
-{% endhint %}
+RetroBat sets up the controllers automatically.
 
-## Specific system information
+<table><thead><tr><th width="294">RetroBat controller</th><th>V.Smile</th></tr></thead><tbody><tr><td>D-pad, left stick</td><td>Joystick</td></tr><tr><td>SOUTH</td><td>Green</td></tr><tr><td>EAST</td><td>Blue</td></tr><tr><td>WEST</td><td>Yellow</td></tr><tr><td>NORTH</td><td>Red</td></tr><tr><td>L1</td><td>OK</td></tr><tr><td>R1</td><td>Exit</td></tr><tr><td>L2</td><td>Help</td></tr><tr><td>R2</td><td>ABC</td></tr></tbody></table>
 
-There is no specific System information documented here yet.
+### Hotkeys
+
+The libretro core uses the standard RetroArch hotkeys. MAME uses the common RetroBat hotkeys. See the [**Hotkeys**](../../../../navigation/hotkeys.md) page.
+
+## Guides
+
+### Other useful options
+
+<table><thead><tr><th width="329">Option</th><th>Effect</th></tr></thead><tbody><tr><td><strong>EMULATION > MODEL TO EMULATE</strong></td><td>V.SMILE (default) or V.SMILE MOTION (Motion cartridges, needs <code>vsmilem.zip</code>).</td></tr></tbody></table>
+
+## Known issues
+
+<table><thead><tr><th width="325.25">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>The game does not start</td><td><code>vsmile.zip</code> is missing from <code>bios</code>, or it does not match the MAME version.</td></tr><tr><td>A Motion cartridge does not start</td><td>Choose the <strong>V.SMILE MOTION</strong> model and put <code>vsmilem.zip</code> in <code>bios</code>.</td></tr><tr><td>The V.SMILE PRO model does not work</td><td>Expected: MAME does not emulate it yet.</td></tr></tbody></table>
