@@ -4,52 +4,44 @@ description: Tiger Electronics
 
 # Game.com
 
-<div align="left"><figure><img src="https://github.com/fabricecaruso/es-theme-carbon/blob/master/art/logos/gamecom.png?raw=true" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (908).png" alt="" width="450"><figcaption></figcaption></figure></div>
 
-Console de jeu portable - Durée de vie : 1997 - 2000
+## Présentation
+
+La **Game.com** (Tiger Electronics, 1997) est une console portable à écran tactile monochrome, avec un stylet. Elle a été la première console portable à proposer un accès à Internet (avec un modem) et un agenda. Une vingtaine de jeux sont sortis, dont des adaptations de Resident Evil 2, Sonic Jam ou Duke Nukem 3D.
 
 {% embed url="https://fr.wikipedia.org/wiki/Game.com" %}
 
-## Information
+## En bref
 
-<table data-header-hidden><thead><tr><th width="224"></th><th></th></tr></thead><tbody><tr><td><strong>Émulateurs</strong></td><td><ul><li>Libretro : mame</li><li>mame64</li></ul></td></tr><tr><td><strong>Dossier des jeux</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> gamecom</td></tr><tr><td><strong>Extensions</strong></td><td>.bin .zip .7z .tgc</td></tr><tr><td><strong>Groupe</strong></td><td>MESS</td></tr><tr><td><strong>Modèle émulé</strong></td><td>gamecom</td></tr><tr><td><strong>Softlists</strong></td><td>gamecom</td></tr><tr><td><strong>Types de média</strong></td><td>cartouche</td></tr></tbody></table>
+<table><thead><tr><th width="275.25"></th><th></th></tr></thead><tbody><tr><td><strong>Dossier des jeux</strong></td><td><code>roms\gamecom</code></td></tr><tr><td><strong>Extensions</strong></td><td>.bin .zip .7z .tgc</td></tr><tr><td><strong>Émulateur par défaut</strong></td><td>libretro: mame</td></tr><tr><td><strong>BIOS</strong></td><td><code>gamecom.zip</code></td></tr><tr><td><strong>Configuration des manettes</strong></td><td>Automatique, tous les émulateurs</td></tr><tr><td><strong>Sauvegardes instantanées</strong></td><td>Non</td></tr><tr><td><strong>RetroAchievements</strong></td><td>Non</td></tr><tr><td><strong>Jeu en réseau</strong></td><td>Non</td></tr></tbody></table>
 
-## Fonctionnalités
+## Quel émulateur choisir ?
 
-<table><thead><tr><th width="256">Succès Rétro</th><th width="243">Parties en Réseau</th><th>Auto configuration des contrôles</th></tr></thead><tbody><tr><td>NON</td><td>NON</td><td>NON</td></tr></tbody></table>
+<table><thead><tr><th width="156.5">Émulateur</th><th width="156.25">Pour qui ?</th><th>Points forts</th><th>Limites</th></tr></thead><tbody><tr><td><strong>libretro: mame</strong> (défaut)</td><td>Tout le monde</td><td>Intégré à RetroArch.</td><td>Pas de sauvegardes instantanées.</td></tr><tr><td><strong>mame64</strong> (MAME)</td><td>Utilisateurs de MAME</td><td>MAME autonome, toujours à jour.</td><td>Pas de sauvegardes instantanées.</td></tr></tbody></table>
 
-## Bios
+**En cas de doute, gardez libretro: mame.**
 
-<table><thead><tr><th width="172">Fichier BIOS</th><th width="205">Dossier</th><th>md5</th></tr></thead><tbody><tr><td>gamecom.xml</td><td><code>\bios\mame\hash</code></td><td></td></tr><tr><td>gamecom.zip</td><td><code>\bios</code></td><td>Voir ci-dessous</td></tr></tbody></table>
+## BIOS
 
-### Contenu du fichier BIOS
+<table><thead><tr><th width="126.5">Fichier</th><th width="153.75">Dossier</th><th>Contenu</th><th>Utilisé par</th></tr></thead><tbody><tr><td><code>gamecom.zip</code></td><td><code>bios</code></td><td><code>internal.bin</code> (f7bcefb6daf923c8e5ea2eb69f619efe), <code>external.bin</code> (813364d4863b1d7b7b8fd6a97a416bcf)</td><td>Tous les émulateurs (obligatoire)</td></tr><tr><td><code>gamecom.xml</code></td><td><code>bios\mame\hash</code></td><td>Liste des cartouches de MAME</td><td>Tous les émulateurs</td></tr></tbody></table>
 
-```
-gamecom.zip
-- external.bin "813364d4863b1d7b7b8fd6a97a416bcf"
-- internal.bin "f7bcefb6daf923c8e5ea2eb69f619efe"
-```
+## Quel format de jeu ?
+
+<table><thead><tr><th width="141.5">Format</th><th>Description</th></tr></thead><tbody><tr><td><strong>.bin</strong>, <strong>.tgc</strong></td><td>Image de la cartouche.</td></tr><tr><td><strong>.zip</strong>, <strong>.7z</strong></td><td>Cartouche compressée, ou romset de la liste logicielle <code>gamecom</code> de MAME.</td></tr></tbody></table>
 
 ## Contrôles
 
-| Retrobat                                              | Game.com |
-| ----------------------------------------------------- | -------- |
-| START                                                 | MENU     |
-| SELECT                                                | PAUSE    |
-| D-PAD                                                 | D-PAD    |
-| Stick analogique gauche                               | D-PAD    |
-| Stick analogique droit                                |          |
-| ![](<../../../.gitbook/assets/image (33).png>)        | A        |
-| ![](<../../../.gitbook/assets/image (20) (1).png>)    | C        |
-| ![](<../../../.gitbook/assets/image (7) (1) (1).png>) | D        |
-| ![](<../../../.gitbook/assets/image (35).png>)        | B        |
-| L1                                                    | L1       |
-| R1                                                    | R1       |
-| L2                                                    |          |
-| R2                                                    |          |
-| L3                                                    |          |
-| R3                                                    |          |
+RetroBat configure automatiquement les manettes. La console a une croix, quatre boutons A, B, C et D, les boutons Menu et Pause, et un écran tactile.
 
-## Information spécifique au système
+<table><thead><tr><th width="316.5">Manette RetroBat</th><th>Game.com</th></tr></thead><tbody><tr><td>Croix directionnelle, stick gauche</td><td>Croix</td></tr><tr><td>OUEST</td><td>A</td></tr><tr><td>NORD</td><td>B</td></tr><tr><td>SUD</td><td>C</td></tr><tr><td>EST</td><td>D</td></tr><tr><td>L1</td><td>Menu</td></tr><tr><td>R1</td><td>Pause</td></tr><tr><td>R2</td><td>Appui du stylet</td></tr></tbody></table>
 
-Aucune information spécifique au système.
+Au clavier (MAME) : `S` pour le son, `N` pour la remise à zéro.
+
+### Raccourcis
+
+Le core libretro utilise les raccourcis standards de RetroArch. MAME utilise les raccourcis communs de RetroBat. Voir la page [**Raccourcis**](../../../navigation/hotkeys.md).
+
+## Problèmes connus
+
+<table><thead><tr><th width="224">Problème</th><th>Solution</th></tr></thead><tbody><tr><td>Le jeu ne démarre pas</td><td><code>gamecom.zip</code> manque dans <code>bios</code>, ou il ne correspond pas à la version de MAME.</td></tr></tbody></table>

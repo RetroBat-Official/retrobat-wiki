@@ -4,36 +4,45 @@ description: Bitcorp.
 
 # Gamate
 
-<div align="left"><figure><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/52ff37c9e265587d006945a2ba695b5a962b3a3d/art/logos/gamate.svg" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (907).png" alt="" width="473"><figcaption></figcaption></figure></div>
 
-Console de jeu portable - Durée de vie : 1990 - 1994
+## Présentation
+
+La **Gamate** (Bit Corporation, 1990) est une console portable taïwanaise à écran monochrome, sortie face à la Game Boy. Elle a été vendue en Asie, en Europe et en Amérique du Nord jusqu'en 1994, avec plusieurs dizaines de jeux sur cartouche.
 
 {% embed url="https://en.wikipedia.org/wiki/Gamate" %}
 
-## Information
+## En bref
 
-<table data-header-hidden><thead><tr><th width="184"></th><th></th><th data-hidden></th></tr></thead><tbody><tr><td><strong>Émulateurs</strong></td><td><ul><li>libretro : mame</li><li>mame64</li></ul></td><td></td></tr><tr><td><strong>Dossier des jeux</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span>roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> gamate</td><td></td></tr><tr><td><strong>Extensions</strong></td><td>.bin .zip</td><td></td></tr><tr><td><strong>Groupe</strong></td><td>MESS</td><td></td></tr><tr><td><strong>Modèle émulé</strong></td><td>gamate</td><td></td></tr><tr><td><strong>Softlists</strong></td><td>gamate</td><td></td></tr><tr><td><strong>Types de Média</strong></td><td>cartouche</td><td></td></tr></tbody></table>
+<table><thead><tr><th width="290.25"></th><th></th></tr></thead><tbody><tr><td><strong>Dossier des jeux</strong></td><td><code>roms\gamate</code></td></tr><tr><td><strong>Extensions</strong></td><td>.bin .zip</td></tr><tr><td><strong>Émulateur par défaut</strong></td><td>libretro: mame</td></tr><tr><td><strong>BIOS</strong></td><td><code>gamate.zip</code></td></tr><tr><td><strong>Configuration des manettes</strong></td><td>Automatique, tous les émulateurs</td></tr><tr><td><strong>Sauvegardes instantanées</strong></td><td>Non</td></tr><tr><td><strong>RetroAchievements</strong></td><td>Non</td></tr><tr><td><strong>Jeu en réseau</strong></td><td>Non</td></tr></tbody></table>
 
-## Fonctionnalités
+## Quel émulateur choisir ?
 
-<table><thead><tr><th width="256">Succès Rétro</th><th width="243">Parties en Réseau</th><th>Auto configuration des contrôles</th></tr></thead><tbody><tr><td>NON</td><td>NON</td><td>NON</td></tr></tbody></table>
+| Émulateur                   | Pour qui ?           | Points forts                    | Limites                          |
+| --------------------------- | -------------------- | ------------------------------- | -------------------------------- |
+| **libretro: mame** (défaut) | Tout le monde        | Intégré à RetroArch.            | Pas de sauvegardes instantanées. |
+| **mame64** (MAME)           | Utilisateurs de MAME | MAME autonome, toujours à jour. | Pas de sauvegardes instantanées. |
+
+**En cas de doute, gardez libretro: mame.**
 
 ## BIOS
 
-<table><thead><tr><th width="209.55555555555557">Fichier BIOS</th><th width="189">Dossier</th><th>md5</th></tr></thead><tbody><tr><td>gamate.xml</td><td><code>\bios\mame\hash</code></td><td></td></tr><tr><td>gamate.zip</td><td><code>\bios</code></td><td>Voir ci-dessous</td></tr></tbody></table>
+<table><thead><tr><th width="135.25">Fichier</th><th width="165.75">Dossier</th><th width="275.5">Contenu</th><th>Utilisé par</th></tr></thead><tbody><tr><td><code>gamate.zip</code></td><td><code>bios</code></td><td><code>gamate_bios_bit.bin</code> (b411167df6dd563111729296f4c547f6), <code>gamate_bios_umc.bin</code> (ef67993a94503c4b7798b5901c7dda52)</td><td>Tous les émulateurs (obligatoire)</td></tr><tr><td><code>gamate.xml</code></td><td><code>bios\mame\hash</code></td><td>Liste des cartouches de MAME</td><td>Tous les émulateurs</td></tr></tbody></table>
 
-### Contenu du fichier BIOS
+## Quel format de jeu ?
 
-```
-gamate.zip
-- gamate_bios_bit.bin "b411167df6dd563111729296f4c547f6"
-- gamate_bios_umc.bin "ef67993a94503c4b7798b5901c7dda52"
-```
+<table><thead><tr><th width="136.5">Format</th><th>Description</th></tr></thead><tbody><tr><td><strong>.bin</strong></td><td>Image de la cartouche.</td></tr><tr><td><strong>.zip</strong></td><td>Cartouche compressée, ou romset de la liste logicielle <code>gamate</code> de MAME.</td></tr></tbody></table>
 
 ## Contrôles
 
-<table><thead><tr><th width="258">RetroBat</th><th width="443">Gamate</th></tr></thead><tbody><tr><td>START</td><td>START</td></tr><tr><td>SELECT</td><td>SELECT</td></tr><tr><td>D-PAD</td><td>D-PAD</td></tr><tr><td>Stick analogique gauche</td><td></td></tr><tr><td>Stick analogique droit</td><td></td></tr><tr><td><img src="../../../.gitbook/assets/image (20) (1).png" alt="A"></td><td>B</td></tr><tr><td><img src="../../../.gitbook/assets/image (7) (1) (1).png" alt="B"></td><td>A</td></tr><tr><td><img src="../../../.gitbook/assets/image (35).png" alt="" data-size="original"></td><td></td></tr><tr><td><img src="../../../.gitbook/assets/image (33).png" alt="" data-size="line"></td><td></td></tr><tr><td>L1</td><td></td></tr><tr><td>R1</td><td></td></tr><tr><td>L2</td><td></td></tr><tr><td>R2</td><td></td></tr><tr><td>L3</td><td></td></tr><tr><td>R3</td><td></td></tr></tbody></table>
+RetroBat configure automatiquement les manettes.
 
-## Information spécifique au système
+<table><thead><tr><th width="312.75">Manette RetroBat</th><th>Gamate</th></tr></thead><tbody><tr><td>Croix directionnelle, stick gauche</td><td>Croix</td></tr><tr><td>EST</td><td>A</td></tr><tr><td>SUD</td><td>B</td></tr><tr><td>START</td><td>Start / Pause</td></tr><tr><td>SELECT</td><td>Select</td></tr></tbody></table>
 
-Aucune information spécifique au système.
+### Raccourcis
+
+Le core libretro utilise les raccourcis standards de RetroArch. MAME utilise les raccourcis communs de RetroBat. Voir la page [**Raccourcis**](../../../navigation/hotkeys.md).
+
+## Problèmes connus
+
+<table><thead><tr><th width="237.75">Problème</th><th>Solution</th></tr></thead><tbody><tr><td>Le jeu ne démarre pas</td><td><code>gamate.zip</code> manque dans <code>bios</code>, ou il ne correspond pas à la version de MAME.</td></tr></tbody></table>

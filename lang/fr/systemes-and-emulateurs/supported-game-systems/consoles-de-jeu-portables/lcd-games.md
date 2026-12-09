@@ -1,6 +1,6 @@
 # LCD Games
 
-<div align="left"><figure><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/91d85c7849cc550b0cac4e75cb8e0923d3b61b5e/art/logos/lcdgames-fr.svg" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (911).png" alt="" width="501"><figcaption></figcaption></figure></div>
 
 Mini-consoles LCD
 

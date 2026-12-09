@@ -37,8 +37,9 @@ RetroBat configure automatiquement les manettes (deux joueurs).
 | Manette RetroBat          | libretro: jollycv | MAME (libretro: mame, mame64) |
 | ------------------------- | ----------------- | ----------------------------- |
 | Croix directionnelle      | Joystick          | Joystick                      |
-| SUD                       | Tir gauche        | Tir gauche                    |
-| EST                       | Tir droit         | Tir droit                     |
+| SUD                       | Tir gauche        | Bouton 2                      |
+| EST                       | Tir droit         | —                             |
+| OUEST                     | —                 | Bouton 1                      |
 | SELECT                    | Start 1           | —                             |
 | START                     | Start 2           | —                             |
 | L2 + SELECT ou L2 + START | RESET             | —                             |
