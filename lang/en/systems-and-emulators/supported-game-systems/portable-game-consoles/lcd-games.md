@@ -2,44 +2,91 @@
 
 <div align="left"><figure><img src="../../../.gitbook/assets/image (880).png" alt="" width="501"><figcaption></figcaption></figure></div>
 
-Handheld LCD Games
+## Overview
+
+**LCD games** are the handheld electronic games of the 1980s and 1990s: Tiger Electronics, Konami, Bandai, Casio, Tomy, Nelsonic… Each device holds a single game, which shows fixed figures on a liquid crystal display (LCD). Many adapted arcade games or famous licences (films, cartoons, Sonic, Mortal Kombat…).
+
+Nintendo's **Game & Watch** have their own system in RetroBat. The **LCD Games** system holds the other brands.
 
 {% embed url="https://en.wikipedia.org/wiki/Handheld_electronic_game" %}
 
-## Information
+## At a glance
 
-<table data-header-hidden><thead><tr><th width="184"></th><th></th><th data-hidden></th></tr></thead><tbody><tr><td><strong>Emulators</strong></td><td><ul><li>libretro: mame</li><li>libretro: gw</li><li>mame64</li></ul></td><td></td></tr><tr><td><strong>Games Location</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span>roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> lcdgames</td><td></td></tr><tr><td><strong>File extensions</strong></td><td>.zip</td><td></td></tr></tbody></table>
+<table><thead><tr><th width="237.75"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\lcdgames</code></td></tr><tr><td><strong>Extensions</strong></td><td>.zip</td></tr><tr><td><strong>Default emulator</strong></td><td>libretro: mame</td></tr><tr><td><strong>BIOS</strong></td><td>None</td></tr><tr><td><strong>Controller setup</strong></td><td>Automatic, every emulator</td></tr><tr><td><strong>Save states</strong></td><td>libretro: mame; MAME with hotkeys; not with libretro: gw</td></tr><tr><td><strong>RetroAchievements</strong></td><td>No</td></tr><tr><td><strong>Netplay</strong></td><td>libretro: mame</td></tr></tbody></table>
 
-## System Features
+By default, **LCD Games** is grouped with the **Game & Watch** system: its games appear in the Game & Watch group. To split it, see the [**System view and game view**](../../../navigation/system-view-and-game-view.md#grouped-systems) page, _Grouped systems_ section.
 
-<table><thead><tr><th width="256">Retroachievements</th><th width="243">Netplay</th><th>Controller autoconfig</th></tr></thead><tbody><tr><td>NO</td><td>NO</td><td>NO</td></tr></tbody></table>
+## Which emulator should I use?
+
+The two emulator families do not use the same files: an `.mgw` game only works with **libretro: gw**, a MAME romset only with MAME.
+
+<table><thead><tr><th width="152.75">Emulator</th><th width="162.25">For whom?</th><th>Strengths</th><th>Limitations</th></tr></thead><tbody><tr><td><strong>libretro: mame</strong> (default)</td><td>Everyone</td><td>Emulates the real chip of each game: hundreds of games. Save states, netplay.</td><td>MAME romsets, plus an artwork file to add for the device background.</td></tr><tr><td><strong>libretro: gw</strong></td><td>Games from the libretro: gw pack</td><td>Ready-to-play simulators, device background included.</td><td>Only a few games, and only as <code>.mgw</code> zipped in a <code>.zip</code> in this system. No save states or netplay.</td></tr><tr><td><strong>mame64</strong> (MAME)</td><td>MAME users</td><td>Same games as libretro: mame, with standalone MAME.</td><td>Save states with hotkeys.</td></tr></tbody></table>
+
+**When in doubt, keep libretro: mame.**
+
+The libretro: gw pack mostly holds Game & Watch games: it is described on the **Game & Watch** page.
 
 ## BIOS
 
-No BIOS required for LCD games.
+No BIOS is needed.
+
+## Which game format?
+
+<table><thead><tr><th width="109.5">Format</th><th width="166.5">Emulator</th><th>Description</th></tr></thead><tbody><tr><td><strong>.zip</strong></td><td>MAME</td><td>MAME romset of the game (for example <code>tgaiden.zip</code> for Tiger's Ninja Gaiden). The LCD screen is included in the romset.</td></tr><tr><td><strong>.zip</strong></td><td>libretro: gw</td><td><code>.mgw</code> simulator zipped in a <code>.zip</code>.</td></tr></tbody></table>
 
 ## Controls
 
-The controls is usually unique to each LCD game.
+RetroBat sets up the controllers automatically for every emulator. Buttons change from one game to another.
 
-<table><thead><tr><th width="258">RetroBat key</th><th width="443">Handheld key</th></tr></thead><tbody><tr><td>START</td><td>START</td></tr><tr><td>SELECT</td><td>SELECT</td></tr><tr><td>D-PAD</td><td>Stick</td></tr><tr><td>Left Analog stick</td><td>Stick</td></tr><tr><td>Right Analog stick</td><td></td></tr><tr><td><img src="../../../.gitbook/assets/image (30).png" alt="A"></td><td>B</td></tr><tr><td><img src="../../../.gitbook/assets/image (16) (1).png" alt="B"></td><td>A</td></tr><tr><td><img src="../../../.gitbook/assets/image (50).png" alt="" data-size="original"></td><td>X</td></tr><tr><td><img src="../../../.gitbook/assets/image (48).png" alt="" data-size="line"></td><td>Y</td></tr><tr><td>L1</td><td>5</td></tr><tr><td>R1</td><td>6</td></tr><tr><td>L2</td><td></td></tr><tr><td>R2</td><td></td></tr><tr><td>L3</td><td></td></tr><tr><td>R3</td><td></td></tr></tbody></table>
+### MAME (libretro: mame and mame64)
 
-## Specific system information
+<table><thead><tr><th width="339">RetroBat controller</th><th>LCD game</th></tr></thead><tbody><tr><td>D-pad, left stick</td><td>D-pad or direction buttons</td></tr><tr><td>SOUTH, EAST, WEST, NORTH, L1, R1…</td><td>Game action buttons</td></tr><tr><td>START, SELECT</td><td>Start, Select, Mode… buttons, depending on the game</td></tr></tbody></table>
 
-### How to run games
+The MAME menu **Input (this machine)** lists the game buttons and where they are on the controller. With **mame64**, open it with **SELECT + SOUTH** or the **TAB** key.
 
-Games need 2 different files to work: a file of type "_rom"_ and a file of type "_artwork"_.\
-\
-Place the rom file in .zip format in the `\roms\lcdgames` folder.
+### libretro: gw
 
-<div align="left"><figure><img src="https://i.imgur.com/0VYlmPG.png" alt=""><figcaption></figcaption></figure></div>
+<table><thead><tr><th width="220.25">RetroBat controller</th><th>Action</th></tr></thead><tbody><tr><td>START</td><td>Shows or hides the help: the game buttons on the controller</td></tr><tr><td>SELECT</td><td>Opens the menu, then moves to the next choice (Game A, Game B, Time, Zoom…)</td></tr><tr><td>START (menu open)</td><td>Confirms the choice</td></tr></tbody></table>
 
-Place the artwork in the `\saves\mame\artwork`folder, files must have exactly the same name as the game rom file and be in .zip format.&#x20;
+### Hotkeys
 
-<div align="left"><figure><img src="../../../.gitbook/assets/MwEbQkp.png" alt=""><figcaption></figcaption></figure></div>
+The libretro cores use the standard RetroArch hotkeys. MAME uses the common RetroBat hotkeys. See the [**Hotkeys**](../../../navigation/hotkeys.md) page.
 
-Then, in Retrobat, go to the **Game & Watch** system and select the emulator for the game.
+## Folders
 
-{% hint style="info" %}
-By default, LCD Games is grouped with Games & Watch system, you can ungroup it by following the [guide](../../../navigation/system-view-and-game-view.md#grouped-systems).
-{% endhint %}
+| Content                           | Folder                         |
+| --------------------------------- | ------------------------------ |
+| libretro: gw: saves (high scores) | `saves\lcdgames`               |
+| libretro: mame: save states       | `saves\lcdgames\libretro.mame` |
+| MAME: game saves                  | `saves\mame\nvram`             |
+| MAME: save states                 | `saves\mame\states`            |
+| MAME: key configuration           | `saves\mame\cfg`               |
+| Artwork (MAME game backgrounds)   | `saves\mame\artwork`           |
+| Screenshots                       | `screenshots`                  |
+
+## Guides
+
+### Playing with MAME
+
+1. Copy the game's MAME romset (for example `tgaiden.zip`) to `roms\lcdgames`.
+
+<div align="left"><figure><img src="../../../.gitbook/assets/image (884).png" alt=""><figcaption></figcaption></figure></div>
+
+2. Copy its artwork (a `.zip` with the same name, for example `tgaiden.zip`) to `saves\mame\artwork`. Without it, the game runs, but only the LCD screen shows, without the device background.
+
+<div align="left"><figure><img src="../../../.gitbook/assets/image (885).png" alt=""><figcaption></figcaption></figure></div>
+
+3. Update the game list.
+
+### Other useful options
+
+<table><thead><tr><th width="215.75">Emulator</th><th>Option</th><th>Effect</th></tr></thead><tbody><tr><td>libretro: mame, mame64</td><td><strong>VISUAL RENDERING > DISABLE ARTWORK</strong></td><td>Shows the LCD screen alone, without the artwork.</td></tr></tbody></table>
+
+## Known issues
+
+| Issue                                             | Solution                                                                                                                   |
+| ------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| MAME game without background, only the LCD screen | Add the game artwork to `saves\mame\artwork`, with the same name as the romset, and check that **DISABLE ARTWORK** is off. |
+| A game does not start with libretro: gw           | This core only reads `.mgw` files: a MAME romset only works with **libretro: mame** or **mame64**.                         |
+| The game does not react to START                  | The power button is not the same in every game: check the MAME **Input (this machine)** menu.                              |
+| LCD games do not show in the system list          | They are in the **Game & Watch** group.                                                                                    |
