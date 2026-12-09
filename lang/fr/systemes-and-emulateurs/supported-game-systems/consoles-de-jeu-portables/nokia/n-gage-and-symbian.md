@@ -6,124 +6,123 @@ description: Nokia
 
 <div align="left"><figure><img src="../../../../.gitbook/assets/image (914).png" alt=""><figcaption></figcaption></figure></div>
 
-Console de jeu portable - Durée de vie : 2003 - 2006
+## Présentation
+
+Le **N-Gage** (Nokia, 2003) est à la fois un téléphone mobile et une console portable. Il fonctionne sous Symbian (S60) et lit ses jeux sur des cartes mémoire MMC. Une version revue, le **N-Gage QD**, sort en 2004. Une soixantaine de jeux sont sortis, dont Tony Hawk's Pro Skater, Rayman 3, Splinter Cell ou Pandemonium!.
+
+L'émulateur **EKA2L1** émule les téléphones Symbian : en plus des jeux N-Gage, il lance aussi les jeux et applications d'autres téléphones Nokia (N70, N95, 5230…). D'où le nom du système dans RetroBat : **N-Gage & Symbian**.
 
 {% embed url="https://en.wikipedia.org/wiki/N-Gage_(device)" fullWidth="false" %}
 
-## Information
+## En bref
 
-<table data-header-hidden><thead><tr><th width="184"></th><th></th><th data-hidden></th></tr></thead><tbody><tr><td><strong>Émulateurs</strong></td><td><ul><li>eka2l1</li></ul></td><td></td></tr><tr><td><strong>Dossier des jeux</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c1">📁</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> ngage</td><td></td></tr><tr><td><strong>Extensions</strong></td><td>.ngage .symbian</td><td></td></tr></tbody></table>
+<table><thead><tr><th width="264"></th><th></th></tr></thead><tbody><tr><td><strong>Dossier des jeux</strong></td><td><code>roms\ngage</code></td></tr><tr><td><strong>Extensions</strong></td><td>.ngage .symbian</td></tr><tr><td><strong>Émulateur par défaut</strong></td><td>eka2l1</td></tr><tr><td><strong>BIOS</strong></td><td>Firmware du téléphone (<code>SYM.ROM</code> du N-Gage), à installer dans l'émulateur</td></tr><tr><td><strong>Configuration des manettes</strong></td><td>Automatique (joueur 1)</td></tr><tr><td><strong>Sauvegardes instantanées</strong></td><td>Non</td></tr><tr><td><strong>RetroAchievements</strong></td><td>Non</td></tr><tr><td><strong>Jeu en réseau</strong></td><td>Non</td></tr></tbody></table>
 
-## Fonctionnalités
+## Quel émulateur choisir ?
 
-<table><thead><tr><th width="256">Succès Rétro</th><th width="243">Parties en Réseau</th><th>Auto configuration des contrôles</th></tr></thead><tbody><tr><td>NON</td><td>NON</td><td>OUI (incomplet)</td></tr></tbody></table>
+Un seul émulateur : **EKA2L1**, émulateur autonome de téléphones Symbian.
 
 ## BIOS
 
-<table><thead><tr><th width="187">Bios </th><th width="327">Dossier</th><th>remark</th></tr></thead><tbody><tr><td>SYM.ROM</td><td><code>bios\eka2l1\data\roms\NEM-4</code></td><td>ngage</td></tr><tr><td>SYM.ROM</td><td><code>bios\eka2l1\data\roms\rae-6</code></td><td>9300</td></tr><tr><td>SYM.ROM</td><td><code>bios\eka2l1\data\roms\rh-29</code></td><td>N-GAGE QD</td></tr><tr><td>SYM.ROM</td><td><code>bios\eka2l1\data\roms\rm-84</code></td><td>N70</td></tr><tr><td>SYM.ROM</td><td><code>bios\eka2l1\data\roms\rm-320</code></td><td>N95</td></tr><tr><td>SYM.ROM</td><td><code>bios\eka2l1\data\roms\rm-409</code></td><td>XPress Music 5320d-1</td></tr><tr><td>SYM.ROM</td><td><code>bios\eka2l1\data\roms\rm-588</code></td><td>5230</td></tr><tr><td>SYM.ROM</td><td><code>bios\eka2l1\data\roms\rm-707</code></td><td>X7-00</td></tr></tbody></table>
+EKA2L1 a besoin du firmware de chaque téléphone émulé. RetroBat ne le fournit pas. Il doit être **installé dans l'émulateur** avant de lancer un jeu (voir [**Guides**](n-gage-and-symbian.md#installer-le-firmware-du-n-gage)). Une fois installé, EKA2L1 le range dans `bios\eka2l1\data\roms`.
 
-{% hint style="info" %}
-La ROM doit être installée dans l'émulateur avant de pouvoir lancer un jeu depuis RetroBat.
-{% endhint %}
+<table><thead><tr><th width="126.5">Fichier</th><th>Dossier</th><th>Téléphone</th><th>Utilisé par</th></tr></thead><tbody><tr><td><code>SYM.ROM</code></td><td><code>bios\eka2l1\data\roms\NEM-4</code></td><td>N-Gage (S60v1) (64a95a4a884cf4cc15a566b856603193)</td><td>Jeux N-Gage (obligatoire)</td></tr><tr><td><code>SYM.ROM</code></td><td><code>bios\eka2l1\data\roms\RH-29</code></td><td>N-Gage QD (S60v1)</td><td>Facultatif</td></tr><tr><td><code>SYM.ROM</code></td><td><code>bios\eka2l1\data\roms\RM-84</code></td><td>N70 (S60v2)</td><td>Facultatif</td></tr><tr><td><code>SYM.ROM</code></td><td><code>bios\eka2l1\data\roms\RM-320</code></td><td>N95 (S60v3)</td><td>Facultatif</td></tr><tr><td><code>SYM.ROM</code></td><td><code>bios\eka2l1\data\roms\RM-409</code></td><td>XpressMusic 5320d-1 (S60v3)</td><td>Facultatif</td></tr><tr><td><code>SYM.ROM</code></td><td><code>bios\eka2l1\data\roms\RM-588</code></td><td>5230 (S60v5)</td><td>Facultatif</td></tr><tr><td><code>SYM.ROM</code></td><td><code>bios\eka2l1\data\roms\RAE-6</code></td><td>9300 (S80)</td><td>Facultatif</td></tr><tr><td><code>SYM.ROM</code></td><td><code>bios\eka2l1\data\roms\RM-707</code></td><td>X7-00 (Belle)</td><td>Facultatif</td></tr></tbody></table>
+
+RetroBat vérifie la présence du firmware du N-Gage.
+
+## Quel format de jeu ?
+
+<table><thead><tr><th width="131.5">Format</th><th>Description</th></tr></thead><tbody><tr><td><strong>.ngage</strong></td><td>Dossier d'un jeu N-Gage (copie de la carte MMC, avec son sous-dossier <code>System\Apps</code>), renommé pour finir par <code>.ngage</code>. RetroBat le monte comme carte mémoire et lance le jeu.</td></tr><tr><td><strong>.symbian</strong></td><td>Fichier texte qui contient le nom d'une application déjà installée dans EKA2L1. Sert pour les autres jeux Symbian.</td></tr></tbody></table>
 
 ## Contrôles
 
-| RetroBat                                                                           | N-Gage                                                 |
-| ---------------------------------------------------------------------------------- | ------------------------------------------------------ |
-| START                                                                              | Touche programmable droite                             |
-| SELECT / BACK                                                                      | Touche programmable gauche                             |
-| D-PAD                                                                              | D-PAD                                                  |
-| Stick analogique gauche                                                            |                                                        |
-| Stick analogique droit                                                             | <p>Haut : 0<br>Gauche : 7<br>Bas : 8<br>Droite : 9</p> |
-| ![A](<../../../../.gitbook/assets/image (20) (1).png>)                             | 4                                                      |
-| ![B](<../../../../.gitbook/assets/image (7) (1) (1).png>)                          | 5                                                      |
-| <img src="../../../../.gitbook/assets/image (35).png" alt="" data-size="original"> | 2                                                      |
-| <img src="../../../../.gitbook/assets/image (33).png" alt="" data-size="line">     | 1                                                      |
-| L1                                                                                 | 3                                                      |
-| R1                                                                                 | 6                                                      |
-| L2                                                                                 | Etoile (\*)                                            |
-| R2                                                                                 | Diese (#)                                              |
-| L3                                                                                 | Touche programmable centrale                           |
-| R3                                                                                 | Touche programmable verte                              |
+RetroBat configure automatiquement la manette du joueur 1.
 
-## Information spécifique au système
+<table><thead><tr><th width="252.75">Manette RetroBat</th><th>N-Gage</th></tr></thead><tbody><tr><td>Croix directionnelle</td><td>Croix</td></tr><tr><td>SUD</td><td>4</td></tr><tr><td>EST</td><td>5</td></tr><tr><td>OUEST</td><td>1</td></tr><tr><td>NORD</td><td>2</td></tr><tr><td>L1</td><td>3</td></tr><tr><td>R1</td><td>6</td></tr><tr><td>L2</td><td>Étoile (*)</td></tr><tr><td>R2</td><td>Dièse (#)</td></tr><tr><td>Stick droit</td><td>Haut : 0, gauche : 7, bas : 8, droite : 9</td></tr><tr><td>L3</td><td>Touche programmable centrale</td></tr><tr><td>SELECT</td><td>Touche programmable gauche</td></tr><tr><td>START</td><td>Touche programmable droite</td></tr></tbody></table>
 
-### Premier démarrage / configuration de l'émulateur
+La touche verte (appel) est sur la touche **F3** du clavier, la touche rouge (raccrocher) sur **F4**.
 
-Avant de commencer à utiliser l'émulateur, il est nécessaire de paramétrer le Nokia N-Gage depuis l'émulateur.
+### Raccourcis
 
-{% hint style="info" %}
-Une copie de la rom N-Gage NEM-4 est nécessaire pour réaliser cette étape, RetroBat ne fournit pas ce fichier.
-{% endhint %}
+EKA2L1 utilise les raccourcis communs de RetroBat (**HOTKEY + START** pour quitter). Voir la page [**Raccourcis**](../../../../navigation/hotkeys.md).
 
-Depuis le menu RetroBat lancez l'émulateur EKA2L1 :
+## Dossiers
 
-<div align="left"><figure><img src="https://i.imgur.com/8uq6sZD.png" alt=""><figcaption></figcaption></figure></div>
+| Contenu                                                                                                  | Dossier                       |
+| -------------------------------------------------------------------------------------------------------- | ----------------------------- |
+| Jeux                                                                                                     | `roms\ngage`                  |
+| Données de l'émulateur (téléphones installés, mémoire du téléphone, carte mémoire, sauvegardes des jeux) | `bios\eka2l1\data`            |
+| Applications installées dans l'émulateur                                                                 | `bios\eka2l1\data\drives\e`   |
+| Configuration de l'émulateur                                                                             | `emulators\eka2l1\config.yml` |
 
-Depuis l'émulateur, cliquez sur le menu "paramètres", et dans l'onglet Général du nouveau menu, renseignez le dossier `\bios\eka2l1\data` comme chemin pour les dossiers de données **:**
+## Guides
 
-<div align="left"><figure><img src="https://i.imgur.com/PVxvecz.png" alt=""><figcaption></figcaption></figure></div>
+### Installer le firmware du N-Gage
 
-Fermer la fenêtre des paramètres et sélectionnez Fichier > installer > Appareil :
+À faire une seule fois, avant le premier jeu. Il faut une copie du firmware du N-Gage (`SYM.ROM`, NEM-4).
 
-<div align="left"><figure><img src="https://i.imgur.com/4YTH5N7.png" alt=""><figcaption></figcaption></figure></div>
+1. Copiez `SYM.ROM` dans `bios\eka2l1\data\roms\NEM-4`.
+2. Lancez EKA2L1 depuis le menu de RetroBat.
 
-Naviguez jusqu'a l'emplacement du fichier **SYM.ROM** qui doit être placé dans le dossier `\bios\eka2l1\data\roms\NEM-4` de votre installation RetroBat :
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (919).png" alt=""><figcaption></figcaption></figure></div>
 
-<div align="left"><figure><img src="https://i.imgur.com/mChh9GO.png" alt=""><figcaption></figcaption></figure></div>
+3. Choisissez **Fichier > Installer > Appareil**.
 
-Cliquez sur "installer" :
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (920).png" alt=""><figcaption></figcaption></figure></div>
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/tI2Pcds.png" alt=""><figcaption></figcaption></figure></div>
+4. Sélectionnez le fichier `SYM.ROM` du dossier `bios\eka2l1\data\roms\NEM-4`.
 
-Vous pouvez désormais quitter l'émulateur.
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (921).png" alt=""><figcaption></figcaption></figure></div>
 
+5. Cliquez sur **Installer**, puis quittez l'émulateur.
 
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (927).png" alt=""><figcaption></figcaption></figure></div>
 
-### Formats de fichiers acceptés
+Le dossier de données de l'émulateur (`bios\eka2l1\data`) est déjà réglé par RetroBat. Les autres téléphones s'installent de la même façon, avec leur propre firmware. Pour les téléphones S60v3 et plus récents, EKA2L1 demande aussi le paquet du firmware (`.rpkg`).
 
-Jusqu'à maintenant, seuls les vrais jeux N-Gage au format "dossier" (contenant un sous-dossier System > Apps) sont compatibles.
+### Ajouter un jeu N-Gage
 
-Voici un exemple d'un dossier de jeu tel qu'il doit se présenter dans le dossier  `\roms\ngage` de votre installation RetroBat :
+1. Copiez le dossier du jeu (celui qui contient `System\Apps`) dans `roms\ngage`.
+2. Renommez-le pour qu'il finisse par `.ngage`, par exemple `Rayman 3.ngage`. Sans cette extension, RetroBat ne le voit pas.
 
-<div align="left"><figure><img src="https://i.imgur.com/wUcyu53.png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (922).png" alt=""><figcaption></figcaption></figure></div>
 
-{% hint style="info" %}
-N'oubliez pas de renommer le dossier de jeu de façon à ce qu'il finisse par ".ngage" a la fin, dans le cas contraire, il ne serait pas reconnu par RetroBat.
-{% endhint %}
+3. Mettez à jour la liste des jeux.
 
-#### Autres jeux symbian
+### Ajouter un autre jeu Symbian
 
-Les jeux symbian doivent au préalable être installés dans l'émulateur EKA2L1.
+Ces jeux s'installent d'abord dans EKA2L1. Un jeu installé n'est visible que sur le téléphone pour lequel il a été installé.
 
-{% hint style="warning" %}
-Les jeux installés ne seront visible que pour le modèle de NOKIA pour lequel ils ont été installés.
-{% endhint %}
+1. Lancez EKA2L1 depuis le menu de RetroBat, choisissez le téléphone, puis installez le jeu (fichier `.sis` ou `.sisx`).
 
-<div align="left"><figure><img src="https://i.imgur.com/cPdweb3.png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (923).png" alt=""><figcaption></figcaption></figure></div>
 
-Une fois le jeu installé, récupérer l'"Application Name" dans l'émulateur:
+2. Notez le nom de l'application (**Application Name**) dans la liste des applications d'EKA2L1.
 
-<div align="left"><figure><img src="https://i.imgur.com/ZHR11OX.png" alt=""><figcaption><p>Le nom de l'application est "cakarting"</p></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (924).png" alt=""><figcaption><p>Ici, le nom de l'application est « cakarting ».</p></figcaption></figure></div>
 
-Enfin, créer un fichier .txt et y copier le nom exact de l'application:
+3. Créez un fichier texte dans `roms\ngage`, écrivez-y ce nom exact, puis donnez-lui l'extension `.symbian` (par exemple `Mon jeu.symbian`).
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/9YkL68x.png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (925).png" alt=""><figcaption></figcaption></figure></div>
 
-Sauvegarder le fichier avec l'extension `.symbian` dans le dossier `roms\ngage`.
+4. Dans les options avancées du jeu, réglez **ÉMULATION > APPAREIL SYMBIAN** sur le téléphone où le jeu est installé.
 
-{% hint style="danger" %}
-Dans certains cas le nom de l'application est différent du titre affiché sous l'application dans l'émulateur.
-
-Pour ces rares cas, il sera nécessaire de trouver le nom de l'application dans le dossier `retrobat\bios\eka2l1\data\drives\e`.
-{% endhint %}
-
-### Systèmes émulés
-
-Les systèmes suivants peuvent être sélectionnés depuis RetroBat:
-
-<figure><img src="https://i.imgur.com/OENxwSZ.png" alt=""><figcaption></figcaption></figure>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (926).png" alt=""><figcaption></figcaption></figure></div>
 
 {% hint style="warning" %}
-Chaque système nécessite au préalable l'installation de son firmware dans l'émulateur.
+Le nom de l'application est parfois différent du titre affiché sous son icône dans l'émulateur. Dans ce cas, cherchez-le dans le dossier `bios\eka2l1\data\drives\e`.
 {% endhint %}
+
+### Autres options utiles
+
+<table><thead><tr><th width="306.5">Option</th><th>Effet</th></tr></thead><tbody><tr><td><strong>ÉMULATION > APPAREIL SYMBIAN</strong></td><td>Téléphone émulé. N-Gage (NEM-4) par défaut. Son firmware doit être installé.</td></tr><tr><td><strong>MISE À L'ÉCHELLE DE LA SORTIE</strong></td><td>Agrandissement de l'image (4x par défaut) ou étirement à l'écran. Jeux <code>.ngage</code> seulement.</td></tr><tr><td><strong>VIDÉO > ROTATION DE L'ÉCRAN</strong></td><td>Tourne l'image. Jeux <code>.ngage</code> seulement.</td></tr><tr><td><strong>RENDU VISUEL > FILTRE VIDÉO</strong></td><td>Filtre appliqué à l'image (xBR, CRT, LCD…). Jeux <code>.ngage</code> seulement.</td></tr></tbody></table>
+
+## Problèmes connus
+
+| Problème                                        | Solution                                                                                                                  |
+| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Le jeu ne démarre pas                           | Le firmware du téléphone choisi dans **APPAREIL SYMBIAN** n'est pas installé dans EKA2L1.                                 |
+| Un jeu N-Gage n'apparaît pas                    | Le nom du dossier doit finir par `.ngage`.                                                                                |
+| Un jeu `.symbian` ne démarre pas                | Le nom dans le fichier ne correspond pas à l'application, ou le jeu est installé sur un autre téléphone que celui choisi. |
+| Mise à l'échelle, rotation ou filtre sans effet | Ces options ne s'appliquent qu'aux jeux `.ngage`.                                                                         |
+| Pas de touche verte ou rouge sur la manette     | Elles sont sur les touches **F3** et **F4** du clavier.                                                                   |
