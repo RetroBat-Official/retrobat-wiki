@@ -4,88 +4,89 @@ description: Acorn Computers
 
 # BBC Micro
 
-<div align="left"><figure><picture><source srcset="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/91d85c7849cc550b0cac4e75cb8e0923d3b61b5e/art/logos/bbcmicro-w.svg" media="(prefers-color-scheme: dark)"><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/91d85c7849cc550b0cac4e75cb8e0923d3b61b5e/art/logos/bbc.svg" alt=""></picture><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (930).png" alt="" width="464"><figcaption></figcaption></figure></div>
 
-Micro-ordinateur - Durée de vie : 1981 - 1994
+## Présentation
+
+Le **BBC Micro** (Acorn Computers, 1981) a été conçu pour le programme d'initiation à l'informatique de la BBC, la télévision publique britannique. Il repose sur un processeur 6502 à 2 MHz, avec 16 Ko (Model A) ou 32 Ko (Model B) de mémoire. Il a équipé la plupart des écoles du Royaume-Uni. Ses jeux sont nombreux, dont Elite, Repton, Chuckie Egg ou Exile. Acorn l'a décliné en **Master 128** (1986) et **Master Compact**.
 
 {% embed url="https://fr.wikipedia.org/wiki/BBC_Micro" %}
 
-## Information
+## En bref
 
-<table data-header-hidden><thead><tr><th width="184"></th><th></th><th data-hidden></th></tr></thead><tbody><tr><td><strong>Émulateurs</strong></td><td><ul><li>libretro : mame</li><li>libretro: b2</li><li>mame64</li></ul></td><td></td></tr><tr><td><strong>Dossier des jeux</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c1">📁</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> bbcmicro</td><td></td></tr><tr><td><strong>Extensions</strong></td><td>.zip .7zip</td><td></td></tr><tr><td><strong>Group</strong></td><td>MESS</td><td></td></tr><tr><td><strong>Modèles émulés</strong></td><td>bbcb, bbcm, bbcm512, bbcmc</td><td></td></tr><tr><td><strong>Softlists</strong></td><td>bbc_cass, bbc_rom, bbcb_flop, bbcb_flop_orig, bbcb_flop_us, bbcm_cart, bbcm_flop, bbcmc_flop</td><td></td></tr><tr><td><strong>Types de média</strong></td><td>cassette, rom, disquette, cartouche</td><td></td></tr></tbody></table>
+<table><thead><tr><th width="285.25"></th><th></th></tr></thead><tbody><tr><td><strong>Dossier des jeux</strong></td><td><code>roms\bbcmicro</code></td></tr><tr><td><strong>Extensions</strong></td><td>.ssd .dsd .zip .7z</td></tr><tr><td><strong>Émulateur par défaut</strong></td><td>libretro: mame</td></tr><tr><td><strong>BIOS</strong></td><td>MAME : <code>bbcb.zip</code>, <code>bbc_acorn8271.zip</code>, <code>saa5050.zip</code> ; libretro: b2 : aucun</td></tr><tr><td><strong>Configuration des manettes</strong></td><td>libretro: b2 : automatique (joystick) ; MAME : non (clavier, joystick en option)</td></tr><tr><td><strong>Sauvegardes instantanées</strong></td><td>Non</td></tr><tr><td><strong>RetroAchievements</strong></td><td>Non</td></tr><tr><td><strong>Jeu en réseau</strong></td><td>Non</td></tr></tbody></table>
 
-## Fonctionnalités
+## Quel émulateur choisir ?
 
-<table><thead><tr><th width="245">Succès Rétro</th><th width="200">Parties en Réseau</th><th>Auto configuration des contrôles</th></tr></thead><tbody><tr><td>NON</td><td>NON</td><td>NON</td></tr></tbody></table>
+<table><thead><tr><th width="145.25">Émulateur</th><th>Pour qui ?</th><th>Points forts</th><th>Limites</th></tr></thead><tbody><tr><td><strong>libretro: mame</strong> (défaut)</td><td>Romsets MAME</td><td>Cassettes et disquettes des listes de MAME, démarrage automatique. Model B, Master 128, Master 512, Master Compact.</td><td>Pour un fichier hors des listes de MAME, il faut activer <strong>UTILISER LE CHEMIN COMPLET DE LA ROM</strong>. Pas de sauvegarde instantanée.</td></tr><tr><td><strong>libretro: b2</strong></td><td>Disquettes <code>.ssd</code> / <code>.dsd</code></td><td>Émulateur dédié au BBC Micro, très précis. Démarre toutes les disquettes, sans BIOS. Joystick sur la manette.</td><td>Disquettes seulement (pas de cassettes). Pas de sauvegarde instantanée.</td></tr><tr><td><strong>mame64</strong> (MAME)</td><td>Utilisateurs de MAME</td><td>Comme libretro: mame, avec MAME autonome.</td><td>Pas de sauvegarde instantanée.</td></tr></tbody></table>
+
+**En cas de doute, gardez libretro: mame pour les romsets MAME, et prenez libretro: b2 pour les disquettes `.ssd` / `.dsd` d'autres sources.**
 
 ## BIOS
 
-<table><thead><tr><th width="286">Fichier BIOS</th><th width="240.03610108303252">Dossier</th><th>md5</th></tr></thead><tbody><tr><td>bbcb.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>bbc_acorn8271.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>saa5050.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>bbc_tube_80186.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>bbcm.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>bbcmc.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>bbc_bitstik1.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>bbc_bitstik2.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>bbcm512.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>bbc.zip</td><td><code>\bios\mame\samples</code></td><td>See below</td></tr><tr><td>bbc_cass.xml<br>bbc_rom.xml<br>bbcb_flop.xml<br>bbcb_flop_orig.xml<br>bbcb_flop_us.xml<br>bbcm_cart.xml<br>bbcm_flop.xml<br>bbcmc_flop.xml</td><td><code>\bios\mame\hash</code></td><td></td></tr></tbody></table>
+libretro: b2 n'a besoin d'aucun BIOS. Pour MAME :
 
-### Contenu du fichier BIOS
+| Fichier                                | Dossier             | Contenu                                                                  | Utilisé par                            |
+| -------------------------------------- | ------------------- | ------------------------------------------------------------------------ | -------------------------------------- |
+| `bbcb.zip`                             | `bios`              | ROM du Model B (système et BASIC)                                        | MAME (obligatoire)                     |
+| `bbc_acorn8271.zip`                    | `bios`              | ROM du contrôleur de disquettes                                          | MAME (obligatoire)                     |
+| `saa5050.zip`                          | `bios`              | Générateur de caractères du mode Teletext                                | MAME (obligatoire)                     |
+| `bbcm.zip`                             | `bios`              | ROM du Master 128                                                        | MAME, modèles Master 128 et Master 512 |
+| `bbc_tube_80186.zip`                   | `bios`              | ROM du second processeur 80186                                           | MAME, modèle Master 512                |
+| `bbcmc.zip`                            | `bios`              | ROM du Master Compact                                                    | MAME, modèle Master Compact            |
+| `bbc_bitstik1.zip`, `bbc_bitstik2.zip` | `bios`              | ROM des joysticks Bitstik                                                | MAME, avec ces joysticks               |
+| `bbc.zip`                              | `bios\mame\samples` | Bruits du moteur du lecteur de cassettes                                 | MAME (facultatif)                      |
+| `bbc_cass.xml`, `bbcb_flop.xml`…       | `bios\mame\hash`    | Listes des cassettes, disquettes et ROM de MAME (fournies avec RetroBat) | MAME                                   |
 
-```
-bbcb.zip
-- basic1.rom "890f6e3e7fab3340f75b85e93ff29332bc9ecb2e"
-- basic2.rom "4a7393f3a45ea309f744441c16723e2ef447a281"
-- os01.rom "4b0ece6dc139d5d3f4fabd023716fb6f25149b80"
-- os092.rom "dca33995c0d008a527efe923d03333394b01022c"
-- os10.rom "d35f6723132aabe3c4d00fc16fd9ecc6768df753"
-- os12.rom "0d9bcaf6a393c9ce2359ed700ddb53c232c2c45d"
-- cm62024.bin "b369809275cb67dfd8a749265e91adb2d2558ae6"
+## Quel format de jeu ?
 
-bbc_acorn8271.zip
-- dfs090.rom "5cc0f14b8f46855c70eaa653cca4ad079b458732"
-- dfs098.rom "6df3552d5426f3a4625b9a0c7829bdba03f05e84"
-- dnfs100.rom "161f585dc45665ea77433c84afd2f95049f7f5a0"
-- dnfs120.rom "7e3c536baeae84d6498a14e8405319e01ee78232"
-- wedfs130.rom "01455e8762fe21a5fbb0c383793bcc6e9c34904c"
-- wedfs141.rom "4f3984ebb35709b39369cb516440dd0589920337"
-- wedfs142.rom "0caee270eddd8feb3fa75f721775e9b80f853358"
-- wedfs143.rom "69bc258880b8e163ff85a293a25e5f00931d030b"
-- wedfs144.rom "387d2468c6e1360f5b531784ce95d5f71a50c2b5"
+<table><thead><tr><th width="149.5">Format</th><th width="155.25">Émulateur</th><th>Description</th></tr></thead><tbody><tr><td><strong>.ssd</strong>, <strong>.dsd</strong></td><td>Tous</td><td>Disquette simple face (<code>.ssd</code>) ou double face (<code>.dsd</code>).</td></tr><tr><td><strong>.zip</strong>, <strong>.7z</strong></td><td>MAME</td><td>Romset d'une liste logicielle de MAME (cassette, disquette ou ROM), au nom exact de la liste.</td></tr><tr><td><strong>.zip</strong>, <strong>.7z</strong></td><td>libretro: b2</td><td>Disquette compressée.</td></tr></tbody></table>
 
-saa5050.zip
-- saa5050 "6c8daba70374e5aa3a6402f24cdc5f8677d58a0f"
-
-bbc_tube_80186.zip
-- m512_hi_ic32.rom "45dc8d7e7936afbec6de423569d9005a1c350316"
-- m512_lo_ic31.rom "7f6d843d5aea6bdb36cbd4623ae942b16b96069d"
-
-bbcm.zip & bbcm512.zip (same content)
-- caspl_mos343_89.bin "eb7c09d942f9dac378337094416053df16cb3fe2"
-- caspl_mos343_ab.bin "c3ee6018230c7201a6dfa10162f25d630f12c795"
-- caspl_mos343_cd.bin "19c1a59abd817f7011b142177417f7abb9eb3f64"
-- caspl_mos343_ef.bin "24ff90709495adda8a01858c60275193e70b2690"
-- mos320.cmos "f24cc9db0525910689219f7204bf8b864033ee94"
-- mos320.ic24 "eacacbec3892dc4809ad5800e6c8299ff9eb528f"
-- mos329.ic24 "4604203c70c04a9fd003103deec438fc5bd44839"
-- mos350.cmos "f3cb7f12b7432caba28d067f01af575779220aac"
-- mos350.ic24 "85211b5bc7c7a269952d2b063b7ec0e1f0196803"
-
-bbcmc.zip
-- mos500.ic49 "140d002d2d9cd34b47197a2ba823505af2a84633"
-- mos510.ic49 "094ab37b0b6437c4f1653eaa0602ef102737adb6"
-
-bbc_bitstik1.zip
-- bitstik1.rom "c6f2cf2f6d1e48819a8381c6a1c97ca8fa5ab117"
-
-bbc_bitstik2.zip
-- bitstik2.rom "4d0040af6bdc6a587e42d4aa36d528b768cf9549"
-
-bbc.zip
-- motoroff.wav
-- motoron.wav
-```
+Avec MAME, RetroBat envoie le **nom** du jeu, sans son chemin : MAME le cherche dans ses listes. Un jeu qui n'est pas dans les listes (nom différent) ne démarre pas, sauf avec **ÉMULATION > UTILISER LE CHEMIN COMPLET DE LA ROM**.
 
 ## Contrôles
 
-Utiliser la fonctionnalité [Pad2Key](../../../../controleurs/pad2key.md).
+### libretro: b2
 
-{% hint style="danger" %}
-En construction
-{% endhint %}
+RetroBat configure automatiquement la manette : elle sert de joystick analogique BBC.
 
-## Information spécifique au système
+<table><thead><tr><th width="246.5">Manette RetroBat</th><th>BBC Micro</th></tr></thead><tbody><tr><td>Stick gauche</td><td>Joystick (joueurs 1 et 2)</td></tr><tr><td>EST</td><td>Bouton de tir</td></tr></tbody></table>
 
-Aucune information spécifique au système.
+Les jeux qui se jouent au clavier se jouent au **clavier** du PC. Activez **CONTRÔLES > FOCUS CLAVIER** pour que toutes les touches aillent au BBC, sans déclencher les raccourcis de RetroArch (touche **Arrêt défil** en jeu).
+
+### MAME (libretro: mame et mame64)
+
+Par défaut, aucun joystick n'est branché : les jeux se jouent au **clavier** du PC. **CONTRÔLES > TYPE DE JOYSTICK** branche un joystick, piloté par la manette :
+
+<table><thead><tr><th width="319">Choix</th><th>Effet</th></tr></thead><tbody><tr><td><strong>Joysticks analogiques Acorn</strong></td><td>Deux joysticks analogiques : stick gauche, bouton de tir sur SUD.</td></tr><tr><td><strong>Acorn Bitstik</strong>, <strong>Robo Bitstik 2</strong></td><td>Joysticks de dessin (demandent leur BIOS).</td></tr><tr><td><strong>Voltmace Delta 3b Twin Joysticks</strong></td><td>Deux joysticks Voltmace.</td></tr></tbody></table>
+
+* **libretro: mame** : activez **CONTRÔLES > FOCUS CLAVIER** pour donner tout le clavier au BBC (touche **Arrêt défil** en jeu).
+* **mame64** : les touches de MAME (TAB, Échap, P…) restent actives par-dessus le clavier émulé. La touche **Arrêt défil** donne tout le clavier au BBC.
+
+Pour mettre des touches du clavier sur la manette, voir la page [**Clavier / PadToKey**](../../../../controleurs/pad2key.md).
+
+### Raccourcis
+
+Les cores libretro utilisent les raccourcis standards de RetroArch. MAME utilise les raccourcis communs de RetroBat. Voir la page [**Raccourcis**](../../../../navigation/hotkeys.md).
+
+## Dossiers
+
+<table><thead><tr><th width="339">Contenu</th><th>Dossier</th></tr></thead><tbody><tr><td>MAME : configuration des touches</td><td><code>saves\mame\cfg</code></td></tr><tr><td>MAME : bruits du lecteur de cassettes</td><td><code>bios\mame\samples</code></td></tr><tr><td>Captures d'écran</td><td><code>screenshots</code></td></tr></tbody></table>
+
+## Guides
+
+### Démarrage des jeux
+
+* **libretro: b2** démarre toutes les disquettes tout seul.
+* **MAME** démarre tout seul les cassettes et les disquettes (un script tape la commande de chargement, par exemple `*EXEC !BOOT` pour une disquette). Si un jeu ne démarre pas, **ÉMULATION > DÉMARRAGE AUTO (TENTATIVE)** propose deux autres méthodes : **DEPUIS LE FICHIER HASH** (commande lue dans la liste de MAME) ou **DEPUIS LES CROCHETS DU NOM DE LA ROM** (le nom du programme à lancer est écrit entre crochets dans le nom du fichier, par exemple `Mon jeu [ELITE].ssd`, avec **UTILISER LE CHEMIN COMPLET DE LA ROM**).
+
+Pour un jeu particulier, un fichier `.autorun` à côté du jeu, au même nom, donne les touches à taper : ligne 1, les touches (`\n` pour Entrée) ; ligne 2 (facultative), le délai en secondes.
+
+### Choisir le modèle
+
+* **MAME** : **ÉMULATION > MODÈLE DE MACHINE ÉMULÉE** : Model B (par défaut), Master 128, Master 512, Master Compact.
+* **libretro: b2** : **ÉMULATION > MODÈLE DE MACHINE ÉMULÉE** : Model B avec différents contrôleurs de disquettes (Acorn 1770 par défaut, Watford, Opus), B+, B+128, Master 128.
+
+## Problèmes connus
+
+<table><thead><tr><th width="335.25">Problème</th><th>Solution</th></tr></thead><tbody><tr><td>Le jeu ne démarre pas avec MAME</td><td>Le nom du fichier ne correspond à aucun jeu des listes de MAME : activez <strong>UTILISER LE CHEMIN COMPLET DE LA ROM</strong>, ou prenez <strong>libretro: b2</strong> pour une disquette.</td></tr><tr><td>Une cassette ne se charge pas avec libretro: b2</td><td>b2 ne lit que les disquettes : prenez MAME.</td></tr><tr><td>Le joystick ne répond pas avec MAME</td><td>Branchez-en un avec <strong>TYPE DE JOYSTICK</strong>.</td></tr><tr><td>Les touches déclenchent les raccourcis de RetroArch</td><td>Activez <strong>FOCUS CLAVIER</strong>, ou appuyez sur <strong>Arrêt défil</strong>.</td></tr></tbody></table>
