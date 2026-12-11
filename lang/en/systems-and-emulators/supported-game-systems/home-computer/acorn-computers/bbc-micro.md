@@ -4,88 +4,93 @@ description: Acorn Computers
 
 # BBC Micro
 
-<div align="left"><figure><picture><source srcset="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/91d85c7849cc550b0cac4e75cb8e0923d3b61b5e/art/logos/bbc-w.svg" media="(prefers-color-scheme: dark)"><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/91d85c7849cc550b0cac4e75cb8e0923d3b61b5e/art/logos/bbc.svg" alt=""></picture><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (897).png" alt="" width="464"><figcaption></figcaption></figure></div>
 
-Computer - Lifespan: 1981 - 1994
+## Overview
+
+The **BBC Micro** (Acorn Computers, 1981) was designed for the computer literacy project of the BBC, the British public broadcaster. It is built around a 2 MHz 6502 processor, with 16 KB (Model A) or 32 KB (Model B) of memory. It equipped most UK schools. It has many games, including Elite, Repton, Chuckie Egg or Exile. Acorn extended it with the **Master 128** (1986) and the **Master Compact**.
 
 {% embed url="https://en.wikipedia.org/wiki/BBC_Micro" %}
 
-## Information
+## At a glance
 
-<table data-header-hidden><thead><tr><th width="195"></th><th></th><th data-hidden></th></tr></thead><tbody><tr><td><strong>Emulators</strong></td><td><ul><li>libretro: mame</li><li>libretro: b2</li><li>mame64</li></ul></td><td></td></tr><tr><td><strong>Games Location</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c1">📁</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> bbcmicro</td><td></td></tr><tr><td><strong>File extensions</strong></td><td>.zip .7zip</td><td></td></tr><tr><td><strong>Group</strong></td><td>MESS</td><td></td></tr><tr><td><strong>Emulated Model</strong></td><td>bbcb, bbcm, bbcm512, bbcmc</td><td></td></tr><tr><td><strong>Softlists available</strong></td><td>bbc_cass, bbc_rom, bbcb_flop, bbcb_flop_orig, bbcb_flop_us, bbcm_cart, bbcm_flop, bbcmc_flop</td><td></td></tr><tr><td><strong>Media Types</strong></td><td>cassette, rom, floppy, cartridge</td><td></td></tr></tbody></table>
+<table><thead><tr><th width="216.5"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\bbcmicro</code></td></tr><tr><td><strong>Extensions</strong></td><td>.ssd .dsd .zip .7z</td></tr><tr><td><strong>Default emulator</strong></td><td>libretro: mame</td></tr><tr><td><strong>BIOS</strong></td><td>MAME: <code>bbcb.zip</code>, <code>bbc_acorn8271.zip</code>, <code>saa5050.zip</code>; libretro: b2: none</td></tr><tr><td><strong>Controller setup</strong></td><td>libretro: b2: automatic (joystick); MAME: no (keyboard, optional joystick)</td></tr><tr><td><strong>Save states</strong></td><td>No</td></tr><tr><td><strong>RetroAchievements</strong></td><td>No</td></tr><tr><td><strong>Netplay</strong></td><td>No</td></tr></tbody></table>
 
-## System Features
+## Which emulator should I use?
 
-<table><thead><tr><th width="245">Retroachievements</th><th width="200">Netplay</th><th>Controller autoconfig</th></tr></thead><tbody><tr><td>NO</td><td>NO</td><td>NO</td></tr></tbody></table>
+| Emulator                     | For whom?                | Strengths                                                                                                          | Limitations                                                                                 |
+| ---------------------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------- |
+| **libretro: mame** (default) | MAME romsets             | Cassettes and floppies from the MAME lists, automatic start. Model B, Master 128, Master 512, Master Compact.      | For a file outside the MAME lists, **USE FULL ROM PATH** must be turned on. No save states. |
+| **libretro: b2**             | `.ssd` / `.dsd` floppies | Emulator dedicated to the BBC Micro, very accurate. Starts every floppy, without BIOS. Joystick on the controller. | Floppies only (no cassettes). No save states.                                               |
+| **mame64** (MAME)            | MAME users               | Same as libretro: mame, with standalone MAME.                                                                      | No save states.                                                                             |
+
+**When in doubt, keep libretro: mame for MAME romsets, and pick libretro: b2 for `.ssd` / `.dsd` floppies from other sources.**
 
 ## BIOS
 
-<table><thead><tr><th width="286">Bios file</th><th width="240.03610108303252">Folder</th><th>md5</th></tr></thead><tbody><tr><td>bbcb.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>bbc_acorn8271.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>saa5050.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>bbc_tube_80186.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>bbcm.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>bbcmc.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>bbc_bitstik1.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>bbc_bitstik2.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>bbcm512.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>bbc.zip</td><td><code>\bios\mame\samples</code></td><td>See below</td></tr><tr><td>bbc_cass.xml<br>bbc_rom.xml<br>bbcb_flop.xml<br>bbcb_flop_orig.xml<br>bbcb_flop_us.xml<br>bbcm_cart.xml<br>bbcm_flop.xml<br>bbcmc_flop.xml</td><td><code>\bios\mame\hash</code></td><td></td></tr></tbody></table>
+libretro: b2 needs no BIOS. For MAME:
 
-### Content of BIOS file
+| File                                   | Folder              | Content                                                     | Used by                                |
+| -------------------------------------- | ------------------- | ----------------------------------------------------------- | -------------------------------------- |
+| `bbcb.zip`                             | `bios`              | Model B ROMs (system and BASIC)                             | MAME (required)                        |
+| `bbc_acorn8271.zip`                    | `bios`              | Floppy controller ROMs                                      | MAME (required)                        |
+| `saa5050.zip`                          | `bios`              | Teletext mode character generator                           | MAME (required)                        |
+| `bbcm.zip`                             | `bios`              | Master 128 ROMs                                             | MAME, Master 128 and Master 512 models |
+| `bbc_tube_80186.zip`                   | `bios`              | 80186 second processor ROMs                                 | MAME, Master 512 model                 |
+| `bbcmc.zip`                            | `bios`              | Master Compact ROMs                                         | MAME, Master Compact model             |
+| `bbc_bitstik1.zip`, `bbc_bitstik2.zip` | `bios`              | Bitstik joystick ROMs                                       | MAME, with these joysticks             |
+| `bbc.zip`                              | `bios\mame\samples` | Cassette motor sounds                                       | MAME (optional)                        |
+| `bbc_cass.xml`, `bbcb_flop.xml`…       | `bios\mame\hash`    | MAME cassette, floppy and ROM lists (shipped with RetroBat) | MAME                                   |
 
-```
-bbcb.zip
-- basic1.rom "890f6e3e7fab3340f75b85e93ff29332bc9ecb2e"
-- basic2.rom "4a7393f3a45ea309f744441c16723e2ef447a281"
-- os01.rom "4b0ece6dc139d5d3f4fabd023716fb6f25149b80"
-- os092.rom "dca33995c0d008a527efe923d03333394b01022c"
-- os10.rom "d35f6723132aabe3c4d00fc16fd9ecc6768df753"
-- os12.rom "0d9bcaf6a393c9ce2359ed700ddb53c232c2c45d"
-- cm62024.bin "b369809275cb67dfd8a749265e91adb2d2558ae6"
+## Which game format?
 
-bbc_acorn8271.zip
-- dfs090.rom "5cc0f14b8f46855c70eaa653cca4ad079b458732"
-- dfs098.rom "6df3552d5426f3a4625b9a0c7829bdba03f05e84"
-- dnfs100.rom "161f585dc45665ea77433c84afd2f95049f7f5a0"
-- dnfs120.rom "7e3c536baeae84d6498a14e8405319e01ee78232"
-- wedfs130.rom "01455e8762fe21a5fbb0c383793bcc6e9c34904c"
-- wedfs141.rom "4f3984ebb35709b39369cb516440dd0589920337"
-- wedfs142.rom "0caee270eddd8feb3fa75f721775e9b80f853358"
-- wedfs143.rom "69bc258880b8e163ff85a293a25e5f00931d030b"
-- wedfs144.rom "387d2468c6e1360f5b531784ce95d5f71a50c2b5"
+<table><thead><tr><th width="123.25">Format</th><th width="155.75">Emulator</th><th>Description</th></tr></thead><tbody><tr><td><strong>.ssd</strong>, <strong>.dsd</strong></td><td>Every emulator</td><td>Single-sided (<code>.ssd</code>) or double-sided (<code>.dsd</code>) floppy.</td></tr><tr><td><strong>.zip</strong>, <strong>.7z</strong></td><td>MAME</td><td>Romset from a MAME software list (cassette, floppy or ROM), with the exact list name.</td></tr><tr><td><strong>.zip</strong>, <strong>.7z</strong></td><td>libretro: b2</td><td>Compressed floppy.</td></tr></tbody></table>
 
-saa5050.zip
-- saa5050 "6c8daba70374e5aa3a6402f24cdc5f8677d58a0f"
-
-bbc_tube_80186.zip
-- m512_hi_ic32.rom "45dc8d7e7936afbec6de423569d9005a1c350316"
-- m512_lo_ic31.rom "7f6d843d5aea6bdb36cbd4623ae942b16b96069d"
-
-bbcm.zip & bbcm512.zip (same content)
-- caspl_mos343_89.bin "eb7c09d942f9dac378337094416053df16cb3fe2"
-- caspl_mos343_ab.bin "c3ee6018230c7201a6dfa10162f25d630f12c795"
-- caspl_mos343_cd.bin "19c1a59abd817f7011b142177417f7abb9eb3f64"
-- caspl_mos343_ef.bin "24ff90709495adda8a01858c60275193e70b2690"
-- mos320.cmos "f24cc9db0525910689219f7204bf8b864033ee94"
-- mos320.ic24 "eacacbec3892dc4809ad5800e6c8299ff9eb528f"
-- mos329.ic24 "4604203c70c04a9fd003103deec438fc5bd44839"
-- mos350.cmos "f3cb7f12b7432caba28d067f01af575779220aac"
-- mos350.ic24 "85211b5bc7c7a269952d2b063b7ec0e1f0196803"
-
-bbcmc.zip
-- mos500.ic49 "140d002d2d9cd34b47197a2ba823505af2a84633"
-- mos510.ic49 "094ab37b0b6437c4f1653eaa0602ef102737adb6"
-
-bbc_bitstik1.zip
-- bitstik1.rom "c6f2cf2f6d1e48819a8381c6a1c97ca8fa5ab117"
-
-bbc_bitstik2.zip
-- bitstik2.rom "4d0040af6bdc6a587e42d4aa36d528b768cf9549"
-
-bbc.zip
-- motoroff.wav
-- motoron.wav
-```
+With MAME, RetroBat sends the game **name**, without its path: MAME looks for it in its lists. A game that is not in the lists (different name) does not start, unless **EMULATION > USE FULL ROM PATH** is on.
 
 ## Controls
 
-Use Pad2Key for this system if you need specific mapping, see the [Pad2Key ](../../../../controllers/pad2key.md)section of this Wiki.
+### libretro: b2
 
-{% hint style="danger" %}
-In construction
-{% endhint %}
+RetroBat sets up the controller automatically: it acts as a BBC analogue joystick.
 
-## Specific system information
+<table><thead><tr><th width="230.25">RetroBat controller</th><th>BBC Micro</th></tr></thead><tbody><tr><td>Left stick</td><td>Joystick (players 1 and 2)</td></tr><tr><td>EAST</td><td>Fire button</td></tr></tbody></table>
 
-There is no specific System information documented here yet.
+Games played with the keyboard use the PC **keyboard**. Turn on **CONTROLS > KEYBOARD FOCUS** so that every key goes to the BBC, without triggering RetroArch hotkeys (**Scroll Lock** key in game).
+
+### MAME (libretro: mame and mame64)
+
+By default, no joystick is plugged in: games are played with the PC **keyboard**. **CONTROLS > JOYSTICK TYPE** plugs in a joystick, driven by the controller:
+
+<table><thead><tr><th width="309">Choice</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Acorn Analogue Joysticks</strong></td><td>Two analogue joysticks: left stick, fire button on SOUTH.</td></tr><tr><td><strong>Acorn Bitstik</strong>, <strong>Robo Bitstik 2</strong></td><td>Drawing joysticks (need their BIOS).</td></tr><tr><td><strong>Voltmace Delta 3b Twin Joysticks</strong></td><td>Two Voltmace joysticks.</td></tr></tbody></table>
+
+* **libretro: mame**: turn on **CONTROLS > KEYBOARD FOCUS** to give the whole keyboard to the BBC (**Scroll Lock** key in game).
+* **mame64**: MAME keys (TAB, Esc, P…) stay active on top of the emulated keyboard. The **Scroll Lock** key gives the whole keyboard to the BBC.
+
+To put keyboard keys on the controller, see the [**Keyboard / PadToKey**](../../../../controllers/pad2key.md) page.
+
+### Hotkeys
+
+The libretro cores use the standard RetroArch hotkeys. MAME uses the common RetroBat hotkeys. See the [**Hotkeys**](../../../../navigation/hotkeys.md) page.
+
+## Folders
+
+<table><thead><tr><th width="299">Content</th><th>Folder</th></tr></thead><tbody><tr><td>MAME: key configuration</td><td><code>saves\mame\cfg</code></td></tr><tr><td>MAME: cassette motor sounds</td><td><code>bios\mame\samples</code></td></tr><tr><td>Screenshots</td><td><code>screenshots</code></td></tr></tbody></table>
+
+## Guides
+
+### Starting games
+
+* **libretro: b2** starts every floppy on its own.
+* **MAME** starts cassettes and floppies on its own (a script types the load command, for example `*EXEC !BOOT` for a floppy). If a game does not start, **EMULATION > TRY TO AUTOBOOT** offers two other methods: **FROM HASH FILE** (command read from the MAME list) or **FROM ROM NAME BRACKETS** (the name of the program to run is written between brackets in the file name, for example `My game [ELITE].ssd`, with **USE FULL ROM PATH**).
+
+For a given game, an `.autorun` file next to the game, with the same name, gives the keys to type: line 1, the keys (`\n` for Enter); line 2 (optional), the delay in seconds.
+
+### Choosing the model
+
+* **MAME**: **EMULATION > MODEL TO EMULATE**: Model B (default), Master 128, Master 512, Master Compact.
+* **libretro: b2**: **EMULATION > MODEL TO EMULATE**: Model B with different floppy controllers (Acorn 1770 by default, Watford, Opus), B+, B+128, Master 128.
+
+## Known issues
+
+<table><thead><tr><th width="350.25">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>The game does not start with MAME</td><td>The file name matches no game in the MAME lists: turn on <strong>USE FULL ROM PATH</strong>, or pick <strong>libretro: b2</strong> for a floppy.</td></tr><tr><td>A cassette does not load with libretro: b2</td><td>b2 only reads floppies: pick MAME.</td></tr><tr><td>The joystick does not respond with MAME</td><td>Plug one in with <strong>JOYSTICK TYPE</strong>.</td></tr><tr><td>Keys trigger RetroArch hotkeys</td><td>Turn on <strong>KEYBOARD FOCUS</strong>, or press <strong>Scroll Lock</strong>.</td></tr></tbody></table>

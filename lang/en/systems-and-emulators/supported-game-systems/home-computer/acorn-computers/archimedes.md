@@ -4,79 +4,70 @@ description: Acorn Computers
 
 # Archimedes
 
-<div align="left">
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (895).png" alt="" width="563"><figcaption></figcaption></figure></div>
 
-<figure><picture><source srcset="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/91d85c7849cc550b0cac4e75cb8e0923d3b61b5e/art/logos/archimedes-w.svg" media="(prefers-color-scheme: dark)"><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/91d85c7849cc550b0cac4e75cb8e0923d3b61b5e/art/logos/archimedes.svg" alt=""></picture><figcaption></figcaption></figure>
+## Overview
 
-</div>
-
-Computer - Lifespan: 1987 - mid 90's
+The **Archimedes** (Acorn Computers, 1987) is the successor of the BBC Micro. It is the first home computer built around an **ARM** processor, designed by Acorn itself: this processor family now powers most phones. It boots Arthur, then **RISC OS**, a windowed system driven by the mouse. Very fast for its time, it sold mainly in the UK, especially in schools, and had games such as Zarch, Lemmings or Chocks Away. The range was extended until the mid-1990s (A3000, A5000, A3010, A4000…).
 
 {% embed url="https://en.wikipedia.org/wiki/Acorn_Archimedes" %}
 
-## Information
+## At a glance
 
-<table data-header-hidden><thead><tr><th width="224"></th><th></th></tr></thead><tbody><tr><td><strong>Emulators</strong></td><td><ul><li>libretro: mame</li><li>mame64</li></ul></td></tr><tr><td><strong>File folder</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> archimedes</td></tr><tr><td><strong>File extension</strong></td><td>.mfi .dfi .hfe .mfm .td0 .imd .d77 .d88 .1dd .cqm .cqi .dsk .ima .img .ufi .360 .ipf .adf .apd .jfd .ads .adm .adl .ssd .bbc .dsd .st .msa .zip .7z</td></tr><tr><td><strong>Group</strong></td><td>MESS</td></tr><tr><td><strong>Model emulated</strong></td><td>aa4401, aa310, aa3000, aa540</td></tr><tr><td><strong>Softlists available</strong></td><td>archimedes</td></tr><tr><td><strong>Media Types</strong></td><td>floppy</td></tr></tbody></table>
+<table><thead><tr><th width="220.25"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\archimedes</code></td></tr><tr><td><strong>Extensions</strong></td><td>.adf .apd .jfd .ads .adm .adl .ssd .bbc .dsd .st .msa .mfi .dfi .hfe .mfm .td0 .imd .d77 .d88 .1dd .cqm .cqi .dsk .ima .img .ufi .360 .ipf .zip .7z</td></tr><tr><td><strong>Default emulator</strong></td><td>libretro: mame</td></tr><tr><td><strong>BIOS</strong></td><td><code>aa310.zip</code>, <code>archimedes_keyboard.zip</code></td></tr><tr><td><strong>Controller setup</strong></td><td>No (keyboard and mouse)</td></tr><tr><td><strong>Save states</strong></td><td>No</td></tr><tr><td><strong>RetroAchievements</strong></td><td>No</td></tr><tr><td><strong>Netplay</strong></td><td>No</td></tr></tbody></table>
 
-## System Features
+## Which emulator should I use?
 
-<table><thead><tr><th width="245">Retroachievements</th><th width="200">Netplay</th><th>Controller autoconfig</th></tr></thead><tbody><tr><td>NO</td><td>NO</td><td>NO</td></tr></tbody></table>
+| Emulator                     | For whom?  | Strengths                           | Limitations     |
+| ---------------------------- | ---------- | ----------------------------------- | --------------- |
+| **libretro: mame** (default) | Everyone   | Every Archimedes model.             | No save states. |
+| **mame64** (MAME)            | MAME users | Standalone MAME, always up to date. | No save states. |
 
-## Bios Information
+**When in doubt, keep libretro: mame.**
 
-<table><thead><tr><th width="257">bios file</th><th width="203">Folder</th><th>md5</th></tr></thead><tbody><tr><td>aa310.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>archimedes_keyboard.zip</td><td><code>\bios</code></td><td>See below</td></tr><tr><td>archimedes.xml</td><td><code>\bios\mame\hash</code></td><td></td></tr></tbody></table>
+MAME still flags the Archimedes as "not working": its emulation is incomplete, and some games do not work or have glitches.
 
-### Content of BIOS files
+## BIOS
 
-<pre><code>aa310.zip
-- 0270,251-01.rom "374e4bcaa04cb98aad3b64a1555c3930"
-- 0270,252-01.rom "b0b6a83029b6f85bb044bfc46bf3f0f6"
-- 0270,253-01.rom "bf35bb799aa0278b7ee7719dd32f26bc"
-- 0270,254-01.rom "e41af081535aae930d68ee4cbd672513"
-- 0270,601-01.rom "7ecdccd760557ab0711edb37773faeb6"
-- 0270,602-01.rom "c43bad04862ea03146ff5bf7441a1a24"
-- 0270,603-01.rom "454c1977ad70a206f4f3a0bdca294d85"
-- 0270,604-01.rom "6850da7a70b198eaf6fde5be503fa5cd"
-- 0276,146-01.rom "84d305e248dab48a3a110af161dfb005"
-- 0276,147-01.rom "64d7f085e6afb149ebc2e7f919429a19"
-- 0276,148-01.rom "f7d0a9a4d1dae8eee057aa626b87715f"
-- 0276,149-01.rom "763b015d85c7d9d17e06d5babc0a9d32"
-- 0276,322-01.rom "b8fcd63c6a28d0c7034af2e6c5aff9a8"
-- 0276,323-01.rom "6265551c5d6336f7ddd9f3fc78ceba93"
-- 0276,324-01.rom "ca4379aeab4f7c7640c8ad34b27a9db6"
-- 0276,325-01.rom "358d3c9d2685c076f6a141c26d45520c"
-- 0277,022-02.rom "4ae429fbf23f8aa64ce2002cfb14c527"
-- 0277,023-02.rom "83d0f0738468fdf9f23c13eef22dbeea"
-- 0277,024-02.rom "636e4072c392916d2bf00865fee40984"
-- 0277,025-02.rom "252b1993fdb66cac522a0edbeffc3407"
-- 0283,022-01.rom "591f3bdd0f20a0a3d03c8748f2f75754"
-- 0283,023-01.rom "f77f4a409c78c8495fc3876cd4e7d97c"
-- 0283,024-01.rom "57d3a349407916f55129d6c8c0f56395"
-- 0283,025-01.rom "ee4aa1ea0eebf88c5f6cae6315ed11a1"
-- 0296,041-01.rom "a057124502e533ccd8865dc970cf7017"
-- 0296,041-02.rom "3c40d2821595a7334a46ea3b46a5421d"
-- 0296,042-01.rom "d1d51b8f603bba476d1f63bc5980040e"
-- 0296,042-02.rom "7b096a93cc5ada80bcfb5249bca33768"
-- 0296,043-01.rom "744e80abe4c6a845412f63a0f0b14e48"
-- 0296,043-02.rom "9dac78cba6034c427d00f78fa94ab63d"
-- 0296,044-01.rom "4c0b2e1fb29c8acd84e94d25c953173c"
-- 0296,044-02.rom "f6bf5f8908a19a9aacf733633b1cd5cf"
-- 0296,241-01.rom "eec46f5bd4cdb456b760b3cddf16a33c"
-<strong>- 0296,242-01.rom "980e3be0c851a59d0f4602f4a94b2eef"
-</strong>- 0296,243-01.rom "971a49d5c2dbb3fc01c17d1d5615781a"
-- 0296,244-01.rom "9ce06a4d2a8331bc5b7fadb967d74f4f"
-- cmos_arthur.bin "c74763f720c98e16dc3c6c421db21485"
-- cmos_riscos2.bin "6f564c8917f04594bda7385f6de61061"
-- cmos_riscos3.bin "232a302efe19278d9df6ecbc8ea3dc6c"
+| File                      | Folder           | Content                                                                                              | Used by                   |
+| ------------------------- | ---------------- | ---------------------------------------------------------------------------------------------------- | ------------------------- |
+| `aa310.zip`               | `bios`           | Arthur and RISC OS ROMs of the Archimedes 310 and its variants (including the A440/1, default model) | Every emulator (required) |
+| `archimedes_keyboard.zip` | `bios`           | Keyboard microcontroller                                                                             | Every emulator (required) |
+| `aa5000.zip`              | `bios`           | A5000 ROMs                                                                                           | A5000 model               |
+| `aa3010.zip`              | `bios`           | A3010, A3020 and A4000 ROMs                                                                          | These models              |
+| `archimedes.xml`          | `bios\mame\hash` | MAME floppy list (shipped with RetroBat)                                                             | Every emulator            |
 
-archimedes_keyboard.zip
-- acorn_0280,022-01_philips_8051ah-2.bin "1a8617c1abe3e0729d20ce844e1e12a8"
-</code></pre>
+## Which game format?
+
+Games are floppy disk images, mostly `.adf` (Acorn format). The other formats (`.apd`, `.jfd`, `.hfe`…) come from copy tools. They can be compressed as `.zip` or `.7z`.
 
 ## Controls
 
-Keyboard, use pad2key mapping.
+RetroBat does not set up a controller for the Archimedes: games are played with the PC **keyboard** and **mouse**.
 
-## Specific system information
+* **libretro: mame**: turn on **CONTROLS > KEYBOARD FOCUS** so that every key goes to the Archimedes, without triggering RetroArch hotkeys. The **Scroll Lock** key toggles this mode in game.
+* **mame64**: MAME keys (TAB, Esc, P…) stay active on top of the emulated keyboard. The **Scroll Lock** key gives the whole keyboard to the Archimedes.
 
-There is no specific System information documented here yet.
+To put keyboard keys on the controller, see the [**Keyboard / PadToKey**](../../../../controllers/pad2key.md) page.
+
+### Hotkeys
+
+The libretro core uses the standard RetroArch hotkeys. MAME uses the common RetroBat hotkeys. See the [**Hotkeys**](../../../../navigation/hotkeys.md) page.
+
+## Folders
+
+<table><thead><tr><th width="299">Content</th><th>Folder</th></tr></thead><tbody><tr><td>MAME: key configuration</td><td><code>saves\mame\cfg</code></td></tr><tr><td>Screenshots</td><td><code>screenshots</code></td></tr></tbody></table>
+
+## Guides
+
+### Choosing the model
+
+**EMULATION > MODEL TO EMULATE** chooses the emulated Archimedes. Default: **Archimedes 440/1** (RISC OS 2). The A5000, A3010, A3020 and A4000 boot RISC OS 3 and need their own BIOS (see [**BIOS**](archimedes.md#bios)).
+
+### Starting a game
+
+Most games start on their own from the floppy. Otherwise, from the RISC OS desktop, click the floppy drive icon (bottom left), then double-click the game application (its name starts with "!").
+
+## Known issues
+
+<table><thead><tr><th width="301.5">Issue</th><th>Solution</th></tr></thead><tbody><tr><td>The game crashes or displays badly</td><td>MAME emulation is incomplete: try another model in <strong>MODEL TO EMULATE</strong>, for example a RISC OS 3 model for a later game.</td></tr><tr><td>Keys trigger RetroArch hotkeys</td><td>Turn on <strong>KEYBOARD FOCUS</strong>, or press <strong>Scroll Lock</strong>.</td></tr></tbody></table>
