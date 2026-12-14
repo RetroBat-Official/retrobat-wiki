@@ -4,60 +4,80 @@ description: Discrete Integrated Circuit Emulator
 
 # Dice
 
-<div align="left"><figure><img src="../../../.gitbook/assets/https___files.gitbook.com_v0_b_gitbook-x-prod.appspot.com_o_spaces_2FexdzL60ZuqPLldz2AYta_2Fuploads_2FNOrfd5SPSFl4GNy4JzaQ_2Ficon_large.png" alt="" width="256"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (934).png" alt="" width="128"><figcaption></figcaption></figure></div>
 
-Arcade
+## Présentation
 
-Liste des jeux Dice :
+**DICE** (Discrete Integrated Circuit Emulator) émule les tout premiers jeux d'arcade, sortis entre 1972 et 1977. Ces bornes n'ont pas de processeur : le jeu est câblé avec des dizaines de puces logiques, et DICE simule chacune d'elles. On y trouve **Pong** (Atari, 1972), Space Race, Gotcha, Breakout ou Quadrapong, qui se joue à quatre.
+
+Dans RetroBat, DICE est un core libretro, portage du DICE d'origine.
 
 {% embed url="https://docs.libretro.com/library/dice/#compatibility" %}
 
-## Information
+## En bref
 
-<table data-header-hidden><thead><tr><th width="224"></th><th></th></tr></thead><tbody><tr><td><strong>Émulateurs</strong></td><td><ul><li>Libretro : DICE</li></ul></td></tr><tr><td><strong>Dossier des jeux</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> dice</td></tr><tr><td><strong>Extensions</strong></td><td>.zip .dmy</td></tr></tbody></table>
+<table><thead><tr><th width="312.75"></th><th></th></tr></thead><tbody><tr><td><strong>Dossier des jeux</strong></td><td><code>roms\dice</code></td></tr><tr><td><strong>Extensions</strong></td><td>.zip .dmy</td></tr><tr><td><strong>Émulateur par défaut</strong></td><td>libretro: dice</td></tr><tr><td><strong>BIOS</strong></td><td>Aucun</td></tr><tr><td><strong>Configuration des manettes</strong></td><td>Automatique</td></tr><tr><td><strong>Sauvegardes instantanées</strong></td><td>Non</td></tr><tr><td><strong>RetroAchievements</strong></td><td>Non</td></tr><tr><td><strong>Jeu en réseau</strong></td><td>Non</td></tr></tbody></table>
 
-## Fonctionnalités
+## Quel émulateur choisir ?
 
-<table><thead><tr><th width="245">Succès Rétro</th><th width="200">Parties en Réseau</th><th>Auto configuration des contrôles</th></tr></thead><tbody><tr><td>lr-dice : NON</td><td>lr-dice : NON</td><td>lr-dice : OUI</td></tr></tbody></table>
+<table><thead><tr><th width="137.75">Émulateur</th><th width="137.25">Pour qui ?</th><th>Points forts</th><th>Limites</th></tr></thead><tbody><tr><td><strong>libretro: dice</strong> (défaut)</td><td>Tout le monde</td><td>Seul émulateur de ces jeux, y compris ceux que MAME ne gère pas.</td><td>Pas de sauvegarde instantanée. Demande un processeur assez rapide.</td></tr></tbody></table>
 
-## Bios
+## BIOS
 
-Aucun BIOS nécessaire.
+Aucun BIOS n'est nécessaire.
+
+## Quel format de jeu ?
+
+<table><thead><tr><th width="122.75">Format</th><th>Description</th></tr></thead><tbody><tr><td><strong>.dmy</strong></td><td>Fichier de lancement d'un jeu sans ROM (Pong, Breakout…). Ces jeux sont entièrement simulés par DICE : il suffit d'un petit fichier qui porte le nom du jeu.</td></tr><tr><td><strong>.zip</strong></td><td>Romset d'un jeu qui a une ROM sur sa carte (Jet Fighter, Stunt Cycle…).</td></tr></tbody></table>
+
+Les fichiers `.dmy` se téléchargent dans le dossier **dummy\_files** du dépôt de dice-libretro (lien ci-dessus). Un `.dmy` peut aussi être rangé dans un `.zip` du même nom (`pong.zip` contenant `pong.dmy`), comme le proposent certains gestionnaires de romsets.
+
+Le nom du fichier doit être exactement celui de la liste :
+
+| Jeu            | Fichier        | Éditeur | Année | ROM ? |
+| -------------- | -------------- | ------- | ----- | ----- |
+| Anti-Aircraft  | `antiaircraft` | Atari   | 1975  | Oui   |
+| Attack         | `attack`       | Exidy   | 1977  | Oui   |
+| Breakout       | `breakout`     | Atari   | 1976  | Non   |
+| Clean Sweep    | `cleansweep`   | Ramtek  | 1974  | Oui   |
+| Crash 'N Score | `crashnscore`  | Atari   | 1975  | Oui   |
+| Crossfire      | `crossfire`    | Atari   | 1975  | Non   |
+| Gotcha         | `gotcha`       | Atari   | 1973  | Non   |
+| Hi-Way         | `hiway`        | Atari   | 1975  | Non   |
+| Indy 4         | `indy4`        | Atari   | 1976  | Oui   |
+| Jet Fighter    | `jetfighter`   | Atari   | 1975  | Oui   |
+| Pin Pong       | `pinpong`      | Atari   | 1974  | Non   |
+| Pong           | `pong`         | Atari   | 1972  | Non   |
+| Pong Doubles   | `pongdoubles`  | Atari   | 1973  | Non   |
+| Quadrapong     | `quadrapong`   | Atari   | 1974  | Non   |
+| Rebound        | `rebound`      | Atari   | 1974  | Non   |
+| Shark Jaws     | `sharkjaws`    | Atari   | 1975  | Oui   |
+| Space Race     | `spacerace`    | Atari   | 1973  | Non   |
+| Steeplechase   | `steeplechase` | Atari   | 1975  | Oui   |
+| Stunt Cycle    | `stuntcycle`   | Atari   | 1976  | Oui   |
+| TV Basketball  | `tvbasketball` | Midway  | 1974  | Non   |
+| Wipe Out       | `wipeout`      | Ramtek  | 1974  | Oui   |
+
+Jeu sans ROM : `pong.dmy`. Jeu avec ROM : `jetfighter.zip`.
 
 ## Contrôles
 
-### Stick Arcade
+RetroBat configure automatiquement les manettes. Chaque joueur utilise sa propre manette (jusqu'à quatre pour Quadrapong).
 
-La correspondance des boutons est disponible dans la [notice](http://retrobat.ovh/notice/notice_fr.pdf).
+<table><thead><tr><th width="315.25">Manette RetroBat</th><th>Borne</th></tr></thead><tbody><tr><td>Croix directionnelle / stick gauche</td><td>Joystick, paddle (raquette)</td></tr><tr><td>SUD</td><td>Bouton 1</td></tr><tr><td>EST</td><td>Bouton 2</td></tr><tr><td>OUEST</td><td>Bouton 3</td></tr><tr><td>L1</td><td>Pièce de 1 dollar</td></tr><tr><td>SELECT</td><td>Pièce</td></tr><tr><td>START</td><td>Start</td></tr></tbody></table>
 
-<div align="left"><figure><img src="../../../.gitbook/assets/c_fr.png" alt=""><figcaption></figcaption></figure></div>
+Les paddles de Pong ou Breakout étaient des boutons rotatifs. Avec la croix, le paddle se déplace à vitesse fixe ; avec le stick gauche, la vitesse suit l'inclinaison du stick.
 
-### Manette de jeu
+La souris peut aussi piloter le paddle du joueur 1 : ouvrez le menu de RetroArch (HOTKEY + SUD), puis **Options du cœur > Input**, et activez **Use Mouse Pointer For Paddle 1**. Les mêmes options règlent la sensibilité des paddles et les DIP switches des bornes.
 
-| Retrobat                                              | Arcade |
-| ----------------------------------------------------- | ------ |
-| START                                                 | START  |
-| SELECT                                                | COIN   |
-| Stick analogique gauche                               | Stick  |
-| Stick analogique droit                                |        |
-| D-PAD                                                 | Stick  |
-| ![](<../../../.gitbook/assets/image (33).png>)        | 3      |
-| ![](<../../../.gitbook/assets/image (20) (1).png>)    | 1      |
-| ![](<../../../.gitbook/assets/image (7) (1) (1).png>) | 2      |
-| ![](<../../../.gitbook/assets/image (35).png>)        |        |
-| L1                                                    | Dollar |
-| R1                                                    |        |
-| L2                                                    |        |
-| R2                                                    |        |
-| L3                                                    |        |
-| R3                                                    |        |
+### Raccourcis
 
-## Informations spécifiques au système
+Le core libretro utilise les raccourcis standards de RetroArch. Voir la page [**Raccourcis**](../../../navigation/hotkeys.md).
 
-### Ajout des jeux DICE
+## Dossiers
 
-Certains jeux utilisent des ROMS zippées et se lancent à l'identique des jeux MAME ou FBNeo.
+<table><thead><tr><th width="269">Contenu</th><th>Dossier</th></tr></thead><tbody><tr><td>Captures d'écran</td><td><code>screenshots</code></td></tr></tbody></table>
 
-Attention toutefois au nom des fichiers, qui doivent être identique à ceux indiqués [dans cette liste](https://docs.libretro.com/library/dice/#compatibility).
+## Problèmes connus
 
-D'autres jeux en revanche (pong, breakout, pinpong, etc) ne nécessitent pas de ROM. Pour ces jeux, il suffit de copier les fichiers lanceurs [depuis cet emplacement](https://github.com/mittonk/dice-libretro/tree/main/dummy_files) vers votre dossier roms\dice.
+<table><thead><tr><th width="270.25">Problème</th><th>Solution</th></tr></thead><tbody><tr><td>Le jeu ne démarre pas</td><td>Vérifiez le nom du fichier : il doit être exactement celui de la liste (<code>pong.dmy</code>, <code>jetfighter.zip</code>).</td></tr><tr><td>Le jeu rame ou le son grésille</td><td>DICE simule chaque puce de la borne : il demande un processeur rapide. Fermez les autres programmes.</td></tr><tr><td>Pong ne réagit pas au stick</td><td>Le paddle bouge avec le stick gauche ou la croix (haut / bas pour Pong, gauche / droite pour Breakout).</td></tr></tbody></table>
