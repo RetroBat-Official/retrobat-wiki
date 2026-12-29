@@ -1,23 +1,47 @@
 # Karaoke
 
-Karaoke (doesn't really need description, does it ?).
+## Overview
+
+The **Karaoke** system plays songs in the **CD+G** format: the music in an `.mp3` file, the lyrics and pictures in a `.cdg` file. It is the format of karaoke CDs from the 1980s to the 2000s, still widely used. The lyrics are shown on screen and change color in time with the song.
+
+RetroBat plays them with **PocketCDG**, a libretro core.
 
 {% embed url="https://docs.libretro.com/library/pocketcdg/" %}
 
-## Information
+## At a glance
 
-<table data-header-hidden><thead><tr><th width="224"></th><th></th></tr></thead><tbody><tr><td><strong>Emulators</strong></td><td><ul><li>Libretro: pocketcdg</li></ul></td></tr><tr><td><strong>File folder</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> karaoke</td></tr><tr><td><strong>File extension</strong></td><td>.cdg</td></tr></tbody></table>
+<table><thead><tr><th width="252.75"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\karaoke</code></td></tr><tr><td><strong>Extensions</strong></td><td>.cdg (with the <code>.mp3</code> of the same name)</td></tr><tr><td><strong>Default emulator</strong></td><td>libretro: pocketcdg</td></tr><tr><td><strong>BIOS</strong></td><td>None</td></tr><tr><td><strong>Controller setup</strong></td><td>Automatic</td></tr><tr><td><strong>Save states</strong></td><td>No</td></tr><tr><td><strong>RetroAchievements</strong></td><td>No</td></tr><tr><td><strong>Netplay</strong></td><td>No</td></tr></tbody></table>
 
-## Bios Information
+## Which emulator should I use?
 
-No BIOS required.
+<table><thead><tr><th>Emulator</th><th width="104">For whom?</th><th>Strengths</th><th>Limitations</th></tr></thead><tbody><tr><td><strong>libretro: pocketcdg</strong> (default)</td><td>Everyone</td><td>Only CD+G player in RetroBat.</td><td>No fast forward or rewind inside the song.</td></tr></tbody></table>
+
+## BIOS
+
+No BIOS is needed.
+
+## Which song format?
+
+<table><thead><tr><th width="126.5">Format</th><th>Description</th></tr></thead><tbody><tr><td><strong>.cdg</strong></td><td>Lyrics and pictures of the song. This is the file shown in the list.</td></tr><tr><td><strong>.mp3</strong></td><td>Music of the song, with the same name as the <code>.cdg</code>, in the same folder.</td></tr></tbody></table>
+
+For example: `roms\karaoke\My song.cdg` and `roms\karaoke\My song.mp3`. Songs can be stored in subfolders.
+
+Songs sold as `.zip` (one `.mp3` and one `.cdg`) must be unzipped.
 
 ## Controls
 
-<table><thead><tr><th width="205">Retrobat Button</th><th>PocketCDG</th></tr></thead><tbody><tr><td>START</td><td>Start</td></tr><tr><td>SELECT</td><td>Pause</td></tr><tr><td>D-PAD</td><td>D-PAD</td></tr><tr><td>Left analog stick</td><td></td></tr><tr><td>Reft analog stick</td><td></td></tr><tr><td><img src="../../../.gitbook/assets/image (48).png" alt=""></td><td>Left</td></tr><tr><td><img src="../../../.gitbook/assets/image (30).png" alt=""></td><td>Down</td></tr><tr><td><img src="../../../.gitbook/assets/image (16) (1).png" alt=""></td><td>Right</td></tr><tr><td><img src="../../../.gitbook/assets/image (50).png" alt=""></td><td>Up</td></tr><tr><td>L1</td><td></td></tr><tr><td>R1</td><td>Shutdown</td></tr><tr><td>L2</td><td></td></tr><tr><td>R2</td><td></td></tr><tr><td>L3</td><td></td></tr><tr><td>R3</td><td></td></tr></tbody></table>
+RetroBat sets up the controller automatically. The core only uses two buttons:
 
-## Specific system information
+<table><thead><tr><th width="199">RetroBat controller</th><th>Action</th></tr></thead><tbody><tr><td>SELECT</td><td>Pause / resume</td></tr><tr><td>R1</td><td>Stops the song and returns to the list</td></tr></tbody></table>
 
-### File organization
+### Hotkeys
 
-Create a folder or put files with both `.mp3` and `.cdg` extensions in the `\roms\karaoke` folder. The PocketCDG core can load any MP3+CDG file combination. It will then show the lyrics onscreen like a true karaoke player, and it will also highlight the text which should be currently sung
+The libretro core uses the standard RetroArch hotkeys. See the [**Hotkeys**](../../../navigation/hotkeys.md) page.
+
+## Folders
+
+<table><thead><tr><th width="181.5">Content</th><th>Folder</th></tr></thead><tbody><tr><td>Screenshots</td><td><code>screenshots</code></td></tr></tbody></table>
+
+## Known issues
+
+<table><thead><tr><th width="256.5">Problem</th><th>Solution</th></tr></thead><tbody><tr><td>Immediate return to the list</td><td>The <code>.mp3</code> is missing, or its name is not exactly the <code>.cdg</code> name (in the same folder): without it, the song does not start.</td></tr><tr><td>The song does not appear in the list</td><td>Only <code>.cdg</code> files are shown: unzip the <code>.zip</code> files and check that the <code>.cdg</code> is there.</td></tr></tbody></table>

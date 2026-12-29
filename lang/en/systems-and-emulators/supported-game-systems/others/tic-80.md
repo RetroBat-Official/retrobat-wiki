@@ -4,40 +4,58 @@ description: Nesbox
 
 # TIC-80
 
-<div align="left"><figure><picture><source srcset="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/91d85c7849cc550b0cac4e75cb8e0923d3b61b5e/art/logos/tic80-w.svg" media="(prefers-color-scheme: dark)"><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/52ff37c9e265587d006945a2ba695b5a962b3a3d/art/logos/tic80.svg" alt=""></picture><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/image (917).png" alt="" width="315"><figcaption></figcaption></figure></div>
 
-Open-source Fantasy Console - Released: 2017
+## Overview
+
+**TIC-80** is a free and open source fantasy computer, created by Vadim Grigoruk (Nesbox) in 2017. A 240 × 136 pixel screen, 16 colors, four eight-button gamepads, keyboard and mouse: everything is deliberately limited, like on the machines of the 1980s. The games, written in Lua or other languages, are shared by the community as `.tic` cartridges.
 
 {% embed url="https://en.wikipedia.org/wiki/TIC-80" %}
 
 {% embed url="https://tic80.com/" %}
 
-## Information
+## At a glance
 
-<table data-header-hidden><thead><tr><th width="224"></th><th></th></tr></thead><tbody><tr><td><strong>Emulators</strong></td><td><ul><li>Libretro: tic80</li><li>bizhawk</li></ul></td></tr><tr><td><strong>File folder</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> tic80</td></tr><tr><td><strong>File extension</strong></td><td>.tic</td></tr></tbody></table>
+<table><thead><tr><th width="255.25"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\tic80</code></td></tr><tr><td><strong>Extensions</strong></td><td>.tic</td></tr><tr><td><strong>Default emulator</strong></td><td>libretro: tic80</td></tr><tr><td><strong>BIOS</strong></td><td>None</td></tr><tr><td><strong>Controller setup</strong></td><td>Automatic, every emulator</td></tr><tr><td><strong>Save states</strong></td><td>libretro: tic80, BizHawk</td></tr><tr><td><strong>RetroAchievements</strong></td><td>No</td></tr><tr><td><strong>Netplay</strong></td><td>No</td></tr></tbody></table>
 
-## Bios Information
+## Which emulator should I use?
 
-No BIOS required.
+<table><thead><tr><th width="149">Emulator</th><th width="145.5">For whom?</th><th>Strengths</th><th>Limitations</th></tr></thead><tbody><tr><td><strong>libretro: tic80</strong> (default)</td><td>Everyone</td><td>Up to 4 players, mouse, RetroArch menu, save states.</td><td>—</td></tr><tr><td><strong>bizhawk: TIC-80</strong></td><td>BizHawk users</td><td>Up to 4 players, mouse, save states.</td><td>A / B and X / Y buttons swapped compared to TIC-80.</td></tr></tbody></table>
+
+**When in doubt, keep libretro: tic80.**
+
+## BIOS
+
+No BIOS is needed.
+
+## Which game format?
+
+<table><thead><tr><th width="209">Format</th><th>Description</th></tr></thead><tbody><tr><td><strong>.tic</strong></td><td>TIC-80 cartridge.</td></tr></tbody></table>
+
+Games can be found on the TIC-80 website ([**Play**](https://tic80.com/play/top) section).
 
 ## Controls
 
-| Retrobat Button                                    | TIC-80 key  |
-| -------------------------------------------------- | ----------- |
-| START                                              |             |
-| SELECT                                             |             |
-| D-PAD                                              | D-PAD       |
-| Left analog stick                                  | D-PAD       |
-| Right analog stick                                 |             |
-| ![](<../../../.gitbook/assets/image (48).png>)     | X           |
-| ![](<../../../.gitbook/assets/image (30).png>)     | A           |
-| ![](<../../../.gitbook/assets/image (16) (1).png>) | B           |
-| ![](<../../../.gitbook/assets/image (50).png>)     | Y           |
-| L1                                                 | Slow        |
-| R1                                                 |             |
-| L2                                                 | Left click  |
-| R2                                                 | Right click |
+RetroBat sets up the controllers automatically for every emulator (up to 4 players). The TIC-80 gamepad has a D-pad and four buttons: A, B, X and Y.
 
-## Specific system information
+| RetroBat controller | libretro: tic80 | bizhawk: TIC-80 |
+| ------------------- | --------------- | --------------- |
+| D-pad               | D-pad           | D-pad           |
+| SOUTH               | A               | B               |
+| EAST                | B               | A               |
+| WEST                | X               | Y               |
+| NORTH               | Y               | X               |
 
-There is no specific System information documented here yet.
+Games that use the mouse are played with the computer mouse. With **libretro: tic80**, R2 and L2 also do the left and right clicks.
+
+### Hotkeys
+
+The libretro core uses the standard RetroArch hotkeys. BizHawk uses the common RetroBat hotkeys. See the [**Hotkeys**](../../../navigation/hotkeys.md) page.
+
+## Folders
+
+<table><thead><tr><th width="275.25">Content</th><th>Folder</th></tr></thead><tbody><tr><td>tic80 core: game saves</td><td><code>saves\tic80</code></td></tr><tr><td>tic80 core: save states</td><td><code>saves\tic80\libretro.tic80</code></td></tr><tr><td>BizHawk: game saves</td><td><code>saves\tic80\bizhawk</code></td></tr><tr><td>BizHawk: save states</td><td><code>saves\tic80\bizhawk\sstates\TIC-80</code></td></tr><tr><td>Screenshots</td><td><p><code>screenshots</code></p><p>(BizHawk: <code>screenshots\bizhawk\tic80</code>)</p></td></tr></tbody></table>
+
+## Known issues
+
+<table><thead><tr><th width="315.25">Problem</th><th>Solution</th></tr></thead><tbody><tr><td>The buttons are not the same with BizHawk</td><td>BizHawk swaps A / B and X / Y: use <strong>libretro: tic80</strong>.</td></tr><tr><td>The game asks for a keyboard key</td><td>Some TIC-80 games are played with the keyboard: use the computer keyboard.</td></tr></tbody></table>
