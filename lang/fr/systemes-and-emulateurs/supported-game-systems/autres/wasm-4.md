@@ -4,36 +4,44 @@ description: Aduros
 
 # WASM-4
 
-<div align="left"><figure><img src="https://raw.githubusercontent.com/fabricecaruso/es-theme-carbon/91d85c7849cc550b0cac4e75cb8e0923d3b61b5e/art/logos/wasm4.svg" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/wasm4.png" alt=""><figcaption></figcaption></figure></div>
 
-Fantasy Console - Année de création : 2021
+## Présentation
+
+**WASM-4** est une console imaginaire (« fantasy console ») libre, créée par Bruno Garcia (Aduros) en 2021. Ses limites sont très strictes : écran de 160 × 160 pixels, 4 couleurs, manettes à deux boutons (**X** et **Z**), 1 Ko pour sauvegarder. Les jeux sont des programmes **WebAssembly** (`.wasm`), écrits dans de nombreux langages (C, Rust, Zig, Go…), souvent pendant des game jams.
 
 {% embed url="https://wasm4.org/" %}
 
-## Informations
+## En bref
 
-<table data-header-hidden><thead><tr><th width="224"></th><th></th></tr></thead><tbody><tr><td><strong>Émulateurs</strong></td><td><ul><li>Libretro : wasm4</li></ul></td></tr><tr><td><strong>Dossier des jeux</strong></td><td><span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> roms \ <span data-gb-custom-inline data-tag="emoji" data-code="1f4c2">📂</span> wasm4</td></tr><tr><td><strong>Extensions</strong></td><td>.wasm .zip</td></tr></tbody></table>
+<table><thead><tr><th width="290.25"></th><th></th></tr></thead><tbody><tr><td><strong>Dossier des jeux</strong></td><td><code>roms\wasm4</code></td></tr><tr><td><strong>Extensions</strong></td><td>.wasm .zip</td></tr><tr><td><strong>Émulateur par défaut</strong></td><td>libretro: wasm4</td></tr><tr><td><strong>BIOS</strong></td><td>Aucun</td></tr><tr><td><strong>Configuration des manettes</strong></td><td>Automatique</td></tr><tr><td><strong>Sauvegardes instantanées</strong></td><td>libretro: wasm4</td></tr><tr><td><strong>RetroAchievements</strong></td><td>libretro: wasm4</td></tr><tr><td><strong>Jeu en réseau</strong></td><td>libretro: wasm4</td></tr></tbody></table>
 
-## Bios
+## Quel émulateur choisir ?
 
-Aucun BIOS nécessaire
+<table><thead><tr><th width="154">Émulateur</th><th width="140">Pour qui ?</th><th width="314.75">Points forts</th><th>Limites</th></tr></thead><tbody><tr><td><strong>libretro: wasm4</strong> (défaut)</td><td>Tout le monde</td><td>Jusqu'à 4 joueurs, RetroAchievements, jeu en réseau, sauvegardes instantanées.</td><td>—</td></tr></tbody></table>
+
+## BIOS
+
+Aucun BIOS n'est nécessaire.
+
+## Quel format de jeu ?
+
+<table><thead><tr><th width="196.5">Format</th><th>Description</th></tr></thead><tbody><tr><td><strong>.wasm</strong></td><td>Le jeu WASM-4.</td></tr><tr><td><strong>.zip</strong></td><td>Le jeu compressé.</td></tr></tbody></table>
+
+Les jeux se trouvent sur le site de WASM-4 (rubrique [**Play**](https://wasm4.org/play)).
 
 ## Contrôles
 
-| Retrobat                                              | WASM-4 |
-| ----------------------------------------------------- | ------ |
-| START                                                 | ENTER  |
-| SELECT                                                |        |
-| D-PAD                                                 | D-PAD  |
-| Left analog stick                                     |        |
-| Reft analog stick                                     |        |
-| ![](<../../../.gitbook/assets/image (33).png>)        |        |
-| ![](<../../../.gitbook/assets/image (20) (1).png>)    | X      |
-| ![](<../../../.gitbook/assets/image (7) (1) (1).png>) | Z      |
-| ![](<../../../.gitbook/assets/image (35).png>)        |        |
-| L1                                                    |        |
-| R1                                                    |        |
+RetroBat configure automatiquement les manettes (jusqu'à 4 joueurs). La manette WASM-4 a une croix et deux boutons, X et Z.
 
-## Information spécifique au système
+<table><thead><tr><th width="276.5">Manette RetroBat</th><th>WASM-4</th></tr></thead><tbody><tr><td>Croix directionnelle</td><td>Croix</td></tr><tr><td>EST ou NORD</td><td>X</td></tr><tr><td>SUD ou OUEST</td><td>Z</td></tr></tbody></table>
 
-Aucune information spécifique au système.
+Les jeux qui utilisent la souris se jouent avec la souris de l'ordinateur.
+
+### Raccourcis
+
+Le core libretro utilise les raccourcis standards de RetroArch. Voir la page [**Raccourcis**](../../../navigation/hotkeys.md).
+
+## Dossiers
+
+<table><thead><tr><th width="281.5">Contenu</th><th>Dossier</th></tr></thead><tbody><tr><td>Sauvegardes des jeux</td><td><code>saves\wasm4</code></td></tr><tr><td>Sauvegardes instantanées</td><td><code>saves\wasm4\libretro.wasm4</code></td></tr><tr><td>Captures d'écran</td><td><code>screenshots</code></td></tr></tbody></table>
