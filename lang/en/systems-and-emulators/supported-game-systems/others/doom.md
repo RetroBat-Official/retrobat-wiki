@@ -16,6 +16,8 @@ Game files are not provided: use the ones from your own copy, or **Freedoom**, a
 
 {% embed url="https://zdoom.org/index" %}
 
+For UZDoom downloads, installation guides and mod setup walkthroughs, see [uzdoom.net](https://uzdoom.net).
+
 ## At a glance
 
 <table><thead><tr><th width="231.5"></th><th></th></tr></thead><tbody><tr><td><strong>Games folder</strong></td><td><code>roms\doom</code></td></tr><tr><td><strong>Extensions</strong></td><td>.wad .iwad .pwad .pk3 .ipk3 .gzdoom .uzdoom</td></tr><tr><td><strong>Default emulator</strong></td><td>uzdoom</td></tr><tr><td><strong>BIOS</strong></td><td>None (game files required)</td></tr><tr><td><strong>Controller setup</strong></td><td>UZDoom and GZDoom default controls; automatic with the prboom core</td></tr><tr><td><strong>Save states</strong></td><td>prboom core; UZDoom and GZDoom: in-game saves</td></tr><tr><td><strong>RetroAchievements</strong></td><td>No</td></tr><tr><td><strong>Netplay</strong></td><td>No</td></tr><tr><td><strong>Light guns</strong></td><td>—</td></tr><tr><td><strong>Wheels</strong></td><td>—</td></tr><tr><td><strong>Optional BIOS</strong></td><td>—</td></tr></tbody></table>
